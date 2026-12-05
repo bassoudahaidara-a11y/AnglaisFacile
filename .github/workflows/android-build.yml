@@ -1,3 +1,4 @@
+# The source archive is extracted in the runner before the Android build.
 name: Build AnglaisFacile APK
 
 on:
