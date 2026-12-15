@@ -6,6 +6,7 @@ import android.speech.tts.TextToSpeech
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
@@ -216,6 +217,8 @@ fun SettingsScreen(sp: Speaker, lang: String, setLang: (String) -> Unit, textSca
                 label = { Text(T("Colle ici ta sauvegarde pour restaurer", "Mara sɛbɛn da yan")) },
                 modifier = Modifier.fillMaxWidth().padding(top = 8.dp).heightIn(min = 80.dp), maxLines = 4
             )
+            val restoreSuccessMessage = "✅ " + T("Progrès restaurés. Ferme et rouvre l'application pour tout appliquer.", "A segira. Application datugu ka a da kokura.")
+            val restoreErrorMessage = "❌ " + T("Sauvegarde invalide.", "Mara sɛbɛn tɛ ɲi.")
             OutlinedButton(
                 onClick = {
                     val ok = st.importAll(backupText.trim())
@@ -228,7 +231,7 @@ fun SettingsScreen(sp: Speaker, lang: String, setLang: (String) -> Unit, textSca
                         sp.resetVoiceCache()
                         backupText = ""
                     }
-                    backupMsg = if (ok) "✅ " + T("Progrès restaurés. Ferme et rouvre l'application pour tout appliquer.", "A segira. Application datugu ka a da kokura.") else "❌ " + T("Sauvegarde invalide.", "Mara sɛbɛn tɛ ɲi.")
+                    backupMsg = if (ok) restoreSuccessMessage else restoreErrorMessage
                 },
                 enabled = backupText.isNotBlank(), modifier = Modifier.fillMaxWidth()
             ) { Text("♻️ " + T("Restaurer", "Segin")) }
