@@ -1,0 +1,50 @@
+{
+  "id": "vocab-marche-fr",
+  "version": 1,
+  "course": "fr",
+  "title": "Vocabulaire : au marché (français)",
+  "chapters": [
+    {
+      "emoji": "🛒",
+      "title": "Parler au marché et négocier",
+      "titleBm": "Sugu la kuma ani sɔngɔ ɲɔgɔn",
+      "explFr": "Un chapitre pour acheter et vendre en français : demander le prix, négocier poliment, compter l'argent et dire merci.",
+      "explBm": "Chapitre nin bɛ i dɛmɛ ka san ni ka feere faransikan na : sɔngɔ ɲininka, ka ɲɔgɔn sɔngɔ kɛ ni politesse ye.",
+      "rules": [
+        {"fr": "Demander le prix : C'est combien ? Ça coûte combien ? Quel est le prix ?", "bm": "C'est combien ? Quel est le prix ?"},
+        {"fr": "Négocier poliment : Vous pouvez baisser le prix ? Je vous en donne mille francs. C'est mon dernier prix.", "bm": "Vous pouvez baisser le prix ?"},
+        {"fr": "Dire la quantité : un kilo de riz, une bouteille d'eau, un tas de tomates, deux morceaux de pain (on utilise « de » après la quantité).", "bm": "un kilo de riz : de + nom."}
+      ],
+      "diff": [
+        {"fr": "« Donne-moi le riz » ✗ (trop direct) → « Je voudrais du riz, s'il vous plaît » ✓. « C'est cher beaucoup » ✗ → « C'est très cher » ✓.", "bm": "« Donne-moi » ✗ → « Je voudrais »."}
+      ],
+      "words": [
+        {"en": "le prix", "fr": "combien ça coûte", "bm": "sɔngɔ"}, {"en": "le vendeur", "fr": "celui qui vend", "bm": "feerekɛla"}, {"en": "l'acheteur", "fr": "celui qui achète", "bm": "sankɛla"},
+        {"en": "cher", "fr": "qui coûte beaucoup"}, {"en": "bon marché", "fr": "pas cher"}, {"en": "la monnaie", "fr": "petites pièces rendues"},
+        {"en": "marchander", "fr": "discuter le prix"}, {"en": "le kilo", "fr": "mesure de poids"}, {"en": "le tas", "fr": "petit groupe de choses"}
+      ],
+      "phrases": [
+        {"en": "C'est combien, le kilo de riz ?", "fr": "demander le prix"},
+        {"en": "C'est trop cher, vous pouvez baisser le prix ?", "fr": "négocier poliment"},
+        {"en": "Je vous en donne mille francs.", "fr": "proposer un prix"},
+        {"en": "Vous avez de la monnaie ?", "fr": "demander la monnaie"},
+        {"en": "Merci beaucoup, bonne journée !", "fr": "terminer poliment"}
+      ],
+      "dialogue": [
+        {"who": 0, "en": "Bonjour Madame, vous désirez ?", "fr": ""},
+        {"who": 1, "en": "Bonjour. C'est combien, le kilo de tomates ?", "fr": ""},
+        {"who": 0, "en": "Cinq cents francs le kilo.", "fr": ""},
+        {"who": 1, "en": "C'est un peu cher. Vous pouvez baisser le prix ?", "fr": ""},
+        {"who": 0, "en": "Pour vous, quatre cents francs.", "fr": ""},
+        {"who": 1, "en": "D'accord. Je prends deux kilos. Merci, bonne journée !", "fr": ""}
+      ],
+      "quiz": [
+        {"q": "Poli pour demander le prix :", "opts": ["C'est combien ?", "Donne le prix.", "Prix !"], "ans": 0, "why": "C'est combien ?"},
+        {"q": "« Bon marché » veut dire :", "opts": ["cher", "pas cher", "gratuit"], "ans": 1, "why": "Bon marché = pas cher."},
+        {"q": "Un kilo ___ riz.", "opts": ["de", "du", "des"], "ans": 0, "why": "Après une quantité : de."},
+        {"q": "Pour négocier poliment :", "opts": ["Vous pouvez baisser le prix ?", "Baisse !", "C'est nul."], "ans": 0, "why": "Question polie."},
+        {"q": "Le vendeur est celui qui :", "opts": ["vend", "achète", "mange"], "ans": 0, "why": "Le vendeur vend."}
+      ]
+    }
+  ]
+}

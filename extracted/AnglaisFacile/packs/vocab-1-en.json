@@ -1,0 +1,1401 @@
+{
+ "id": "vocab-1-en",
+ "version": 1,
+ "course": "en",
+ "title": "Vocabulaire 1 : nourriture, animaux, pays, émotions (anglais)",
+ "chapters": [
+  {
+   "emoji": "🍚",
+   "title": "La nourriture et les boissons",
+   "titleBm": "Dumuni ni minfɛnw",
+   "explFr": "Un grand chapitre pour parler de ce que tu manges et bois : les repas, les aliments, les quantités, la cuisine, et pour dire ce que tu aimes. Touche chaque mot pour l'écouter.",
+   "explBm": "Kuma caman dumuni ni minfɛnw kan : dumuni waatiw, dumuni suguw, hakɛ ani ka fɔ i b'a fɛ min.",
+   "rules": [
+    {
+     "fr": "Les repas : breakfast (petit-déjeuner), lunch (déjeuner), dinner (dîner). On dit « have breakfast / have lunch / have dinner » : I have breakfast at seven.",
+     "bm": "Les repas : breakfast (petit-déjeuner), lunch (déjeuner), dinner (dîner). On dit « have breakfast / have lunch / have dinner » : I have breakfast at seven."
+    },
+    {
+     "fr": "Aliments qu'on ne compte pas (pas de s, pas de a) : rice, bread, meat, fish, water, milk, sugar, salt, oil → some rice, some bread. Aliments qu'on compte : an egg, a banana, two eggs. Pour compter les non-comptables, on utilise un contenant : a bottle of water, a cup of tea, a plate of rice, a bowl of soup, a glass of milk, a piece of bread.",
+     "bm": "Aliments qu'on ne compte pas (pas de s, pas de a) : rice, bread, meat, fish, water, milk, sugar, salt, oil → some rice, some bread. Aliments qu'on compte : an egg, a banana, two eggs. Pour compter les non-comptables, on utilise un contenant : a bottle of water, a cup of tea, a plate of rice, a bowl of soup, a glass of milk, a piece of bread."
+    },
+    {
+     "fr": "Dire ce qu'on aime : I like… / I love… / I don't like… / I hate… / My favourite food is… Proposer : Would you like some tea? Demander poliment : I'd like a cup of tea, please.",
+     "bm": "Dire ce qu'on aime : I like… / I love… / I don't like… / I hate… / My favourite food is… Proposer : Would you like some tea? Demander poliment : I'd like a cup of tea, please."
+    },
+    {
+     "fr": "Verbes de cuisine : boil (bouillir), fry (frire), bake (cuire au four), grill (griller), cut (couper), mix (mélanger), add (ajouter), stir (remuer), cook (cuisiner), taste (goûter).",
+     "bm": "Verbes de cuisine : boil (bouillir), fry (frire), bake (cuire au four), grill (griller), cut (couper), mix (mélanger), add (ajouter), stir (remuer), cook (cuisiner), taste (goûter)."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« J'aime le riz » = « I like rice » (sans « the » quand on parle en général). « Je mange du pain » = « I eat bread » ou « I eat some bread » (✗ a bread).",
+     "bm": "« J'aime le riz » = « I like rice » (sans « the » quand on parle en général). « Je mange du pain » = « I eat bread » ou « I eat some bread » (✗ a bread)."
+    },
+    {
+     "fr": "« Prendre le petit-déjeuner » = « have breakfast » (✗ take breakfast). « Je suis plein » = « I am full ». « J'ai faim / soif » = « I am hungry / thirsty » (verbe to be).",
+     "bm": "« Prendre le petit-déjeuner » = « have breakfast » (✗ take breakfast). « Je suis plein » = « I am full ». « J'ai faim / soif » = « I am hungry / thirsty » (verbe to be)."
+    },
+    {
+     "fr": "« Un repas » = a meal ; « un plat » = a dish ; « la nourriture » = food (sans s : ✗ foods en général).",
+     "bm": "« Un repas » = a meal ; « un plat » = a dish ; « la nourriture » = food (sans s : ✗ foods en général)."
+    }
+   ],
+   "words": [
+    {
+     "en": "rice",
+     "fr": "riz",
+     "bm": "malo"
+    },
+    {
+     "en": "bread",
+     "fr": "pain",
+     "bm": "buru"
+    },
+    {
+     "en": "meat",
+     "fr": "viande",
+     "bm": "sogo"
+    },
+    {
+     "en": "fish",
+     "fr": "poisson",
+     "bm": "jɛgɛ"
+    },
+    {
+     "en": "chicken",
+     "fr": "poulet",
+     "bm": "sisɛ"
+    },
+    {
+     "en": "egg",
+     "fr": "œuf"
+    },
+    {
+     "en": "milk",
+     "fr": "lait",
+     "bm": "nɔnɔ"
+    },
+    {
+     "en": "water",
+     "fr": "eau",
+     "bm": "ji"
+    },
+    {
+     "en": "tea",
+     "fr": "thé",
+     "bm": "ti"
+    },
+    {
+     "en": "coffee",
+     "fr": "café",
+     "bm": "kafe"
+    },
+    {
+     "en": "juice",
+     "fr": "jus"
+    },
+    {
+     "en": "sugar",
+     "fr": "sucre",
+     "bm": "sukaro"
+    },
+    {
+     "en": "salt",
+     "fr": "sel",
+     "bm": "kɔgɔ"
+    },
+    {
+     "en": "oil",
+     "fr": "huile",
+     "bm": "tulu"
+    },
+    {
+     "en": "butter",
+     "fr": "beurre"
+    },
+    {
+     "en": "cheese",
+     "fr": "fromage"
+    },
+    {
+     "en": "soup",
+     "fr": "soupe"
+    },
+    {
+     "en": "sauce",
+     "fr": "sauce"
+    },
+    {
+     "en": "beans",
+     "fr": "haricots"
+    },
+    {
+     "en": "porridge",
+     "fr": "bouillie"
+    },
+    {
+     "en": "bowl",
+     "fr": "bol"
+    },
+    {
+     "en": "plate",
+     "fr": "assiette"
+    },
+    {
+     "en": "spoon",
+     "fr": "cuillère"
+    },
+    {
+     "en": "fork",
+     "fr": "fourchette"
+    },
+    {
+     "en": "boil",
+     "fr": "bouillir"
+    },
+    {
+     "en": "fry",
+     "fr": "frire"
+    },
+    {
+     "en": "grill",
+     "fr": "griller"
+    },
+    {
+     "en": "stir",
+     "fr": "remuer"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "I have breakfast at seven o'clock.",
+     "fr": "Je prends le petit-déjeuner à sept heures."
+    },
+    {
+     "en": "We eat rice and fish for lunch.",
+     "fr": "Nous mangeons du riz et du poisson à midi."
+    },
+    {
+     "en": "Would you like some tea?",
+     "fr": "Voulez-vous du thé ?"
+    },
+    {
+     "en": "I'd like a bowl of soup, please.",
+     "fr": "Je voudrais un bol de soupe, s'il vous plaît."
+    },
+    {
+     "en": "She boils the water and adds some salt.",
+     "fr": "Elle fait bouillir l'eau et ajoute du sel."
+    },
+    {
+     "en": "My favourite food is rice with fish sauce.",
+     "fr": "Mon plat préféré est le riz à la sauce de poisson."
+    },
+    {
+     "en": "I don't like spicy food.",
+     "fr": "Je n'aime pas la nourriture épicée."
+    },
+    {
+     "en": "Can I have a glass of water?",
+     "fr": "Puis-je avoir un verre d'eau ?"
+    },
+    {
+     "en": "There is some milk in the fridge.",
+     "fr": "Il y a du lait dans le frigo."
+    },
+    {
+     "en": "The food is delicious. Thank you!",
+     "fr": "Le repas est délicieux. Merci !"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "What do you usually eat for breakfast?",
+     "fr": "Que manges-tu d'habitude au petit-déjeuner ?"
+    },
+    {
+     "who": 1,
+     "en": "I have bread and tea. And you?",
+     "fr": "Je prends du pain et du thé. Et toi ?"
+    },
+    {
+     "who": 0,
+     "en": "I like porridge with milk and sugar.",
+     "fr": "J'aime la bouillie avec du lait et du sucre."
+    },
+    {
+     "who": 1,
+     "en": "Do you cook at home?",
+     "fr": "Tu cuisines à la maison ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, I cook rice and fish every day.",
+     "fr": "Oui, je cuisine du riz et du poisson tous les jours."
+    },
+    {
+     "who": 1,
+     "en": "How do you cook the fish?",
+     "fr": "Comment cuisines-tu le poisson ?"
+    },
+    {
+     "who": 0,
+     "en": "I fry it with oil, salt and onions.",
+     "fr": "Je le fais frire avec de l'huile, du sel et des oignons."
+    },
+    {
+     "who": 1,
+     "en": "It sounds delicious!",
+     "fr": "Ça a l'air délicieux !"
+    },
+    {
+     "who": 0,
+     "en": "Would you like to eat with us tonight?",
+     "fr": "Voudrais-tu manger avec nous ce soir ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, I'd love to. Thank you!",
+     "fr": "Oui, avec plaisir. Merci !"
+    },
+    {
+     "who": 0,
+     "en": "Great. Can you bring some bread?",
+     "fr": "Super. Peux-tu apporter du pain ?"
+    },
+    {
+     "who": 1,
+     "en": "Of course. See you at seven.",
+     "fr": "Bien sûr. À sept heures."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Un verre d'eau » :",
+     "opts": [
+      "a glass of water",
+      "a water glass",
+      "one water"
+     ],
+     "ans": 0,
+     "why": "a glass of water."
+    },
+    {
+     "q": "Breakfast = ",
+     "opts": [
+      "petit-déjeuner",
+      "dîner",
+      "goûter"
+     ],
+     "ans": 0,
+     "why": "Breakfast = petit-déjeuner."
+    },
+    {
+     "q": "I eat ___ bread.",
+     "opts": [
+      "a",
+      "some",
+      "many"
+     ],
+     "ans": 1,
+     "why": "Bread est indénombrable : some."
+    },
+    {
+     "q": "« J'ai faim » :",
+     "opts": [
+      "I have hunger",
+      "I am hungry",
+      "I hungry"
+     ],
+     "ans": 1,
+     "why": "I am hungry."
+    },
+    {
+     "q": "Pour cuire dans l'huile :",
+     "opts": [
+      "fry",
+      "boil",
+      "stir"
+     ],
+     "ans": 0,
+     "why": "Fry = frire."
+    },
+    {
+     "q": "Poli pour commander :",
+     "opts": [
+      "I want tea.",
+      "I'd like some tea, please.",
+      "Give tea."
+     ],
+     "ans": 1,
+     "why": "I'd like… please."
+    },
+    {
+     "q": "« la nourriture » (en général) :",
+     "opts": [
+      "food",
+      "foods",
+      "a food"
+     ],
+     "ans": 0,
+     "why": "Food, sans s."
+    },
+    {
+     "q": "« un bol de soupe » :",
+     "opts": [
+      "a bowl of soup",
+      "a soup bowl of",
+      "bowl soup"
+     ],
+     "ans": 0,
+     "why": "a bowl of soup."
+    }
+   ]
+  },
+  {
+   "emoji": "🦁",
+   "title": "Les animaux et la nature",
+   "titleBm": "Baganw ni dugukolo",
+   "explFr": "Un grand chapitre de vocabulaire sur les animaux de la maison, de la ferme et de la brousse, et sur la nature. Tu apprends aussi les cris des animaux, les adjectifs de description et à comparer.",
+   "explBm": "Kuma caman baganw ani dugukolo kan : so baganw, kungo baganw, ani yiriw ni kɔgɔ.",
+   "rules": [
+    {
+     "fr": "Animaux : dog, cat, cow, goat, sheep, horse, donkey, chicken, bird, fish, lion, elephant, monkey, snake, rabbit / hare, tortoise, crocodile, hyena. Nature : tree, river, mountain, forest, sun, moon, star, rain, wind, cloud, flower, grass.",
+     "bm": "Animaux : dog, cat, cow, goat, sheep, horse, donkey, chicken, bird, fish, lion, elephant, monkey, snake, rabbit / hare, tortoise, crocodile, hyena. Nature : tree, river, mountain, forest, sun, moon, star, rain, wind, cloud, flower, grass."
+    },
+    {
+     "fr": "Pluriels irréguliers : mouse → mice, goose → geese. Mots qui ne changent pas : sheep, fish. (one sheep, two sheep)",
+     "bm": "Pluriels irréguliers : mouse → mice, goose → geese. Mots qui ne changent pas : sheep, fish. (one sheep, two sheep)"
+    },
+    {
+     "fr": "Les cris : a dog barks, a cat meows, a cow moos, a bird sings, a lion roars, a snake hisses, a donkey brays, a chicken clucks.",
+     "bm": "Les cris : a dog barks, a cat meows, a cow moos, a bird sings, a lion roars, a snake hisses, a donkey brays, a chicken clucks."
+    },
+    {
+     "fr": "Décrire : big, small, fast, slow, strong, weak, wild, tame, dangerous, friendly. Comparer : The lion is stronger than the monkey. The tortoise is slower than the hare. For an animal we usually say « it » (he / she for a pet).",
+     "bm": "Décrire : big, small, fast, slow, strong, weak, wild, tame, dangerous, friendly. Comparer : The lion is stronger than the monkey. The tortoise is slower than the hare. For an animal we usually say « it » (he / she for a pet)."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Un lièvre » = a hare ; « un lapin » = a rabbit. Ne confonds pas ! « Le bétail » = livestock / cattle (sans s).",
+     "bm": "« Un lièvre » = a hare ; « un lapin » = a rabbit. Ne confonds pas ! « Le bétail » = livestock / cattle (sans s)."
+    },
+    {
+     "fr": "« Il pleut » = It is raining (le sujet it est obligatoire). « Il y a du vent » = It is windy.",
+     "bm": "« Il pleut » = It is raining (le sujet it est obligatoire). « Il y a du vent » = It is windy."
+    },
+    {
+     "fr": "« Les moutons sont dans le champ » = The sheep are in the field (sheep ne prend pas de s).",
+     "bm": "« Les moutons sont dans le champ » = The sheep are in the field (sheep ne prend pas de s)."
+    }
+   ],
+   "words": [
+    {
+     "en": "dog",
+     "fr": "chien",
+     "bm": "wulu"
+    },
+    {
+     "en": "cat",
+     "fr": "chat",
+     "bm": "jakuma"
+    },
+    {
+     "en": "cow",
+     "fr": "vache",
+     "bm": "misi"
+    },
+    {
+     "en": "goat",
+     "fr": "chèvre"
+    },
+    {
+     "en": "sheep",
+     "fr": "mouton"
+    },
+    {
+     "en": "horse",
+     "fr": "cheval"
+    },
+    {
+     "en": "donkey",
+     "fr": "âne"
+    },
+    {
+     "en": "chicken",
+     "fr": "poule / poulet",
+     "bm": "sisɛ"
+    },
+    {
+     "en": "bird",
+     "fr": "oiseau"
+    },
+    {
+     "en": "lion",
+     "fr": "lion",
+     "bm": "waraba"
+    },
+    {
+     "en": "elephant",
+     "fr": "éléphant",
+     "bm": "sama"
+    },
+    {
+     "en": "monkey",
+     "fr": "singe"
+    },
+    {
+     "en": "snake",
+     "fr": "serpent",
+     "bm": "sa"
+    },
+    {
+     "en": "hare",
+     "fr": "lièvre"
+    },
+    {
+     "en": "tortoise",
+     "fr": "tortue"
+    },
+    {
+     "en": "crocodile",
+     "fr": "crocodile"
+    },
+    {
+     "en": "tree",
+     "fr": "arbre",
+     "bm": "yiri"
+    },
+    {
+     "en": "river",
+     "fr": "fleuve / rivière",
+     "bm": "ba"
+    },
+    {
+     "en": "mountain",
+     "fr": "montagne",
+     "bm": "kulu"
+    },
+    {
+     "en": "forest",
+     "fr": "forêt",
+     "bm": "tyɛ"
+    },
+    {
+     "en": "sun",
+     "fr": "soleil",
+     "bm": "tile"
+    },
+    {
+     "en": "moon",
+     "fr": "lune",
+     "bm": "kalo"
+    },
+    {
+     "en": "star",
+     "fr": "étoile",
+     "bm": "dolo"
+    },
+    {
+     "en": "rain",
+     "fr": "pluie",
+     "bm": "sanji"
+    },
+    {
+     "en": "wind",
+     "fr": "vent",
+     "bm": "fɛn"
+    },
+    {
+     "en": "cloud",
+     "fr": "nuage"
+    },
+    {
+     "en": "flower",
+     "fr": "fleur"
+    },
+    {
+     "en": "grass",
+     "fr": "herbe"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "The dog barks at night.",
+     "fr": "Le chien aboie la nuit."
+    },
+    {
+     "en": "The cow gives us milk.",
+     "fr": "La vache nous donne du lait."
+    },
+    {
+     "en": "A lion is stronger than a monkey.",
+     "fr": "Un lion est plus fort qu'un singe."
+    },
+    {
+     "en": "The tortoise is slower than the hare.",
+     "fr": "La tortue est plus lente que le lièvre."
+    },
+    {
+     "en": "There are many birds in the tree.",
+     "fr": "Il y a beaucoup d'oiseaux dans l'arbre."
+    },
+    {
+     "en": "The river is long and the mountain is high.",
+     "fr": "Le fleuve est long et la montagne est haute."
+    },
+    {
+     "en": "The sheep are in the field.",
+     "fr": "Les moutons sont dans le champ."
+    },
+    {
+     "en": "It is windy and cloudy today.",
+     "fr": "Il y a du vent et des nuages aujourd'hui."
+    },
+    {
+     "en": "The snake is dangerous but the cat is friendly.",
+     "fr": "Le serpent est dangereux mais le chat est gentil."
+    },
+    {
+     "en": "I see the sun, the moon and a lot of stars.",
+     "fr": "Je vois le soleil, la lune et beaucoup d'étoiles."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Do you have animals at home?",
+     "fr": "Tu as des animaux à la maison ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, we have two goats, five chickens and a dog.",
+     "fr": "Oui, nous avons deux chèvres, cinq poules et un chien."
+    },
+    {
+     "who": 0,
+     "en": "Does the dog bark at night?",
+     "fr": "Le chien aboie-t-il la nuit ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, he barks when he hears a noise.",
+     "fr": "Oui, il aboie quand il entend du bruit."
+    },
+    {
+     "who": 0,
+     "en": "Are there wild animals near your village?",
+     "fr": "Y a-t-il des animaux sauvages près de ton village ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, there are monkeys and snakes in the forest.",
+     "fr": "Oui, il y a des singes et des serpents dans la forêt."
+    },
+    {
+     "who": 0,
+     "en": "Is the snake dangerous?",
+     "fr": "Le serpent est-il dangereux ?"
+    },
+    {
+     "who": 1,
+     "en": "Some snakes are very dangerous. We stay away.",
+     "fr": "Certains serpents sont très dangereux. Nous restons à distance."
+    },
+    {
+     "who": 0,
+     "en": "What is your favourite animal?",
+     "fr": "Quel est ton animal préféré ?"
+    },
+    {
+     "who": 1,
+     "en": "My favourite animal is the elephant. It is big and strong.",
+     "fr": "Mon animal préféré est l'éléphant. Il est grand et fort."
+    },
+    {
+     "who": 0,
+     "en": "Mine is the tortoise. It is slow but wise.",
+     "fr": "Le mien est la tortue. Elle est lente mais sage."
+    },
+    {
+     "who": 1,
+     "en": "I like that story!",
+     "fr": "J'aime cette histoire !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Plural of mouse:",
+     "opts": [
+      "mouses",
+      "mice",
+      "mices"
+     ],
+     "ans": 1,
+     "why": "Mouse → mice."
+    },
+    {
+     "q": "Two ___ . (mouton)",
+     "opts": [
+      "sheep",
+      "sheeps",
+      "sheepes"
+     ],
+     "ans": 0,
+     "why": "Sheep ne change pas."
+    },
+    {
+     "q": "A dog ___ .",
+     "opts": [
+      "barks",
+      "meows",
+      "moos"
+     ],
+     "ans": 0,
+     "why": "Dog barks."
+    },
+    {
+     "q": "« lièvre » :",
+     "opts": [
+      "rabbit",
+      "hare",
+      "mouse"
+     ],
+     "ans": 1,
+     "why": "Hare = lièvre."
+    },
+    {
+     "q": "The lion is ___ than the monkey.",
+     "opts": [
+      "stronger",
+      "more strong",
+      "strongest"
+     ],
+     "ans": 0,
+     "why": "Strong → stronger."
+    },
+    {
+     "q": "« Il pleut » :",
+     "opts": [
+      "It is raining.",
+      "Is raining.",
+      "He rains."
+     ],
+     "ans": 0,
+     "why": "It est obligatoire."
+    },
+    {
+     "q": "A cow ___ .",
+     "opts": [
+      "moos",
+      "barks",
+      "hisses"
+     ],
+     "ans": 0,
+     "why": "Cow moos."
+    },
+    {
+     "q": "« montagne » :",
+     "opts": [
+      "mountain",
+      "river",
+      "forest"
+     ],
+     "ans": 0,
+     "why": "Mountain."
+    }
+   ]
+  },
+  {
+   "emoji": "🌍",
+   "title": "Les pays, les nationalités et les langues",
+   "titleBm": "Jamanaw, jamakuluw ni kanw",
+   "explFr": "Pour te présenter et parler avec des gens du monde entier, tu dois savoir dire ton pays, ta nationalité et les langues que tu parles. Ce grand chapitre t'apprend les pays d'Afrique et du monde, les nationalités et les langues, avec les règles de majuscule.",
+   "explBm": "Ka i yɛrɛ jira ani ka kuma ni mɔgɔw ye, i ka kan ka i ka jamana, i ka jamakulu ani i ka kanw fɔ.",
+   "rules": [
+    {
+     "fr": "Où es-tu ? Where are you from? → I am from Mali. / I come from Mali. Quelle nationalité ? What is your nationality? → I am Malian. Quelles langues ? What languages do you speak? → I speak Bambara, French and a little English.",
+     "bm": "Où es-tu ? Where are you from? → I am from Mali. / I come from Mali. Quelle nationalité ? What is your nationality? → I am Malian. Quelles langues ? What languages do you speak? → I speak Bambara, French and a little English."
+    },
+    {
+     "fr": "Les pays, les nationalités et les langues prennent TOUJOURS une majuscule en anglais : Mali, Malian, Bambara, French, English, Senegalese.",
+     "bm": "Les pays, les nationalités et les langues prennent TOUJOURS une majuscule en anglais : Mali, Malian, Bambara, French, English, Senegalese."
+    },
+    {
+     "fr": "Prépositions : I live in Mali. I am going to Senegal. I come from Guinea. Certains pays prennent « the » : the United States, the United Kingdom, the Netherlands.",
+     "bm": "Prépositions : I live in Mali. I am going to Senegal. I come from Guinea. Certains pays prennent « the » : the United States, the United Kingdom, the Netherlands."
+    },
+    {
+     "fr": "Nationalités : Mali → Malian ; France → French ; Senegal → Senegalese ; Guinea → Guinean ; Ghana → Ghanaian ; Nigeria → Nigerian ; Morocco → Moroccan ; China → Chinese ; England → English ; the USA → American.",
+     "bm": "Nationalités : Mali → Malian ; France → French ; Senegal → Senegalese ; Guinea → Guinean ; Ghana → Ghanaian ; Nigeria → Nigerian ; Morocco → Moroccan ; China → Chinese ; England → English ; the USA → American."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "En français nationalités et langues s'écrivent en minuscule (malien, français) ; en anglais toujours majuscule (Malian, French). C'est une faute très courante.",
+     "bm": "En français nationalités et langues s'écrivent en minuscule (malien, français) ; en anglais toujours majuscule (Malian, French). C'est une faute très courante."
+    },
+    {
+     "fr": "« J'habite au Mali » = « I live in Mali » (✗ at Mali). « Je vais au Sénégal » = « I am going to Senegal » (sans article). « Je parle français » = « I speak French » (sans article).",
+     "bm": "« J'habite au Mali » = « I live in Mali » (✗ at Mali). « Je vais au Sénégal » = « I am going to Senegal » (sans article). « Je parle français » = « I speak French » (sans article)."
+    },
+    {
+     "fr": "« Il est malien » = « He is Malian » (adjectif) ; « un Malien » = « a Malian » (nom). Pour tout le peuple : « the Malians ».",
+     "bm": "« Il est malien » = « He is Malian » (adjectif) ; « un Malien » = « a Malian » (nom). Pour tout le peuple : « the Malians »."
+    }
+   ],
+   "words": [
+    {
+     "en": "Mali",
+     "fr": "Mali"
+    },
+    {
+     "en": "France",
+     "fr": "France"
+    },
+    {
+     "en": "Senegal",
+     "fr": "Sénégal"
+    },
+    {
+     "en": "Guinea",
+     "fr": "Guinée"
+    },
+    {
+     "en": "Burkina Faso",
+     "fr": "Burkina Faso"
+    },
+    {
+     "en": "Ivory Coast",
+     "fr": "Côte d'Ivoire"
+    },
+    {
+     "en": "Ghana",
+     "fr": "Ghana"
+    },
+    {
+     "en": "Nigeria",
+     "fr": "Nigeria"
+    },
+    {
+     "en": "Morocco",
+     "fr": "Maroc"
+    },
+    {
+     "en": "England",
+     "fr": "Angleterre"
+    },
+    {
+     "en": "the United States",
+     "fr": "les États-Unis"
+    },
+    {
+     "en": "China",
+     "fr": "Chine"
+    },
+    {
+     "en": "Malian",
+     "fr": "malien"
+    },
+    {
+     "en": "French",
+     "fr": "français"
+    },
+    {
+     "en": "Senegalese",
+     "fr": "sénégalais"
+    },
+    {
+     "en": "Guinean",
+     "fr": "guinéen"
+    },
+    {
+     "en": "Ghanaian",
+     "fr": "ghanéen"
+    },
+    {
+     "en": "Nigerian",
+     "fr": "nigérian"
+    },
+    {
+     "en": "Moroccan",
+     "fr": "marocain"
+    },
+    {
+     "en": "English",
+     "fr": "anglais"
+    },
+    {
+     "en": "American",
+     "fr": "américain"
+    },
+    {
+     "en": "Chinese",
+     "fr": "chinois"
+    },
+    {
+     "en": "Bambara",
+     "fr": "bambara",
+     "bm": "bamanankan"
+    },
+    {
+     "en": "Arabic",
+     "fr": "arabe"
+    },
+    {
+     "en": "Wolof",
+     "fr": "wolof"
+    },
+    {
+     "en": "Fulani",
+     "fr": "peul"
+    },
+    {
+     "en": "language",
+     "fr": "langue",
+     "bm": "kan"
+    },
+    {
+     "en": "country",
+     "fr": "pays",
+     "bm": "jamana"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Where are you from? I am from Mali.",
+     "fr": "D'où viens-tu ? Je viens du Mali."
+    },
+    {
+     "en": "I am Malian and I live in Bamako.",
+     "fr": "Je suis malien et j'habite à Bamako."
+    },
+    {
+     "en": "What languages do you speak?",
+     "fr": "Quelles langues parles-tu ?"
+    },
+    {
+     "en": "I speak Bambara, French and a little English.",
+     "fr": "Je parle bambara, français et un peu anglais."
+    },
+    {
+     "en": "My friend is Senegalese. He speaks Wolof.",
+     "fr": "Mon ami est sénégalais. Il parle wolof."
+    },
+    {
+     "en": "She is going to Morocco next month.",
+     "fr": "Elle va au Maroc le mois prochain."
+    },
+    {
+     "en": "Ghana is a country in West Africa.",
+     "fr": "Le Ghana est un pays d'Afrique de l'Ouest."
+    },
+    {
+     "en": "Do you speak English? Yes, a little.",
+     "fr": "Parlez-vous anglais ? Oui, un peu."
+    },
+    {
+     "en": "The Americans speak English.",
+     "fr": "Les Américains parlent anglais."
+    },
+    {
+     "en": "What is your nationality?",
+     "fr": "Quelle est votre nationalité ?"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Hello! Where are you from?",
+     "fr": "Bonjour ! D'où viens-tu ?"
+    },
+    {
+     "who": 1,
+     "en": "I am from Mali. I am Malian. And you?",
+     "fr": "Je viens du Mali. Je suis malien. Et toi ?"
+    },
+    {
+     "who": 0,
+     "en": "I am from Senegal. I am Senegalese.",
+     "fr": "Je viens du Sénégal. Je suis sénégalais."
+    },
+    {
+     "who": 1,
+     "en": "What languages do you speak?",
+     "fr": "Quelles langues parles-tu ?"
+    },
+    {
+     "who": 0,
+     "en": "I speak Wolof, French and a little English.",
+     "fr": "Je parle wolof, français et un peu anglais."
+    },
+    {
+     "who": 1,
+     "en": "I speak Bambara, French and I am learning English.",
+     "fr": "Je parle bambara, français et j'apprends l'anglais."
+    },
+    {
+     "who": 0,
+     "en": "That is great! Where do you live now?",
+     "fr": "C'est super ! Où habites-tu maintenant ?"
+    },
+    {
+     "who": 1,
+     "en": "I live in Bamako. And you?",
+     "fr": "J'habite à Bamako. Et toi ?"
+    },
+    {
+     "who": 0,
+     "en": "I live in Dakar, but I am going to Bamako next week.",
+     "fr": "J'habite à Dakar, mais je vais à Bamako la semaine prochaine."
+    },
+    {
+     "who": 1,
+     "en": "Welcome to Mali!",
+     "fr": "Bienvenue au Mali !"
+    },
+    {
+     "who": 0,
+     "en": "Thank you. I am happy to visit.",
+     "fr": "Merci. Je suis content de visiter."
+    },
+    {
+     "who": 1,
+     "en": "Let's speak English together!",
+     "fr": "Parlons anglais ensemble !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Correct :",
+     "opts": [
+      "I am malian.",
+      "I am Malian.",
+      "I am from malian."
+     ],
+     "ans": 1,
+     "why": "Nationalité : majuscule."
+    },
+    {
+     "q": "I live ___ Mali.",
+     "opts": [
+      "in",
+      "at",
+      "to"
+     ],
+     "ans": 0,
+     "why": "I live in…"
+    },
+    {
+     "q": "Nationalité du Sénégal :",
+     "opts": [
+      "Senegalian",
+      "Senegalese",
+      "Senegals"
+     ],
+     "ans": 1,
+     "why": "Senegalese."
+    },
+    {
+     "q": "« Je parle français » :",
+     "opts": [
+      "I speak French.",
+      "I speak the French.",
+      "I speak in French."
+     ],
+     "ans": 0,
+     "why": "Pas d'article."
+    },
+    {
+     "q": "The ___ speak English. (les États-Unis)",
+     "opts": [
+      "Americans",
+      "americans",
+      "Amerikans"
+     ],
+     "ans": 0,
+     "why": "Majuscule : Americans."
+    },
+    {
+     "q": "Where are you ___ ?",
+     "opts": [
+      "from",
+      "of",
+      "at"
+     ],
+     "ans": 0,
+     "why": "Where are you from?"
+    },
+    {
+     "q": "« Je vais au Maroc » :",
+     "opts": [
+      "I am going to Morocco.",
+      "I go at Morocco.",
+      "I am going in Morocco."
+     ],
+     "ans": 0,
+     "why": "Going to + pays."
+    },
+    {
+     "q": "Langue du Mali (écrit correct) :",
+     "opts": [
+      "Bambara",
+      "bambara",
+      "BAMBARA"
+     ],
+     "ans": 0,
+     "why": "Majuscule initiale."
+    }
+   ]
+  },
+  {
+   "emoji": "😊",
+   "title": "Les émotions et la personnalité",
+   "titleBm": "Dusukunw ni mɔgɔ cogoya",
+   "explFr": "Un grand chapitre pour dire comment tu te sens et décrire le caractère des gens. Tu apprends aussi la différence entre bored et boring, le mot « very », et à demander comment est quelqu'un.",
+   "explBm": "Kuma caman i bɛ i ma cogo min ani mɔgɔ cogoya ɲɛfɔ.",
+   "rules": [
+    {
+     "fr": "Se sentir : I am / I feel + adjectif : I am happy. I feel tired. She feels sad. They are angry.",
+     "bm": "Se sentir : I am / I feel + adjectif : I am happy. I feel tired. She feels sad. They are angry."
+    },
+    {
+     "fr": "-ed ou -ing : l'adjectif en -ed décrit ce que JE ressens (I am bored, excited, tired, interested) ; en -ing il décrit la chose qui provoque la sensation (The film is boring, exciting, tiring, interesting).",
+     "bm": "-ed ou -ing : l'adjectif en -ed décrit ce que JE ressens (I am bored, excited, tired, interested) ; en -ing il décrit la chose qui provoque la sensation (The film is boring, exciting, tiring, interesting)."
+    },
+    {
+     "fr": "Renforcer ou nuancer : very / really / so (très), quite (assez), a bit / a little (un peu), too (trop). I am very happy. He is a bit shy. She is too tired.",
+     "bm": "Renforcer ou nuancer : very / really / so (très), quite (assez), a bit / a little (un peu), too (trop). I am very happy. He is a bit shy. She is too tired."
+    },
+    {
+     "fr": "What is he like? = Comment est-il de caractère ? → He is kind and funny. What does he look like? = À quoi ressemble-t-il (physique) ? → He is tall and thin. How is he? = Comment va-t-il ? → He is fine.",
+     "bm": "What is he like? = Comment est-il de caractère ? → He is kind and funny. What does he look like? = À quoi ressemble-t-il (physique) ? → He is tall and thin. How is he? = Comment va-t-il ? → He is fine."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« J'ai peur » = I am afraid (✗ I have fear). « J'ai honte » = I am ashamed. « J'ai raison » = I am right. « J'ai envie de » = I want to / I feel like.",
+     "bm": "« J'ai peur » = I am afraid (✗ I have fear). « J'ai honte » = I am ashamed. « J'ai raison » = I am right. « J'ai envie de » = I want to / I feel like."
+    },
+    {
+     "fr": "« Je suis fier de toi » = I am proud of you (préposition of). « Je suis intéressé par » = I am interested in. « Je suis content de » = I am happy about / with.",
+     "bm": "« Je suis fier de toi » = I am proud of you (préposition of). « Je suis intéressé par » = I am interested in. « Je suis content de » = I am happy about / with."
+    },
+    {
+     "fr": "« Je suis ennuyé » (ennuyé par un problème) ≠ « I am bored » (je m'ennuie). Fais attention à bored / boring.",
+     "bm": "« Je suis ennuyé » (ennuyé par un problème) ≠ « I am bored » (je m'ennuie). Fais attention à bored / boring."
+    }
+   ],
+   "words": [
+    {
+     "en": "happy",
+     "fr": "content",
+     "bm": "nisɔndiya"
+    },
+    {
+     "en": "sad",
+     "fr": "triste",
+     "bm": "dusu gɛlɛn"
+    },
+    {
+     "en": "angry",
+     "fr": "en colère",
+     "bm": "dusu kasi"
+    },
+    {
+     "en": "afraid",
+     "fr": "qui a peur",
+     "bm": "siranya"
+    },
+    {
+     "en": "surprised",
+     "fr": "surpris"
+    },
+    {
+     "en": "bored",
+     "fr": "qui s'ennuie"
+    },
+    {
+     "en": "excited",
+     "fr": "excité / enthousiaste"
+    },
+    {
+     "en": "nervous",
+     "fr": "nerveux / stressé"
+    },
+    {
+     "en": "proud",
+     "fr": "fier"
+    },
+    {
+     "en": "jealous",
+     "fr": "jaloux"
+    },
+    {
+     "en": "tired",
+     "fr": "fatigué",
+     "bm": "sɛgɛnnen"
+    },
+    {
+     "en": "worried",
+     "fr": "inquiet"
+    },
+    {
+     "en": "kind",
+     "fr": "gentil",
+     "bm": "ɲumɔgɔ"
+    },
+    {
+     "en": "generous",
+     "fr": "généreux"
+    },
+    {
+     "en": "honest",
+     "fr": "honnête"
+    },
+    {
+     "en": "polite",
+     "fr": "poli"
+    },
+    {
+     "en": "lazy",
+     "fr": "paresseux"
+    },
+    {
+     "en": "hard-working",
+     "fr": "travailleur"
+    },
+    {
+     "en": "shy",
+     "fr": "timide"
+    },
+    {
+     "en": "brave",
+     "fr": "courageux"
+    },
+    {
+     "en": "funny",
+     "fr": "drôle"
+    },
+    {
+     "en": "clever",
+     "fr": "intelligent"
+    },
+    {
+     "en": "friendly",
+     "fr": "sympathique"
+    },
+    {
+     "en": "patient",
+     "fr": "patient"
+    },
+    {
+     "en": "boring",
+     "fr": "ennuyeux"
+    },
+    {
+     "en": "exciting",
+     "fr": "passionnant"
+    },
+    {
+     "en": "interesting",
+     "fr": "intéressant"
+    },
+    {
+     "en": "tiring",
+     "fr": "fatigant"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "I am very happy today.",
+     "fr": "Je suis très content aujourd'hui."
+    },
+    {
+     "en": "She feels sad because her friend is leaving.",
+     "fr": "Elle est triste parce que son ami part."
+    },
+    {
+     "en": "I am afraid of snakes.",
+     "fr": "J'ai peur des serpents."
+    },
+    {
+     "en": "He is a bit shy but he is very kind.",
+     "fr": "Il est un peu timide mais très gentil."
+    },
+    {
+     "en": "The film is boring and I am bored.",
+     "fr": "Le film est ennuyeux et je m'ennuie."
+    },
+    {
+     "en": "I am interested in learning English.",
+     "fr": "Je m'intéresse à l'apprentissage de l'anglais."
+    },
+    {
+     "en": "My father is proud of me.",
+     "fr": "Mon père est fier de moi."
+    },
+    {
+     "en": "What is your teacher like? He is patient and funny.",
+     "fr": "Comment est ton professeur ? Il est patient et drôle."
+    },
+    {
+     "en": "She is too tired to cook.",
+     "fr": "Elle est trop fatiguée pour cuisiner."
+    },
+    {
+     "en": "I am excited about the trip.",
+     "fr": "Je suis enthousiaste pour le voyage."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "How do you feel today?",
+     "fr": "Comment te sens-tu aujourd'hui ?"
+    },
+    {
+     "who": 1,
+     "en": "I feel a bit tired but I am happy.",
+     "fr": "Je me sens un peu fatigué mais je suis content."
+    },
+    {
+     "who": 0,
+     "en": "Why are you happy?",
+     "fr": "Pourquoi es-tu content ?"
+    },
+    {
+     "who": 1,
+     "en": "My brother is coming home tomorrow. I am so excited!",
+     "fr": "Mon frère rentre demain. Je suis tellement enthousiaste !"
+    },
+    {
+     "who": 0,
+     "en": "That is great news. What is he like?",
+     "fr": "Super nouvelle. Comment est-il ?"
+    },
+    {
+     "who": 1,
+     "en": "He is funny, generous and very hard-working.",
+     "fr": "Il est drôle, généreux et très travailleur."
+    },
+    {
+     "who": 0,
+     "en": "And what does he look like?",
+     "fr": "Et à quoi ressemble-t-il ?"
+    },
+    {
+     "who": 1,
+     "en": "He is tall and thin, and he has a big smile.",
+     "fr": "Il est grand et mince, et il a un grand sourire."
+    },
+    {
+     "who": 0,
+     "en": "Are you afraid he will be tired after the trip?",
+     "fr": "As-tu peur qu'il soit fatigué après le voyage ?"
+    },
+    {
+     "who": 1,
+     "en": "A little, but he is strong and brave.",
+     "fr": "Un peu, mais il est fort et courageux."
+    },
+    {
+     "who": 0,
+     "en": "I am proud of you for helping him.",
+     "fr": "Je suis fier de toi de l'aider."
+    },
+    {
+     "who": 1,
+     "en": "Thank you. That makes me happy.",
+     "fr": "Merci. Ça me rend heureux."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« J'ai peur » :",
+     "opts": [
+      "I have fear",
+      "I am afraid",
+      "I am fear"
+     ],
+     "ans": 1,
+     "why": "I am afraid."
+    },
+    {
+     "q": "The film is ___ . (ennuyeux)",
+     "opts": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "ans": 1,
+     "why": "Chose → -ing."
+    },
+    {
+     "q": "I am ___ . (je m'ennuie)",
+     "opts": [
+      "bored",
+      "boring",
+      "bore"
+     ],
+     "ans": 0,
+     "why": "Personne → -ed."
+    },
+    {
+     "q": "« un peu timide » :",
+     "opts": [
+      "a bit shy",
+      "a many shy",
+      "too little shy"
+     ],
+     "ans": 0,
+     "why": "A bit shy."
+    },
+    {
+     "q": "What is he ___ ? (caractère)",
+     "opts": [
+      "like",
+      "look",
+      "as"
+     ],
+     "ans": 0,
+     "why": "What is he like?"
+    },
+    {
+     "q": "« fier de toi » :",
+     "opts": [
+      "proud of you",
+      "proud for you",
+      "proud with you"
+     ],
+     "ans": 0,
+     "why": "Proud of."
+    },
+    {
+     "q": "She is ___ tired to cook. (trop)",
+     "opts": [
+      "too",
+      "very",
+      "so many"
+     ],
+     "ans": 0,
+     "why": "Too tired to…"
+    },
+    {
+     "q": "« intéressé par » :",
+     "opts": [
+      "interested in",
+      "interested by",
+      "interested on"
+     ],
+     "ans": 0,
+     "why": "Interested in."
+    }
+   ]
+  }
+ ]
+}

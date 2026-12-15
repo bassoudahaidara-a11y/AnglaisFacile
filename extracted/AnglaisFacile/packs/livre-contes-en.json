@@ -1,0 +1,205 @@
+{
+ "id": "livre-contes-en",
+ "version": 1,
+ "course": "en",
+ "title": "Village Tales (English)",
+ "books": [
+  {
+   "title": "Village Tales (English)",
+   "emoji": "🐢",
+   "author": "Langues Facile",
+   "level": "A2",
+   "chapters": [
+    {
+     "title": "1. The dry season",
+     "emoji": "☀️",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "Long ago, there was a small village near a big river.",
+       "fr": "Il y a longtemps, il y avait un petit village près d'un grand fleuve."
+      },
+      {
+       "en": "In that village lived many animals: a hare, an elephant, a tortoise and a hyena.",
+       "fr": "Dans ce village vivaient beaucoup d'animaux : un lièvre, un éléphant, une tortue et une hyène."
+      },
+      {
+       "en": "One year, the rain did not come.",
+       "fr": "Une année, la pluie n'est pas venue."
+      },
+      {
+       "en": "The sun was hot and the river became very small.",
+       "fr": "Le soleil était brûlant et le fleuve est devenu tout petit."
+      },
+      {
+       "en": "The animals were thirsty and tired.",
+       "fr": "Les animaux avaient soif et étaient fatigués."
+      },
+      {
+       "en": "The hyena was greedy.",
+       "fr": "La hyène était gourmande et égoïste."
+      },
+      {
+       "en": "He found a deep well in the forest and said, \"This water is mine!\"",
+       "fr": "Il a trouvé un puits profond dans la forêt et a dit : « Cette eau est à moi ! »"
+      },
+      {
+       "en": "Every day he sat next to the well and watched it.",
+       "fr": "Chaque jour il s'asseyait à côté du puits et le surveillait."
+      },
+      {
+       "en": "The hare went to the hyena and asked, \"Please, can we drink a little water?\"",
+       "fr": "Le lièvre est allé voir la hyène et a demandé : « S'il te plaît, pouvons-nous boire un peu d'eau ? »"
+      },
+      {
+       "en": "The hyena laughed and said, \"No! Go away!\"",
+       "fr": "La hyène a ri et a dit : « Non ! Va-t'en ! »"
+      },
+      {
+       "en": "The elephant came too, and the hyena shouted, \"I do not share my water!\"",
+       "fr": "L'éléphant est venu aussi, et la hyène a crié : « Je ne partage pas mon eau ! »"
+      },
+      {
+       "en": "The animals went home sad.",
+       "fr": "Les animaux sont rentrés chez eux, tristes."
+      },
+      {
+       "en": "The tortoise was small and slow, but she was very wise.",
+       "fr": "La tortue était petite et lente, mais elle était très sage."
+      },
+      {
+       "en": "That night she thought about a plan.",
+       "fr": "Cette nuit-là, elle a réfléchi à un plan."
+      }
+     ]
+    },
+    {
+     "title": "2. The tortoise's plan",
+     "emoji": "💡",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "The next morning, she walked to the well.",
+       "fr": "Le lendemain matin, elle a marché jusqu'au puits."
+      },
+      {
+       "en": "The hyena said, \"Who are you? Go away, tortoise!\"",
+       "fr": "La hyène a dit : « Qui es-tu ? Va-t'en, tortue ! »"
+      },
+      {
+       "en": "She answered quietly, \"Hyena, I only want to tell you something important.\"",
+       "fr": "Elle a répondu doucement : « Hyène, je veux seulement te dire quelque chose d'important. »"
+      },
+      {
+       "en": "\"What is it?\" asked the hyena.",
+       "fr": "« Quoi ? » a demandé la hyène."
+      },
+      {
+       "en": "\"I know why your well is getting low,\" said the tortoise.",
+       "fr": "« Je sais pourquoi ton puits se vide », a dit la tortue."
+      },
+      {
+       "en": "\"Leaves and sand fall into it every day, and the water is getting dirty.\"",
+       "fr": "« Des feuilles et du sable tombent dedans chaque jour, et l'eau devient sale. »"
+      },
+      {
+       "en": "\"If you drink alone, you will have to clean it alone.\"",
+       "fr": "« Si tu bois seul, tu devras le nettoyer seul. »"
+      },
+      {
+       "en": "The hyena looked into the well. It was true: the water was dirty.",
+       "fr": "La hyène a regardé dans le puits. C'était vrai : l'eau était sale."
+      },
+      {
+       "en": "\"But I am tired,\" said the hyena. \"It is too much work.\"",
+       "fr": "« Mais je suis fatigué, a dit la hyène. C'est trop de travail. »"
+      },
+      {
+       "en": "\"I have a solution,\" said the tortoise. \"All the animals will clean the well with you.\"",
+       "fr": "« J'ai une solution, a dit la tortue. Tous les animaux nettoieront le puits avec toi. »"
+      },
+      {
+       "en": "\"In return, they will drink the clean water, and everyone will be strong.\"",
+       "fr": "« En échange, ils boiront l'eau propre et tout le monde sera fort. »"
+      },
+      {
+       "en": "The hyena thought for a long time.",
+       "fr": "La hyène a réfléchi longtemps."
+      },
+      {
+       "en": "He did not like to share, but he did not like dirty water either.",
+       "fr": "Il n'aimait pas partager, mais il n'aimait pas non plus l'eau sale."
+      },
+      {
+       "en": "Finally, he said, \"All right. Let us work together.\"",
+       "fr": "Finalement, il a dit : « D'accord. Travaillons ensemble. »"
+      },
+      {
+       "en": "The tortoise smiled and called all the animals.",
+       "fr": "La tortue a souri et a appelé tous les animaux."
+      }
+     ]
+    },
+    {
+     "title": "3. Sharing the well",
+     "emoji": "💧",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "They came with jars and bowls, cleaned the well and drank the cool water.",
+       "fr": "Ils sont venus avec des jarres et des bols, ont nettoyé le puits et ont bu l'eau fraîche."
+      },
+      {
+       "en": "The hare was happy, the elephant was happy, and the children laughed.",
+       "fr": "Le lièvre était content, l'éléphant était content et les enfants riaient."
+      },
+      {
+       "en": "The hyena watched them and felt something strange in his heart.",
+       "fr": "La hyène les a regardés et a ressenti quelque chose d'étrange dans son cœur."
+      },
+      {
+       "en": "For the first time, he saw happy faces around him.",
+       "fr": "Pour la première fois, il voyait des visages heureux autour de lui."
+      },
+      {
+       "en": "After a few days, the rain finally came.",
+       "fr": "Après quelques jours, la pluie est enfin venue."
+      },
+      {
+       "en": "The river was big again and the well was full.",
+       "fr": "Le fleuve était grand de nouveau et le puits était plein."
+      },
+      {
+       "en": "The hyena went to the tortoise and said, \"Thank you. I understand now.\"",
+       "fr": "La hyène est allée voir la tortue et a dit : « Merci. Je comprends maintenant. »"
+      },
+      {
+       "en": "\"I was greedy, and I was wrong.\"",
+       "fr": "« J'étais égoïste, et j'avais tort. »"
+      },
+      {
+       "en": "\"You were afraid,\" said the tortoise, \"and fear makes us selfish.\"",
+       "fr": "« Tu avais peur, a dit la tortue, et la peur nous rend égoïstes. »"
+      },
+      {
+       "en": "From that day, the hyena shared his well with everybody.",
+       "fr": "À partir de ce jour, la hyène a partagé son puits avec tout le monde."
+      },
+      {
+       "en": "The animals made a big feast, and the hyena sat at the table with them.",
+       "fr": "Les animaux ont fait un grand festin et la hyène s'est assise à table avec eux."
+      },
+      {
+       "en": "They say that the water in that village never ran out again.",
+       "fr": "On dit que l'eau de ce village n'a plus jamais manqué."
+      },
+      {
+       "en": "Moral: when we share, we are never poor; a clever mind and a kind heart can change anyone.",
+       "fr": "Morale : quand on partage, on n'est jamais pauvre ; un esprit sage et un cœur bon peuvent changer n'importe qui."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

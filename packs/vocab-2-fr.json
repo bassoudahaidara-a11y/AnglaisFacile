@@ -1,0 +1,988 @@
+{
+ "id": "vocab-2-fr",
+ "version": 1,
+ "course": "fr",
+ "title": "Vocabulaire 2 : argent, téléphone, école (français)",
+ "chapters": [
+  {
+   "emoji": "💰",
+   "title": "L'argent, la banque et les achats",
+   "titleBm": "Wari, banki ani sanni",
+   "explFr": "Un grand chapitre pour parler d'argent en français : payer, épargner, emprunter, aller à la banque, faire une demande de crédit, utiliser le mobile money et lire un reçu ou une facture.",
+   "explBm": "Kuma caman wari kan faransikan na : ka sara, ka mara, ka juru ta, ka taa banki la.",
+   "rules": [
+    {
+     "fr": "Verbes : payer, dépenser, économiser, épargner, emprunter (je prends), prêter (je donne), devoir de l'argent, rembourser, acheter, vendre, coûter, gagner, perdre.",
+     "bm": "Verbes : payer, dépenser, économiser, épargner, emprunter (je prends), prêter (je donne), devoir de l'argent, rembourser, acheter, vendre, coûter, gagner, perdre."
+    },
+    {
+     "fr": "À la banque : ouvrir un compte, déposer de l'argent, retirer de l'argent, consulter son solde, faire un virement, demander un crédit, envoyer / recevoir de l'argent par mobile money.",
+     "bm": "À la banque : ouvrir un compte, déposer de l'argent, retirer de l'argent, consulter son solde, faire un virement, demander un crédit, envoyer / recevoir de l'argent par mobile money."
+    },
+    {
+     "fr": "Dire les prix : Ça coûte mille cinq cents francs. C'est combien ? Quel est le prix ? C'est cher / bon marché / gratuit. Faire une réduction, un rabais.",
+     "bm": "Dire les prix : Ça coûte mille cinq cents francs. C'est combien ? Quel est le prix ? C'est cher / bon marché / gratuit. Faire une réduction, un rabais."
+    },
+    {
+     "fr": "Documents : un reçu (preuve de paiement), une facture (demande de paiement), un contrat, un relevé. Au marché : la monnaie, le rendu, le prix fixe, le dernier prix.",
+     "bm": "Documents : un reçu (preuve de paiement), une facture (demande de paiement), un contrat, un relevé. Au marché : la monnaie, le rendu, le prix fixe, le dernier prix."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Emprunter » (prendre) ≠ « prêter » (donner) : « Je t'emprunte dix mille francs » / « Je te prête dix mille francs ». C'est une faute très fréquente.",
+     "bm": "« Emprunter » (prendre) ≠ « prêter » (donner) : « Je t'emprunte dix mille francs » / « Je te prête dix mille francs ». C'est une faute très fréquente."
+    },
+    {
+     "fr": "« Je suis fauché » (familier) = je n'ai plus d'argent. À l'écrit, dis « je n'ai plus d'argent ». « Un billet » = papier-monnaie ; « une pièce » = monnaie en métal.",
+     "bm": "« Je suis fauché » (familier) = je n'ai plus d'argent. À l'écrit, dis « je n'ai plus d'argent ». « Un billet » = papier-monnaie ; « une pièce » = monnaie en métal."
+    },
+    {
+     "fr": "« Payer quelqu'un » (le vendeur) mais « payer quelque chose » (l'addition) : « Je paie le vendeur. Je paie l'addition. » Pas de « à » dans « payer la facture ».",
+     "bm": "« Payer quelqu'un » (le vendeur) mais « payer quelque chose » (l'addition) : « Je paie le vendeur. Je paie l'addition. » Pas de « à » dans « payer la facture »."
+    }
+   ],
+   "words": [
+    {
+     "en": "l'argent",
+     "fr": "monnaie utilisée pour acheter",
+     "bm": "wari"
+    },
+    {
+     "en": "la banque",
+     "fr": "institution pour garder l'argent",
+     "bm": "banki"
+    },
+    {
+     "en": "le compte",
+     "fr": "argent gardé à la banque"
+    },
+    {
+     "en": "le solde",
+     "fr": "argent qui reste sur le compte"
+    },
+    {
+     "en": "le crédit",
+     "fr": "argent prêté par la banque",
+     "bm": "juru"
+    },
+    {
+     "en": "le virement",
+     "fr": "envoi d'argent entre comptes"
+    },
+    {
+     "en": "déposer",
+     "fr": "mettre de l'argent"
+    },
+    {
+     "en": "retirer",
+     "fr": "prendre de l'argent"
+    },
+    {
+     "en": "emprunter",
+     "fr": "prendre de l'argent à quelqu'un"
+    },
+    {
+     "en": "prêter",
+     "fr": "donner de l'argent pour un temps"
+    },
+    {
+     "en": "rembourser",
+     "fr": "rendre l'argent emprunté"
+    },
+    {
+     "en": "économiser",
+     "fr": "mettre de côté"
+    },
+    {
+     "en": "dépenser",
+     "fr": "utiliser son argent"
+    },
+    {
+     "en": "coûter",
+     "fr": "avoir pour prix",
+     "bm": "sɔngɔ"
+    },
+    {
+     "en": "gagner",
+     "fr": "recevoir un salaire"
+    },
+    {
+     "en": "le reçu",
+     "fr": "preuve de paiement"
+    },
+    {
+     "en": "la facture",
+     "fr": "note à payer"
+    },
+    {
+     "en": "la monnaie",
+     "fr": "petites pièces rendues"
+    },
+    {
+     "en": "le billet",
+     "fr": "papier-monnaie"
+    },
+    {
+     "en": "la pièce",
+     "fr": "monnaie en métal"
+    },
+    {
+     "en": "le rabais",
+     "fr": "réduction du prix"
+    },
+    {
+     "en": "le prix fixe",
+     "fr": "prix qu'on ne peut pas discuter"
+    },
+    {
+     "en": "cher",
+     "fr": "qui coûte beaucoup"
+    },
+    {
+     "en": "gratuit",
+     "fr": "qui ne coûte rien"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Je voudrais ouvrir un compte, s'il vous plaît.",
+     "fr": "demande polie"
+    },
+    {
+     "en": "Je dépose cinquante mille francs.",
+     "fr": "déposer"
+    },
+    {
+     "en": "Je retire dix mille francs.",
+     "fr": "retirer"
+    },
+    {
+     "en": "Peux-tu me prêter dix mille francs ? Je te les rembourse demain.",
+     "fr": "prêter / rembourser"
+    },
+    {
+     "en": "J'emprunte un livre à la bibliothèque.",
+     "fr": "emprunter"
+    },
+    {
+     "en": "Je voudrais un reçu, s'il vous plaît.",
+     "fr": "reçu"
+    },
+    {
+     "en": "Ça coûte combien ? C'est mille francs.",
+     "fr": "prix"
+    },
+    {
+     "en": "Je paie l'addition et je garde la monnaie.",
+     "fr": "payer"
+    },
+    {
+     "en": "J'économise un peu d'argent chaque mois.",
+     "fr": "économiser"
+    },
+    {
+     "en": "Le solde de mon compte est bas.",
+     "fr": "solde"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Bonjour Monsieur, je voudrais ouvrir un compte.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Bonjour. Avez-vous une pièce d'identité ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, la voici.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci. Combien voulez-vous déposer ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Cinquante mille francs.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Très bien. Voulez-vous aussi une carte ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, et je voudrais utiliser le mobile money.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Pas de problème. Voici votre reçu.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Merci. Je peux retirer de l'argent demain ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, à tout moment.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Et si je dois emprunter de l'argent ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Vous pouvez demander un crédit. Je vous donne le formulaire.",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Je te ___ de l'argent. (je te donne pour un temps)",
+     "opts": [
+      "prête",
+      "emprunte",
+      "dois"
+     ],
+     "ans": 0,
+     "why": "Prêter = donner."
+    },
+    {
+     "q": "Je t'___ de l'argent. (je prends)",
+     "opts": [
+      "emprunte",
+      "prête",
+      "rends"
+     ],
+     "ans": 0,
+     "why": "Emprunter = prendre."
+    },
+    {
+     "q": "Pour mettre de l'argent à la banque :",
+     "opts": [
+      "déposer",
+      "retirer",
+      "gagner"
+     ],
+     "ans": 0,
+     "why": "Déposer."
+    },
+    {
+     "q": "Preuve de paiement :",
+     "opts": [
+      "un reçu",
+      "un contrat",
+      "un billet"
+     ],
+     "ans": 0,
+     "why": "Un reçu."
+    },
+    {
+     "q": "Papier-monnaie :",
+     "opts": [
+      "un billet",
+      "une pièce",
+      "un reçu"
+     ],
+     "ans": 0,
+     "why": "Un billet."
+    },
+    {
+     "q": "« Gratuit » veut dire :",
+     "opts": [
+      "qui ne coûte rien",
+      "très cher",
+      "pas cher"
+     ],
+     "ans": 0,
+     "why": "Gratuit = ne coûte rien."
+    },
+    {
+     "q": "Rendre l'argent emprunté :",
+     "opts": [
+      "rembourser",
+      "dépenser",
+      "économiser"
+     ],
+     "ans": 0,
+     "why": "Rembourser."
+    },
+    {
+     "q": "Argent qui reste :",
+     "opts": [
+      "le solde",
+      "la facture",
+      "le reçu"
+     ],
+     "ans": 0,
+     "why": "Le solde."
+    }
+   ]
+  },
+  {
+   "emoji": "📱",
+   "title": "Le téléphone, internet et la technologie",
+   "titleBm": "Telefɔni, internɛti ani tɛknolozi",
+   "explFr": "Un grand chapitre pour parler de ton téléphone, d'internet et des applications en français : appeler, envoyer un message, se connecter, télécharger, partager, résoudre un problème et écrire un message poli.",
+   "explBm": "Kuma caman telefɔni, internɛti ani applikasiyɔn kan faransikan na.",
+   "rules": [
+    {
+     "fr": "Au téléphone : appeler, répondre, raccrocher, laisser un message vocal, envoyer un SMS / un message, avoir du réseau, ne plus avoir de batterie, recharger son téléphone.",
+     "bm": "Au téléphone : appeler, répondre, raccrocher, laisser un message vocal, envoyer un SMS / un message, avoir du réseau, ne plus avoir de batterie, recharger son téléphone."
+    },
+    {
+     "fr": "Sur internet : se connecter au Wi-Fi, utiliser les données mobiles, ouvrir un site, chercher, télécharger, partager une photo, se connecter / se déconnecter, créer un compte, mot de passe.",
+     "bm": "Sur internet : se connecter au Wi-Fi, utiliser les données mobiles, ouvrir un site, chercher, télécharger, partager une photo, se connecter / se déconnecter, créer un compte, mot de passe."
+    },
+    {
+     "fr": "Phrases utiles : Je n'ai plus de batterie. Je n'arrive pas à me connecter. Mon téléphone est bloqué. J'ai oublié mon mot de passe. Pouvez-vous m'aider, s'il vous plaît ?",
+     "bm": "Phrases utiles : Je n'ai plus de batterie. Je n'arrive pas à me connecter. Mon téléphone est bloqué. J'ai oublié mon mot de passe. Pouvez-vous m'aider, s'il vous plaît ?"
+    },
+    {
+     "fr": "Parler poliment au téléphone : Allô, bonjour, ici Moussa. Pourrais-je parler à Monsieur Traoré ? Ne quittez pas. Je vous le passe. Pouvez-vous répéter, s'il vous plaît ? Je vous rappelle plus tard.",
+     "bm": "Parler poliment au téléphone : Allô, bonjour, ici Moussa. Pourrais-je parler à Monsieur Traoré ? Ne quittez pas. Je vous le passe. Pouvez-vous répéter, s'il vous plaît ? Je vous rappelle plus tard."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Appeler » (verbe) ≠ « s'appeler » (avoir pour nom). « Je t'appelle » = I call you ; « Je m'appelle Moussa » = my name is Moussa.",
+     "bm": "« Appeler » (verbe) ≠ « s'appeler » (avoir pour nom). « Je t'appelle » = I call you ; « Je m'appelle Moussa » = my name is Moussa."
+    },
+    {
+     "fr": "Mots anglais courants en français : un mail / un e-mail, le Wi-Fi, un smartphone, une application (une appli), un selfie, un message. À l'écrit formel, préfère « un courriel » (Canada) ou « un e-mail ».",
+     "bm": "Mots anglais courants en français : un mail / un e-mail, le Wi-Fi, un smartphone, une application (une appli), un selfie, un message. À l'écrit formel, préfère « un courriel » (Canada) ou « un e-mail »."
+    },
+    {
+     "fr": "« Télécharger » = prendre un fichier d'internet ; « téléverser » = envoyer un fichier sur internet (plus formel : « envoyer » ou « mettre en ligne »).",
+     "bm": "« Télécharger » = prendre un fichier d'internet ; « téléverser » = envoyer un fichier sur internet (plus formel : « envoyer » ou « mettre en ligne »)."
+    }
+   ],
+   "words": [
+    {
+     "en": "le téléphone",
+     "fr": "appareil pour appeler",
+     "bm": "telefɔni"
+    },
+    {
+     "en": "l'appel",
+     "fr": "action d'appeler",
+     "bm": "wele"
+    },
+    {
+     "en": "le message",
+     "fr": "texte envoyé",
+     "bm": "cakɛda"
+    },
+    {
+     "en": "le SMS",
+     "fr": "petit message écrit"
+    },
+    {
+     "en": "l'application",
+     "fr": "programme du téléphone"
+    },
+    {
+     "en": "le réseau",
+     "fr": "signal du téléphone"
+    },
+    {
+     "en": "le Wi-Fi",
+     "fr": "connexion internet sans fil"
+    },
+    {
+     "en": "les données mobiles",
+     "fr": "internet du forfait"
+    },
+    {
+     "en": "la batterie",
+     "fr": "énergie du téléphone"
+    },
+    {
+     "en": "le chargeur",
+     "fr": "pour recharger"
+    },
+    {
+     "en": "l'écran",
+     "fr": "partie qu'on regarde"
+    },
+    {
+     "en": "le mot de passe",
+     "fr": "code secret"
+    },
+    {
+     "en": "l'e-mail",
+     "fr": "message électronique"
+    },
+    {
+     "en": "télécharger",
+     "fr": "prendre un fichier sur internet"
+    },
+    {
+     "en": "partager",
+     "fr": "envoyer à d'autres personnes"
+    },
+    {
+     "en": "se connecter",
+     "fr": "entrer dans un compte"
+    },
+    {
+     "en": "raccrocher",
+     "fr": "finir l'appel"
+    },
+    {
+     "en": "répondre",
+     "fr": "prendre l'appel"
+    },
+    {
+     "en": "recharger",
+     "fr": "remettre de l'énergie"
+    },
+    {
+     "en": "bloqué",
+     "fr": "qui ne marche plus"
+    },
+    {
+     "en": "le forfait",
+     "fr": "abonnement du téléphone"
+    },
+    {
+     "en": "la photo",
+     "fr": "image prise avec le téléphone"
+    },
+    {
+     "en": "la vidéo",
+     "fr": "film"
+    },
+    {
+     "en": "le site",
+     "fr": "page sur internet"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Allô, bonjour, ici Moussa. Pourrais-je parler à Monsieur Traoré ?",
+     "fr": "appel poli"
+    },
+    {
+     "en": "Ne quittez pas, je vous le passe.",
+     "fr": "passer l'appel"
+    },
+    {
+     "en": "Je n'ai plus de batterie, je vous rappelle plus tard.",
+     "fr": "batterie"
+    },
+    {
+     "en": "Pouvez-vous répéter, s'il vous plaît ?",
+     "fr": "répéter"
+    },
+    {
+     "en": "Je n'arrive pas à me connecter au Wi-Fi.",
+     "fr": "problème"
+    },
+    {
+     "en": "J'ai oublié mon mot de passe.",
+     "fr": "mot de passe"
+    },
+    {
+     "en": "Peux-tu partager la photo avec moi ?",
+     "fr": "partager"
+    },
+    {
+     "en": "Je t'envoie un message ce soir.",
+     "fr": "message"
+    },
+    {
+     "en": "Télécharge l'application et crée un compte.",
+     "fr": "télécharger"
+    },
+    {
+     "en": "Mon téléphone est bloqué, tu peux m'aider ?",
+     "fr": "aide"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Allô, bonjour !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Bonjour, ici Moussa. Pourrais-je parler à Awa, s'il vous plaît ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ne quittez pas, je vous la passe.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Allô Moussa, ça va ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, et toi ? Je t'appelle pour t'aider avec ton téléphone.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci ! Je n'arrive plus à me connecter au Wi-Fi.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Est-ce que tu as le mot de passe ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Non, je l'ai oublié.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Regarde derrière le routeur, il est écrit là.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Ah, je l'ai trouvé ! Ça marche maintenant.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Super. Je dois raccrocher, je n'ai plus de batterie.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "D'accord, je te rappelle demain. Merci !",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pour finir l'appel :",
+     "opts": [
+      "raccrocher",
+      "répondre",
+      "télécharger"
+     ],
+     "ans": 0,
+     "why": "Raccrocher."
+    },
+    {
+     "q": "« Je m'appelle Moussa » :",
+     "opts": [
+      "avoir pour nom",
+      "téléphoner à Moussa",
+      "appeler Moussa"
+     ],
+     "ans": 0,
+     "why": "S'appeler = avoir pour nom."
+    },
+    {
+     "q": "Prendre un fichier sur internet :",
+     "opts": [
+      "télécharger",
+      "partager",
+      "raccrocher"
+     ],
+     "ans": 0,
+     "why": "Télécharger."
+    },
+    {
+     "q": "Code secret :",
+     "opts": [
+      "le mot de passe",
+      "le message",
+      "le forfait"
+     ],
+     "ans": 0,
+     "why": "Le mot de passe."
+    },
+    {
+     "q": "Poli pour demander une personne :",
+     "opts": [
+      "Pourrais-je parler à…",
+      "Donne-moi…",
+      "Où est…"
+     ],
+     "ans": 0,
+     "why": "Pourrais-je…"
+    },
+    {
+     "q": "Quand on n'a plus d'énergie :",
+     "opts": [
+      "batterie",
+      "écran",
+      "réseau"
+     ],
+     "ans": 0,
+     "why": "Batterie."
+    },
+    {
+     "q": "« Le chargeur » sert à :",
+     "opts": [
+      "recharger",
+      "télécharger",
+      "partager"
+     ],
+     "ans": 0,
+     "why": "Recharger."
+    },
+    {
+     "q": "« Un SMS » est :",
+     "opts": [
+      "un petit message écrit",
+      "une photo",
+      "un appel"
+     ],
+     "ans": 0,
+     "why": "SMS = message écrit."
+    }
+   ]
+  },
+  {
+   "emoji": "🎓",
+   "title": "L'école, les études et le travail",
+   "titleBm": "Kalanso, kalan ani baara",
+   "explFr": "Un grand chapitre pour parler de ton parcours : l'école, les matières, les examens, les diplômes, les études supérieures et le choix d'un métier. Tu apprends aussi à écrire une courte présentation de ton parcours.",
+   "explBm": "Kuma caman i ka kalan kan : kalanso, examen, diplɔmu ani baara sugandi.",
+   "rules": [
+    {
+     "fr": "L'école : l'école primaire, le collège, le lycée, l'université ; la classe, l'élève, l'étudiant, l'enseignant / le professeur, le directeur. Matières : les mathématiques, le français, l'anglais, l'histoire, la géographie, les sciences, l'informatique.",
+     "bm": "L'école : l'école primaire, le collège, le lycée, l'université ; la classe, l'élève, l'étudiant, l'enseignant / le professeur, le directeur. Matières : les mathématiques, le français, l'anglais, l'histoire, la géographie, les sciences, l'informatique."
+    },
+    {
+     "fr": "Examens : passer un examen, réussir / échouer à un examen, avoir une bonne note, obtenir son diplôme, le baccalauréat (le bac), la licence, le master. « J'ai réussi mon examen » ≠ « j'ai passé mon examen ».",
+     "bm": "Examens : passer un examen, réussir / échouer à un examen, avoir une bonne note, obtenir son diplôme, le baccalauréat (le bac), la licence, le master. « J'ai réussi mon examen » ≠ « j'ai passé mon examen »."
+    },
+    {
+     "fr": "Parler de son parcours : J'ai fait mes études à Bamako. J'étudie le droit depuis deux ans. J'ai obtenu mon diplôme en 2024. Je voudrais devenir infirmier / enseignant / ingénieur.",
+     "bm": "Parler de son parcours : J'ai fait mes études à Bamako. J'étudie le droit depuis deux ans. J'ai obtenu mon diplôme en 2024. Je voudrais devenir infirmier / enseignant / ingénieur."
+    },
+    {
+     "fr": "Présentation courte : Je m'appelle Moussa Traoré. J'ai vingt-cinq ans. J'ai fait mes études à Ségou. Aujourd'hui, je travaille comme vendeur et j'étudie l'anglais le soir.",
+     "bm": "Présentation courte : Je m'appelle Moussa Traoré. J'ai vingt-cinq ans. J'ai fait mes études à Ségou. Aujourd'hui, je travaille comme vendeur et j'étudie l'anglais le soir."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Passer un examen » = le faire (il peut être réussi ou raté). « Réussir un examen » = avoir la note suffisante. Ne dis pas « J'ai passé mon examen » si tu veux dire que tu as réussi.",
+     "bm": "« Passer un examen » = le faire (il peut être réussi ou raté). « Réussir un examen » = avoir la note suffisante. Ne dis pas « J'ai passé mon examen » si tu veux dire que tu as réussi."
+    },
+    {
+     "fr": "« Étudier » (apprendre un sujet) : j'étudie les mathématiques ; « faire des études » : il fait des études de médecine. « Apprendre » : j'apprends à lire. « Enseigner » : il enseigne l'histoire.",
+     "bm": "« Étudier » (apprendre un sujet) : j'étudie les mathématiques ; « faire des études » : il fait des études de médecine. « Apprendre » : j'apprends à lire. « Enseigner » : il enseigne l'histoire."
+    },
+    {
+     "fr": "« Un étudiant » = à l'université ; « un élève » = à l'école. « Le directeur » = chef de l'école. « Le professeur » (collège, lycée, université) ou « l'instituteur » (primaire).",
+     "bm": "« Un étudiant » = à l'université ; « un élève » = à l'école. « Le directeur » = chef de l'école. « Le professeur » (collège, lycée, université) ou « l'instituteur » (primaire)."
+    }
+   ],
+   "words": [
+    {
+     "en": "l'école",
+     "fr": "lieu pour apprendre",
+     "bm": "kalanso"
+    },
+    {
+     "en": "l'élève",
+     "fr": "enfant ou jeune à l'école",
+     "bm": "kalanden"
+    },
+    {
+     "en": "l'étudiant",
+     "fr": "personne à l'université"
+    },
+    {
+     "en": "l'enseignant",
+     "fr": "celui qui enseigne",
+     "bm": "karamɔgɔ"
+    },
+    {
+     "en": "le directeur",
+     "fr": "chef de l'école"
+    },
+    {
+     "en": "la classe",
+     "fr": "groupe d'élèves"
+    },
+    {
+     "en": "la matière",
+     "fr": "sujet étudié"
+    },
+    {
+     "en": "le devoir",
+     "fr": "travail à faire à la maison"
+    },
+    {
+     "en": "l'examen",
+     "fr": "épreuve pour réussir"
+    },
+    {
+     "en": "la note",
+     "fr": "résultat sur 20"
+    },
+    {
+     "en": "le diplôme",
+     "fr": "papier qui prouve les études"
+    },
+    {
+     "en": "le bac",
+     "fr": "examen de fin de lycée"
+    },
+    {
+     "en": "l'université",
+     "fr": "études après le lycée"
+    },
+    {
+     "en": "la licence",
+     "fr": "diplôme après 3 ans"
+    },
+    {
+     "en": "la bibliothèque",
+     "fr": "lieu avec des livres"
+    },
+    {
+     "en": "passer un examen",
+     "fr": "faire l'épreuve"
+    },
+    {
+     "en": "réussir",
+     "fr": "avoir un bon résultat"
+    },
+    {
+     "en": "échouer",
+     "fr": "ne pas réussir"
+    },
+    {
+     "en": "étudier",
+     "fr": "apprendre un sujet",
+     "bm": "kalan"
+    },
+    {
+     "en": "réviser",
+     "fr": "relire pour l'examen"
+    },
+    {
+     "en": "apprendre",
+     "fr": "acquérir une connaissance"
+    },
+    {
+     "en": "enseigner",
+     "fr": "donner un cours"
+    },
+    {
+     "en": "devenir",
+     "fr": "commencer à être"
+    },
+    {
+     "en": "le métier",
+     "fr": "travail qu'on fait"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Je passe mon examen lundi et je révise beaucoup.",
+     "fr": "passer / réviser"
+    },
+    {
+     "en": "J'ai réussi mon examen et j'ai obtenu mon diplôme.",
+     "fr": "réussir / obtenir"
+    },
+    {
+     "en": "Elle a échoué, mais elle va réessayer.",
+     "fr": "échouer"
+    },
+    {
+     "en": "J'étudie le droit depuis deux ans.",
+     "fr": "étudier"
+    },
+    {
+     "en": "Il fait des études de médecine à Bamako.",
+     "fr": "faire des études"
+    },
+    {
+     "en": "Je voudrais devenir enseignant.",
+     "fr": "devenir"
+    },
+    {
+     "en": "Mon professeur nous donne beaucoup de devoirs.",
+     "fr": "devoir"
+    },
+    {
+     "en": "Ma matière préférée est l'anglais.",
+     "fr": "matière"
+    },
+    {
+     "en": "J'ai fait mes études à Ségou.",
+     "fr": "parcours"
+    },
+    {
+     "en": "Je travaille comme vendeur et j'étudie le soir.",
+     "fr": "présentation"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Bonjour ! Qu'est-ce que tu étudies ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "J'étudie l'anglais et le français. Et toi ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Moi, je fais des études de droit à l'université.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu as un examen bientôt ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, je passe un examen lundi. Je dois beaucoup réviser.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu veux réviser avec moi à la bibliothèque ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Bonne idée ! À quelle heure ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "À quatre heures, après les cours.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "D'accord. J'espère que nous allons réussir !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Ne t'inquiète pas : si on étudie, on réussit.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Tu veux devenir quoi plus tard ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Je voudrais devenir avocat, et toi ?",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "J'ai ___ mon examen. (bonne note)",
+     "opts": [
+      "réussi",
+      "passé seulement",
+      "échoué"
+     ],
+     "ans": 0,
+     "why": "Réussir = avoir la note."
+    },
+    {
+     "q": "Un jeune qui va à l'université :",
+     "opts": [
+      "un étudiant",
+      "un élève",
+      "un directeur"
+     ],
+     "ans": 0,
+     "why": "Un étudiant."
+    },
+    {
+     "q": "Le papier qui prouve les études :",
+     "opts": [
+      "le diplôme",
+      "la note",
+      "le devoir"
+     ],
+     "ans": 0,
+     "why": "Le diplôme."
+    },
+    {
+     "q": "« Faire des études » veut dire :",
+     "opts": [
+      "étudier longtemps",
+      "passer l'été",
+      "enseigner"
+     ],
+     "ans": 0,
+     "why": "Étudier."
+    },
+    {
+     "q": "Relire pour l'examen :",
+     "opts": [
+      "réviser",
+      "échouer",
+      "devenir"
+     ],
+     "ans": 0,
+     "why": "Réviser."
+    },
+    {
+     "q": "Celui qui enseigne :",
+     "opts": [
+      "l'enseignant",
+      "l'élève",
+      "l'étudiant"
+     ],
+     "ans": 0,
+     "why": "L'enseignant."
+    },
+    {
+     "q": "Le chef de l'école :",
+     "opts": [
+      "le directeur",
+      "le bac",
+      "la licence"
+     ],
+     "ans": 0,
+     "why": "Le directeur."
+    },
+    {
+     "q": "Examen de fin de lycée :",
+     "opts": [
+      "le bac",
+      "la licence",
+      "le devoir"
+     ],
+     "ans": 0,
+     "why": "Le bac."
+    }
+   ]
+  }
+ ]
+}

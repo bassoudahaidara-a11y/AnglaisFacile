@@ -1,0 +1,985 @@
+{
+ "id": "vocab-3-fr",
+ "version": 1,
+ "course": "fr",
+ "title": "Pack 3 (français) : expressions, entretien, voyage",
+ "chapters": [
+  {
+   "emoji": "💬",
+   "title": "Les expressions courantes du français parlé",
+   "titleBm": "Faransi fɔlɔ kuma min bɛ ca",
+   "explFr": "Les francophones utilisent beaucoup d'expressions toutes faites dans la vie de tous les jours. Ce grand chapitre t'apprend les plus utiles, leur sens, quand les employer et comment répondre : pour comprendre vite et parler naturellement.",
+   "explBm": "Faransikan fɔlaw bɛ kuma fitinin caman kɛ don o don. I bɛ u kalan ka faamu teliya.",
+   "rules": [
+    {
+     "fr": "Saluer : Salut ! · Ça va ? · Quoi de neuf ? · Ça fait longtemps ! · Comment ça va ? Réponses : Ça va bien, merci. · Pas mal. · Comme d'habitude. · Plus ou moins.",
+     "bm": "Saluer : Salut ! · Ça va ? · Quoi de neuf ? · Ça fait longtemps ! · Comment ça va ? Réponses : Ça va bien, merci. · Pas mal. · Comme d'habitude. · Plus ou moins."
+    },
+    {
+     "fr": "Accepter / refuser : Bien sûr ! · Avec plaisir ! · Pas de souci. · Ça marche ! (d'accord) · D'accord. · Je voudrais bien, mais je ne peux pas. · Désolé, ce n'est pas possible.",
+     "bm": "Accepter / refuser : Bien sûr ! · Avec plaisir ! · Pas de souci. · Ça marche ! (d'accord) · D'accord. · Je voudrais bien, mais je ne peux pas. · Désolé, ce n'est pas possible."
+    },
+    {
+     "fr": "Réagir : Vraiment ? · Ah bon ? · Je vois. · C'est logique. · Tant mieux ! · Tant pis ! · Pas de panique. · Ça dépend. · Ça m'est égal. · Je n'en reviens pas !",
+     "bm": "Réagir : Vraiment ? · Ah bon ? · Je vois. · C'est logique. · Tant mieux ! · Tant pis ! · Pas de panique. · Ça dépend. · Ça m'est égal. · Je n'en reviens pas !"
+    },
+    {
+     "fr": "Souhaiter : Bonne chance ! · Bon courage ! · Bon appétit ! · Bonne journée ! · À tout à l'heure ! · À bientôt ! · Prends soin de toi. · Fais comme chez toi.",
+     "bm": "Souhaiter : Bonne chance ! · Bon courage ! · Bon appétit ! · Bonne journée ! · À tout à l'heure ! · À bientôt ! · Prends soin de toi. · Fais comme chez toi."
+    },
+    {
+     "fr": "S'excuser et remercier : Excuse-moi. · Pardon. · Désolé(e) pour le retard. · Merci beaucoup. · Je t'en prie. · De rien. · C'est gentil.",
+     "bm": "S'excuser et remercier : Excuse-moi. · Pardon. · Désolé(e) pour le retard. · Merci beaucoup. · Je t'en prie. · De rien. · C'est gentil."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Ça marche » = d'accord, c'est bon (familier). « Pas de souci » = ce n'est pas un problème. « Tant mieux » (heureusement) ≠ « tant pis » (c'est dommage, tant pis).",
+     "bm": "« Ça marche » = d'accord, c'est bon (familier). « Pas de souci » = ce n'est pas un problème. « Tant mieux » (heureusement) ≠ « tant pis » (c'est dommage, tant pis)."
+    },
+    {
+     "fr": "« Je suis fauché » = je n'ai plus d'argent (familier). « Ça m'est égal » = je n'ai pas de préférence. « Ça dépend » = tout n'est pas sûr. Ne dis pas « ça dépend de » sans complément : « Ça dépend du temps. »",
+     "bm": "« Je suis fauché » = je n'ai plus d'argent (familier). « Ça m'est égal » = je n'ai pas de préférence. « Ça dépend » = tout n'est pas sûr. Ne dis pas « ça dépend de » sans complément : « Ça dépend du temps. »"
+    },
+    {
+     "fr": "Avec une personne qu'on respecte : « Bonjour Monsieur, comment allez-vous ? » plutôt que « Salut, ça va ? ». Remplace « Ça marche » par « D'accord, très bien. »",
+     "bm": "Avec une personne qu'on respecte : « Bonjour Monsieur, comment allez-vous ? » plutôt que « Salut, ça va ? ». Remplace « Ça marche » par « D'accord, très bien. »"
+    }
+   ],
+   "words": [
+    {
+     "en": "Salut !",
+     "fr": "bonjour (familier)"
+    },
+    {
+     "en": "Ça va ?",
+     "fr": "comment vas-tu ?"
+    },
+    {
+     "en": "Quoi de neuf ?",
+     "fr": "des nouvelles ?"
+    },
+    {
+     "en": "Ça fait longtemps !",
+     "fr": "on ne s'est pas vus depuis longtemps"
+    },
+    {
+     "en": "Pas mal.",
+     "fr": "assez bien"
+    },
+    {
+     "en": "Comme d'habitude.",
+     "fr": "comme toujours"
+    },
+    {
+     "en": "Ça marche !",
+     "fr": "d'accord (familier)"
+    },
+    {
+     "en": "Avec plaisir !",
+     "fr": "oui, volontiers"
+    },
+    {
+     "en": "Pas de souci.",
+     "fr": "ce n'est pas un problème"
+    },
+    {
+     "en": "Ah bon ?",
+     "fr": "vraiment ? (surprise)"
+    },
+    {
+     "en": "Je vois.",
+     "fr": "je comprends"
+    },
+    {
+     "en": "Tant mieux !",
+     "fr": "heureusement"
+    },
+    {
+     "en": "Tant pis !",
+     "fr": "c'est dommage"
+    },
+    {
+     "en": "Pas de panique.",
+     "fr": "reste calme"
+    },
+    {
+     "en": "Ça dépend.",
+     "fr": "ce n'est pas sûr"
+    },
+    {
+     "en": "Ça m'est égal.",
+     "fr": "je n'ai pas de préférence"
+    },
+    {
+     "en": "Bonne chance !",
+     "fr": "je te souhaite de réussir"
+    },
+    {
+     "en": "Bon courage !",
+     "fr": "pour encourager"
+    },
+    {
+     "en": "À tout à l'heure !",
+     "fr": "à bientôt, dans peu de temps"
+    },
+    {
+     "en": "Fais comme chez toi.",
+     "fr": "sois à l'aise"
+    },
+    {
+     "en": "Je t'en prie.",
+     "fr": "réponse à merci"
+    },
+    {
+     "en": "C'est gentil.",
+     "fr": "merci pour ta gentillesse"
+    },
+    {
+     "en": "Désolé(e).",
+     "fr": "je m'excuse"
+    },
+    {
+     "en": "Je suis fauché.",
+     "fr": "je n'ai plus d'argent (familier)"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Salut ! Ça fait longtemps ! Ça va ?",
+     "fr": "Quand on retrouve un ami"
+    },
+    {
+     "en": "Pas mal, merci. Et toi ?",
+     "fr": "répondre à « ça va ? »"
+    },
+    {
+     "en": "On mange ensemble ce soir ? Ça marche !",
+     "fr": "accepter une invitation"
+    },
+    {
+     "en": "Désolé pour le retard. Pas de souci, on vient de commencer.",
+     "fr": "s'excuser / rassurer"
+    },
+    {
+     "en": "Tu préfères le riz ou le pain ? Ça m'est égal.",
+     "fr": "pas de préférence"
+    },
+    {
+     "en": "Il pleut, tant pis, on reste à la maison.",
+     "fr": "accepter un contretemps"
+    },
+    {
+     "en": "J'ai réussi mon examen ! Tant mieux, bravo !",
+     "fr": "réaction positive"
+    },
+    {
+     "en": "Ça dépend du temps qu'il fera demain.",
+     "fr": "ça dépend de…"
+    },
+    {
+     "en": "Entre, fais comme chez toi. Prends un thé.",
+     "fr": "accueillir"
+    },
+    {
+     "en": "Bonne chance pour demain ! Merci, à tout à l'heure !",
+     "fr": "souhaiter / saluer"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Salut Awa ! Ça fait longtemps !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Moussa ! Ça va ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Pas mal, merci. J'étudie le français tous les jours.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Super ! On s'entraîne ensemble ce soir ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ça marche ! À quelle heure ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Ça dépend, je finis le travail à six heures.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Pas de souci. On se retrouve à sept heures.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "D'accord. Désolé, je dois partir maintenant.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Pas de panique. Bon courage pour ton travail !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci, c'est gentil. À tout à l'heure !",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "À tout à l'heure !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Prends soin de toi.",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Ça marche ! » veut dire :",
+     "opts": [
+      "d'accord",
+      "c'est cassé",
+      "je marche"
+     ],
+     "ans": 0,
+     "why": "Ça marche = d'accord."
+    },
+    {
+     "q": "« Tant pis ! » veut dire :",
+     "opts": [
+      "c'est dommage, tant pis",
+      "tant mieux",
+      "pas du tout"
+     ],
+     "ans": 0,
+     "why": "Tant pis = c'est dommage."
+    },
+    {
+     "q": "« Je suis fauché » veut dire :",
+     "opts": [
+      "je n'ai plus d'argent",
+      "je suis fatigué",
+      "je suis en retard"
+     ],
+     "ans": 0,
+     "why": "Fauché = sans argent."
+    },
+    {
+     "q": "Réponse à « merci » :",
+     "opts": [
+      "Je t'en prie.",
+      "Bonne nuit.",
+      "Pardon."
+     ],
+     "ans": 0,
+     "why": "Je t'en prie."
+    },
+    {
+     "q": "« Ça m'est égal » :",
+     "opts": [
+      "je n'ai pas de préférence",
+      "je suis égal",
+      "c'est pareil que toi"
+     ],
+     "ans": 0,
+     "why": "Pas de préférence."
+    },
+    {
+     "q": "Pour souhaiter du courage :",
+     "opts": [
+      "Bon courage !",
+      "Bon appétit !",
+      "Bonne nuit !"
+     ],
+     "ans": 0,
+     "why": "Bon courage."
+    },
+    {
+     "q": "Poli avec un chef :",
+     "opts": [
+      "Bonjour Monsieur, comment allez-vous ?",
+      "Salut ça va ?",
+      "Quoi de neuf ?"
+     ],
+     "ans": 0,
+     "why": "Registre poli."
+    },
+    {
+     "q": "« Ah bon ? » exprime :",
+     "opts": [
+      "la surprise",
+      "la colère",
+      "la tristesse"
+     ],
+     "ans": 0,
+     "why": "Surprise."
+    }
+   ]
+  },
+  {
+   "emoji": "💼",
+   "title": "L'entretien d'embauche en français",
+   "titleBm": "Baara ɲini kuma faransikan na",
+   "explFr": "Un grand chapitre pour réussir un entretien d'embauche en français : te présenter, parler de ton expérience et de tes qualités, répondre aux questions les plus fréquentes, poser tes questions et terminer poliment.",
+   "explBm": "Kuma caman baara ɲini kuma kan faransikan na : i yɛrɛ jira, i ka baara kɔrɔ fɔ ani ka kuncɛ ni politesse ye.",
+   "rules": [
+    {
+     "fr": "Se présenter : Bonjour, merci de me recevoir. · Je m'appelle… · J'ai X ans d'expérience dans… · Je cherche un poste de… · Je suis motivé(e) et sérieux(se).",
+     "bm": "Se présenter : Bonjour, merci de me recevoir. · Je m'appelle… · J'ai X ans d'expérience dans… · Je cherche un poste de… · Je suis motivé(e) et sérieux(se)."
+    },
+    {
+     "fr": "Questions fréquentes : Parlez-moi de vous. · Pourquoi voulez-vous ce poste ? · Quels sont vos points forts ? vos points faibles ? · Où vous voyez-vous dans cinq ans ? · Pourquoi devrions-nous vous embaucher ? · Quand pouvez-vous commencer ?",
+     "bm": "Questions fréquentes : Parlez-moi de vous. · Pourquoi voulez-vous ce poste ? · Quels sont vos points forts ? vos points faibles ? · Où vous voyez-vous dans cinq ans ? · Pourquoi devrions-nous vous embaucher ? · Quand pouvez-vous commencer ?"
+    },
+    {
+     "fr": "Parler de son expérience (passé composé) : J'ai travaillé trois ans dans une boutique. · J'ai vendu des livres. · J'ai appris à parler aux clients. · J'ai dirigé une petite équipe.",
+     "bm": "Parler de son expérience (passé composé) : J'ai travaillé trois ans dans une boutique. · J'ai vendu des livres. · J'ai appris à parler aux clients. · J'ai dirigé une petite équipe."
+    },
+    {
+     "fr": "Qualités : fiable, ponctuel(le), organisé(e), honnête, travailleur(se), sérieux(se), dynamique, capable de travailler en équipe, apprend vite. Défauts (sans mentir) : je suis parfois trop perfectionniste. Je veux améliorer mon français écrit.",
+     "bm": "Qualités : fiable, ponctuel(le), organisé(e), honnête, travailleur(se), sérieux(se), dynamique, capable de travailler en équipe, apprend vite. Défauts (sans mentir) : je suis parfois trop perfectionniste. Je veux améliorer mon français écrit."
+    },
+    {
+     "fr": "Conclure : Merci pour votre temps. · J'attends votre réponse avec impatience. · Avez-vous des questions ? → Quels sont les horaires ? Quelles seraient mes missions ? Y a-t-il une formation ?",
+     "bm": "Conclure : Merci pour votre temps. · J'attends votre réponse avec impatience. · Avez-vous des questions ? → Quels sont les horaires ? Quelles seraient mes missions ? Y a-t-il une formation ?"
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Je cherche du travail » ou « Je cherche un emploi » ✓. « J'ai trois ans d'expériences » ✗ → « J'ai trois ans d'expérience » ✓ (au singulier dans cette expression).",
+     "bm": "« Je cherche du travail » ou « Je cherche un emploi » ✓. « J'ai trois ans d'expériences » ✗ → « J'ai trois ans d'expérience » ✓ (au singulier dans cette expression)."
+    },
+    {
+     "fr": "Utilise « vous » avec le recruteur et le conditionnel poli : « Je voudrais postuler », « Pourriez-vous répéter, s'il vous plaît ? ». Évite « Salut » et « Ça marche ».",
+     "bm": "Utilise « vous » avec le recruteur et le conditionnel poli : « Je voudrais postuler », « Pourriez-vous répéter, s'il vous plaît ? ». Évite « Salut » et « Ça marche »."
+    },
+    {
+     "fr": "Parle lentement, fais des phrases complètes, regarde la personne. Si tu ne comprends pas : « Pourriez-vous reformuler la question, s'il vous plaît ? »",
+     "bm": "Parle lentement, fais des phrases complètes, regarde la personne. Si tu ne comprends pas : « Pourriez-vous reformuler la question, s'il vous plaît ? »"
+    }
+   ],
+   "words": [
+    {
+     "en": "l'entretien",
+     "fr": "rendez-vous pour un emploi"
+    },
+    {
+     "en": "le candidat",
+     "fr": "personne qui postule"
+    },
+    {
+     "en": "l'employeur",
+     "fr": "celui qui embauche"
+    },
+    {
+     "en": "le poste",
+     "fr": "l'emploi proposé"
+    },
+    {
+     "en": "l'expérience",
+     "fr": "ce que tu as déjà fait"
+    },
+    {
+     "en": "les compétences",
+     "fr": "ce que tu sais bien faire"
+    },
+    {
+     "en": "le point fort",
+     "fr": "ta meilleure qualité"
+    },
+    {
+     "en": "le point faible",
+     "fr": "ce que tu dois améliorer"
+    },
+    {
+     "en": "fiable",
+     "fr": "en qui on peut avoir confiance"
+    },
+    {
+     "en": "ponctuel",
+     "fr": "toujours à l'heure"
+    },
+    {
+     "en": "sérieux",
+     "fr": "qui fait bien son travail"
+    },
+    {
+     "en": "dynamique",
+     "fr": "plein d'énergie"
+    },
+    {
+     "en": "le salaire",
+     "fr": "argent du travail"
+    },
+    {
+     "en": "les horaires",
+     "fr": "heures de travail"
+    },
+    {
+     "en": "le contrat",
+     "fr": "papier signé"
+    },
+    {
+     "en": "la formation",
+     "fr": "apprentissage au travail"
+    },
+    {
+     "en": "postuler",
+     "fr": "demander un emploi"
+    },
+    {
+     "en": "embaucher",
+     "fr": "donner un emploi"
+    },
+    {
+     "en": "diriger",
+     "fr": "être le chef"
+    },
+    {
+     "en": "s'améliorer",
+     "fr": "devenir meilleur"
+    },
+    {
+     "en": "disponible",
+     "fr": "libre pour commencer"
+    },
+    {
+     "en": "motivé",
+     "fr": "qui a envie de réussir"
+    },
+    {
+     "en": "la référence",
+     "fr": "avis d'un ancien patron"
+    },
+    {
+     "en": "le CV",
+     "fr": "document de ton parcours"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Bonjour, merci de me recevoir.",
+     "fr": "début poli"
+    },
+    {
+     "en": "J'ai trois ans d'expérience dans la vente.",
+     "fr": "expérience"
+    },
+    {
+     "en": "Je cherche un poste d'assistant de vente.",
+     "fr": "objectif"
+    },
+    {
+     "en": "Mes points forts sont l'honnêteté et le sérieux.",
+     "fr": "qualités"
+    },
+    {
+     "en": "J'apprends vite et je travaille bien en équipe.",
+     "fr": "qualités"
+    },
+    {
+     "en": "Je veux améliorer mon français écrit.",
+     "fr": "point faible honnête"
+    },
+    {
+     "en": "Je suis disponible à partir de lundi prochain.",
+     "fr": "disponibilité"
+    },
+    {
+     "en": "Quels sont les horaires de travail ?",
+     "fr": "poser une question"
+    },
+    {
+     "en": "Pourriez-vous reformuler la question, s'il vous plaît ?",
+     "fr": "demander de répéter"
+    },
+    {
+     "en": "Merci pour votre temps, j'attends votre réponse avec impatience.",
+     "fr": "conclure"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Bonjour, installez-vous, je vous en prie.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Bonjour, merci de me recevoir.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Parlez-moi de vous.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Je m'appelle Moussa. J'ai trois ans d'expérience dans une boutique.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Quels sont vos points forts ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Je suis honnête, ponctuel et j'apprends vite.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Pourquoi voulez-vous ce poste ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "J'aime travailler avec les clients et je veux progresser.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Quand pouvez-vous commencer ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Dès lundi prochain. Y a-t-il une formation ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, bien sûr. Merci d'être venu.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci pour votre temps. J'attends votre réponse avec impatience.",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pour demander un emploi :",
+     "opts": [
+      "postuler",
+      "embaucher",
+      "diriger"
+     ],
+     "ans": 0,
+     "why": "Postuler."
+    },
+    {
+     "q": "Celui qui donne l'emploi :",
+     "opts": [
+      "l'employeur",
+      "le candidat",
+      "le client"
+     ],
+     "ans": 0,
+     "why": "L'employeur."
+    },
+    {
+     "q": "« J'ai trois ans ___ expérience. »",
+     "opts": [
+      "d'",
+      "des",
+      "de les"
+     ],
+     "ans": 0,
+     "why": "D'expérience."
+    },
+    {
+     "q": "Poli avec le recruteur :",
+     "opts": [
+      "Pourriez-vous répéter, s'il vous plaît ?",
+      "Répète !",
+      "Quoi ?"
+     ],
+     "ans": 0,
+     "why": "Conditionnel poli."
+    },
+    {
+     "q": "Un point fort est :",
+     "opts": [
+      "une qualité",
+      "un défaut",
+      "une erreur"
+     ],
+     "ans": 0,
+     "why": "Qualité."
+    },
+    {
+     "q": "« Ponctuel » veut dire :",
+     "opts": [
+      "toujours à l'heure",
+      "toujours en retard",
+      "très fort"
+     ],
+     "ans": 0,
+     "why": "Ponctuel = à l'heure."
+    },
+    {
+     "q": "Au recruteur on dit :",
+     "opts": [
+      "vous",
+      "tu",
+      "toi"
+     ],
+     "ans": 0,
+     "why": "Vous."
+    },
+    {
+     "q": "Celui qui postule :",
+     "opts": [
+      "le candidat",
+      "l'employeur",
+      "le patron"
+     ],
+     "ans": 0,
+     "why": "Le candidat."
+    }
+   ]
+  },
+  {
+   "emoji": "✈️",
+   "title": "Voyage, aéroport et transports en français",
+   "titleBm": "Taama, avion yɔrɔ ani taama kɔnɔ faransikan na",
+   "explFr": "Un grand chapitre pour voyager en français : acheter un billet, s'enregistrer, passer la police et la douane, récupérer ses bagages, prendre un taxi, un bus ou un train, et demander de l'aide.",
+   "explBm": "Kuma caman taama kan faransikan na : biyɛ san, avion yɔrɔ la, douane ani dɛmɛ ɲini.",
+   "rules": [
+    {
+     "fr": "Au guichet : Je voudrais un billet pour…, s'il vous plaît. · Aller simple ou aller-retour ? · À quelle heure part le bus / le train / l'avion ? · Quel quai ? Quelle porte ? · Combien coûte le billet ?",
+     "bm": "Au guichet : Je voudrais un billet pour…, s'il vous plaît. · Aller simple ou aller-retour ? · À quelle heure part le bus / le train / l'avion ? · Quel quai ? Quelle porte ? · Combien coûte le billet ?"
+    },
+    {
+     "fr": "À l'aéroport : s'enregistrer, la carte d'embarquement, le contrôle des passeports, la sécurité, la porte, les départs, les arrivées, le retrait des bagages, un vol retardé, un vol annulé.",
+     "bm": "À l'aéroport : s'enregistrer, la carte d'embarquement, le contrôle des passeports, la sécurité, la porte, les départs, les arrivées, le retrait des bagages, un vol retardé, un vol annulé."
+    },
+    {
+     "fr": "Phrases utiles : Voici mon passeport. · Je suis ici pour le tourisme / le travail / les études. · Je resterai deux semaines. · Je n'ai rien à déclarer. · J'ai perdu mes bagages. · Où puis-je trouver un taxi ?",
+     "bm": "Phrases utiles : Voici mon passeport. · Je suis ici pour le tourisme / le travail / les études. · Je resterai deux semaines. · Je n'ai rien à déclarer. · J'ai perdu mes bagages. · Où puis-je trouver un taxi ?"
+    },
+    {
+     "fr": "Dans un taxi ou un bus : À l'aéroport, s'il vous plaît. · Combien de temps ça prend ? · Arrêtez-vous ici, s'il vous plaît. · Pouvez-vous ouvrir le coffre ? · Gardez la monnaie.",
+     "bm": "Dans un taxi ou un bus : À l'aéroport, s'il vous plaît. · Combien de temps ça prend ? · Arrêtez-vous ici, s'il vous plaît. · Pouvez-vous ouvrir le coffre ? · Gardez la monnaie."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Les bagages » : toujours au pluriel (✓ mes bagages, ✗ mon bagage pour toutes les valises). « Un voyage » (déplacement) ≠ « un voyageur » (personne). « Le vol » (en avion) ≠ « le vol » (cambriolage) : le contexte aide.",
+     "bm": "« Les bagages » : toujours au pluriel (✓ mes bagages, ✗ mon bagage pour toutes les valises). « Un voyage » (déplacement) ≠ « un voyageur » (personne). « Le vol » (en avion) ≠ « le vol » (cambriolage) : le contexte aide."
+    },
+    {
+     "fr": "« Aller-retour » = pour partir et revenir ; « aller simple » = pour partir seulement. « Un billet » (transport) ≠ « un billet » (papier-monnaie).",
+     "bm": "« Aller-retour » = pour partir et revenir ; « aller simple » = pour partir seulement. « Un billet » (transport) ≠ « un billet » (papier-monnaie)."
+    },
+    {
+     "fr": "Poli : « Je voudrais… », « Pourriez-vous… ? », « Excusez-moi, où est… ? » Remercie toujours : « Merci beaucoup, bonne journée ! »",
+     "bm": "Poli : « Je voudrais… », « Pourriez-vous… ? », « Excusez-moi, où est… ? » Remercie toujours : « Merci beaucoup, bonne journée ! »"
+    }
+   ],
+   "words": [
+    {
+     "en": "le billet",
+     "fr": "papier pour voyager"
+    },
+    {
+     "en": "le passeport",
+     "fr": "papier d'identité pour voyager"
+    },
+    {
+     "en": "la carte d'embarquement",
+     "fr": "papier pour monter dans l'avion"
+    },
+    {
+     "en": "le vol",
+     "fr": "voyage en avion"
+    },
+    {
+     "en": "la porte",
+     "fr": "endroit pour embarquer"
+    },
+    {
+     "en": "les départs",
+     "fr": "vols qui partent"
+    },
+    {
+     "en": "les arrivées",
+     "fr": "vols qui arrivent"
+    },
+    {
+     "en": "les bagages",
+     "fr": "valises et sacs"
+    },
+    {
+     "en": "le retrait des bagages",
+     "fr": "où on reprend ses valises"
+    },
+    {
+     "en": "la douane",
+     "fr": "contrôle des marchandises"
+    },
+    {
+     "en": "la sécurité",
+     "fr": "contrôle avant l'embarquement"
+    },
+    {
+     "en": "retardé",
+     "fr": "qui arrive en retard"
+    },
+    {
+     "en": "annulé",
+     "fr": "qui n'a pas lieu"
+    },
+    {
+     "en": "aller simple",
+     "fr": "billet pour partir"
+    },
+    {
+     "en": "aller-retour",
+     "fr": "billet pour partir et revenir"
+    },
+    {
+     "en": "le quai",
+     "fr": "endroit où on attend le train"
+    },
+    {
+     "en": "le tarif",
+     "fr": "prix du billet"
+    },
+    {
+     "en": "le taxi",
+     "fr": "voiture avec chauffeur"
+    },
+    {
+     "en": "le voyageur",
+     "fr": "personne qui voyage"
+    },
+    {
+     "en": "le touriste",
+     "fr": "personne qui visite un pays"
+    },
+    {
+     "en": "le visa",
+     "fr": "autorisation d'entrer dans un pays"
+    },
+    {
+     "en": "s'enregistrer",
+     "fr": "faire l'enregistrement"
+    },
+    {
+     "en": "embarquer",
+     "fr": "monter dans l'avion"
+    },
+    {
+     "en": "atterrir",
+     "fr": "arriver au sol"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Je voudrais un billet pour Dakar, s'il vous plaît.",
+     "fr": "au guichet"
+    },
+    {
+     "en": "Aller simple ou aller-retour ? Aller-retour, s'il vous plaît.",
+     "fr": "type de billet"
+    },
+    {
+     "en": "À quelle heure part le vol ?",
+     "fr": "horaire"
+    },
+    {
+     "en": "Quelle porte ? La porte douze.",
+     "fr": "porte d'embarquement"
+    },
+    {
+     "en": "Voici mon passeport et ma carte d'embarquement.",
+     "fr": "contrôle"
+    },
+    {
+     "en": "Je suis ici pour le tourisme et je resterai deux semaines.",
+     "fr": "police"
+    },
+    {
+     "en": "Je n'ai rien à déclarer.",
+     "fr": "douane"
+    },
+    {
+     "en": "Mon vol est retardé. Quelle est la nouvelle heure ?",
+     "fr": "retard"
+    },
+    {
+     "en": "J'ai perdu mes bagages. Pouvez-vous m'aider ?",
+     "fr": "bagages perdus"
+    },
+    {
+     "en": "À l'aéroport, s'il vous plaît. Combien de temps ça prend ?",
+     "fr": "taxi"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Suivant, s'il vous plaît. Passeport et billet ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Voilà.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Où allez-vous ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "À Paris, pour deux semaines.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Avez-vous des bagages à enregistrer ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, une valise.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Voici votre carte d'embarquement. Porte douze, embarquement à dix heures trente.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Mon vol est-il à l'heure ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Il a trente minutes de retard.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci. Où est le contrôle de sécurité ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Tout droit, puis à gauche.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Merci beaucoup. Bon vol !",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Pour partir seulement :",
+     "opts": [
+      "aller simple",
+      "aller-retour",
+      "aller double"
+     ],
+     "ans": 0,
+     "why": "Aller simple."
+    },
+    {
+     "q": "Papier pour monter dans l'avion :",
+     "opts": [
+      "la carte d'embarquement",
+      "le visa",
+      "le tarif"
+     ],
+     "ans": 0,
+     "why": "Carte d'embarquement."
+    },
+    {
+     "q": "Où reprend-on ses valises ?",
+     "opts": [
+      "au retrait des bagages",
+      "aux départs",
+      "à la douane"
+     ],
+     "ans": 0,
+     "why": "Retrait des bagages."
+    },
+    {
+     "q": "Un vol qui arrive en retard est :",
+     "opts": [
+      "retardé",
+      "annulé",
+      "atterri"
+     ],
+     "ans": 0,
+     "why": "Retardé."
+    },
+    {
+     "q": "Poli au guichet :",
+     "opts": [
+      "Je voudrais un billet, s'il vous plaît.",
+      "Donne un billet.",
+      "Billet !"
+     ],
+     "ans": 0,
+     "why": "Je voudrais…"
+    },
+    {
+     "q": "Personne qui visite un pays :",
+     "opts": [
+      "le touriste",
+      "le visa",
+      "le quai"
+     ],
+     "ans": 0,
+     "why": "Touriste."
+    },
+    {
+     "q": "« Les bagages » :",
+     "opts": [
+      "valises et sacs",
+      "billets",
+      "passeports"
+     ],
+     "ans": 0,
+     "why": "Valises et sacs."
+    },
+    {
+     "q": "Pour monter dans l'avion :",
+     "opts": [
+      "embarquer",
+      "atterrir",
+      "annuler"
+     ],
+     "ans": 0,
+     "why": "Embarquer."
+    }
+   ]
+  }
+ ]
+}

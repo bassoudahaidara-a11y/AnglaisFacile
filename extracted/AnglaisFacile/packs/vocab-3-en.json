@@ -1,0 +1,985 @@
+{
+ "id": "vocab-3-en",
+ "version": 1,
+ "course": "en",
+ "title": "Pack 3 (anglais) : expressions, entretien, voyage",
+ "chapters": [
+  {
+   "emoji": "💬",
+   "title": "Les expressions courantes de tous les jours",
+   "titleBm": "Kuma min bɛ ca don o don",
+   "explFr": "Les anglophones utilisent beaucoup de petites expressions toutes faites. Les connaître te fait comprendre plus vite et parler plus naturellement. Ce grand chapitre rassemble les expressions les plus utiles, avec leur sens, quand les utiliser et comment répondre.",
+   "explBm": "Angilɛkan fɔlaw bɛ kuma fitinin caman kɛ. Ni i b'u lɔn, i bɛ faamu teliya ani ka kuma ɲuman.",
+   "rules": [
+    {
+     "fr": "Saluer et prendre des nouvelles : What's up? (Quoi de neuf ?) · How's it going? (Ça va ?) · Long time no see! (Ça fait longtemps !) · Nice to see you again. Réponses : Not bad. · Pretty good. · Can't complain. · Same as usual.",
+     "bm": "Saluer et prendre des nouvelles : What's up? (Quoi de neuf ?) · How's it going? (Ça va ?) · Long time no see! (Ça fait longtemps !) · Nice to see you again. Réponses : Not bad. · Pretty good. · Can't complain. · Same as usual."
+    },
+    {
+     "fr": "Accepter et refuser : Sure! / Of course! (Bien sûr) · No problem. / No worries. (Pas de souci) · Sounds good. (Ça me va) · I'd love to, but I can't. (J'aimerais bien, mais je ne peux pas).",
+     "bm": "Accepter et refuser : Sure! / Of course! (Bien sûr) · No problem. / No worries. (Pas de souci) · Sounds good. (Ça me va) · I'd love to, but I can't. (J'aimerais bien, mais je ne peux pas)."
+    },
+    {
+     "fr": "Réagir : Really? (Vraiment ?) · I see. (Je comprends) · That makes sense. (C'est logique) · Never mind. (Laisse tomber) · It depends. (Ça dépend) · Fair enough. (Pas faux) · No way! (Pas possible !).",
+     "bm": "Réagir : Really? (Vraiment ?) · I see. (Je comprends) · That makes sense. (C'est logique) · Never mind. (Laisse tomber) · It depends. (Ça dépend) · Fair enough. (Pas faux) · No way! (Pas possible !)."
+    },
+    {
+     "fr": "Souhaiter et accueillir : Good luck! · Take care! · Take it easy. (Prends ton temps / Détends-toi) · Make yourself at home. (Fais comme chez toi) · Help yourself. (Sers-toi) · Keep in touch. (Reste en contact) · Cheers! (À ta santé ! / Merci).",
+     "bm": "Souhaiter et accueillir : Good luck! · Take care! · Take it easy. (Prends ton temps / Détends-toi) · Make yourself at home. (Fais comme chez toi) · Help yourself. (Sers-toi) · Keep in touch. (Reste en contact) · Cheers! (À ta santé ! / Merci)."
+    },
+    {
+     "fr": "S'excuser, remercier : Sorry about that. · My bad. (C'est ma faute) · Thanks a lot. · I really appreciate it. · You're welcome. · Don't mention it. (De rien)",
+     "bm": "S'excuser, remercier : Sorry about that. · My bad. (C'est ma faute) · Thanks a lot. · I really appreciate it. · You're welcome. · Don't mention it. (De rien)"
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Ça va ? » se dit « How are you? » (poli), « How's it going? » ou « What's up? » (décontracté). Réponds « Fine, thanks. And you? » ; ne réponds pas à « What's up? » par un long récit.",
+     "bm": "« Ça va ? » se dit « How are you? » (poli), « How's it going? » ou « What's up? » (décontracté). Réponds « Fine, thanks. And you? » ; ne réponds pas à « What's up? » par un long récit."
+    },
+    {
+     "fr": "« Pas de souci » = No problem / No worries. « Je t'en prie » = You're welcome / Don't mention it / My pleasure. « Merci beaucoup » = Thanks a lot / Thank you so much.",
+     "bm": "« Pas de souci » = No problem / No worries. « Je t'en prie » = You're welcome / Don't mention it / My pleasure. « Merci beaucoup » = Thanks a lot / Thank you so much."
+    },
+    {
+     "fr": "Ne traduis pas mot à mot : « It depends » (ça dépend), « I'm full » (j'ai trop mangé), « I'm broke » (je n'ai plus d'argent), « It's up to you » (c'est à toi de décider).",
+     "bm": "Ne traduis pas mot à mot : « It depends » (ça dépend), « I'm full » (j'ai trop mangé), « I'm broke » (je n'ai plus d'argent), « It's up to you » (c'est à toi de décider)."
+    }
+   ],
+   "words": [
+    {
+     "en": "What's up?",
+     "fr": "Quoi de neuf ? / Ça va ?"
+    },
+    {
+     "en": "How's it going?",
+     "fr": "Comment ça va ?"
+    },
+    {
+     "en": "Long time no see!",
+     "fr": "Ça fait longtemps !"
+    },
+    {
+     "en": "Not bad.",
+     "fr": "Pas mal."
+    },
+    {
+     "en": "No problem.",
+     "fr": "Pas de souci."
+    },
+    {
+     "en": "No worries.",
+     "fr": "Aucun souci."
+    },
+    {
+     "en": "Sounds good.",
+     "fr": "Ça me va / bonne idée."
+    },
+    {
+     "en": "Of course!",
+     "fr": "Bien sûr !"
+    },
+    {
+     "en": "I see.",
+     "fr": "Je vois / je comprends."
+    },
+    {
+     "en": "Never mind.",
+     "fr": "Laisse tomber."
+    },
+    {
+     "en": "It depends.",
+     "fr": "Ça dépend."
+    },
+    {
+     "en": "Fair enough.",
+     "fr": "C'est juste / d'accord."
+    },
+    {
+     "en": "No way!",
+     "fr": "Pas possible !"
+    },
+    {
+     "en": "Good luck!",
+     "fr": "Bonne chance !"
+    },
+    {
+     "en": "Take care!",
+     "fr": "Prends soin de toi !"
+    },
+    {
+     "en": "Take it easy.",
+     "fr": "Détends-toi / à plus."
+    },
+    {
+     "en": "Make yourself at home.",
+     "fr": "Fais comme chez toi."
+    },
+    {
+     "en": "Help yourself.",
+     "fr": "Sers-toi."
+    },
+    {
+     "en": "Keep in touch.",
+     "fr": "Restons en contact."
+    },
+    {
+     "en": "Cheers!",
+     "fr": "À ta santé ! / Merci !"
+    },
+    {
+     "en": "My bad.",
+     "fr": "C'est ma faute."
+    },
+    {
+     "en": "I appreciate it.",
+     "fr": "Je t'en remercie."
+    },
+    {
+     "en": "It's up to you.",
+     "fr": "C'est à toi de décider."
+    },
+    {
+     "en": "I'm broke.",
+     "fr": "Je n'ai plus d'argent."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Hey, long time no see! How's it going?",
+     "fr": "Salut, ça fait longtemps ! Comment ça va ?"
+    },
+    {
+     "en": "Not bad, thanks. And you?",
+     "fr": "Pas mal, merci. Et toi ?"
+    },
+    {
+     "en": "Want to eat together tonight? Sounds good!",
+     "fr": "On mange ensemble ce soir ? Ça me va !"
+    },
+    {
+     "en": "Sorry I'm late. No worries, we just started.",
+     "fr": "Désolé d'être en retard. Pas de souci, on vient de commencer."
+    },
+    {
+     "en": "Can you help me? Sure, no problem.",
+     "fr": "Peux-tu m'aider ? Bien sûr, pas de souci."
+    },
+    {
+     "en": "Which one do you prefer? It depends.",
+     "fr": "Lequel tu préfères ? Ça dépend."
+    },
+    {
+     "en": "I'm broke this month. Really? No way!",
+     "fr": "Je n'ai plus d'argent ce mois-ci. Vraiment ? Pas possible !"
+    },
+    {
+     "en": "Come in! Make yourself at home. Help yourself to some tea.",
+     "fr": "Entre ! Fais comme chez toi. Sers-toi du thé."
+    },
+    {
+     "en": "Good luck with your exam! Thanks a lot.",
+     "fr": "Bonne chance pour ton examen ! Merci beaucoup."
+    },
+    {
+     "en": "Take care and keep in touch!",
+     "fr": "Prends soin de toi et restons en contact !"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Hey Awa! Long time no see!",
+     "fr": "Salut Awa ! Ça fait longtemps !"
+    },
+    {
+     "who": 1,
+     "en": "Moussa! How's it going?",
+     "fr": "Moussa ! Comment ça va ?"
+    },
+    {
+     "who": 0,
+     "en": "Not bad, thanks. I'm studying English every day.",
+     "fr": "Pas mal, merci. J'étudie l'anglais chaque jour."
+    },
+    {
+     "who": 1,
+     "en": "That's great! Want to practise together tonight?",
+     "fr": "Super ! Tu veux t'entraîner ensemble ce soir ?"
+    },
+    {
+     "who": 0,
+     "en": "Sounds good. What time?",
+     "fr": "Ça me va. À quelle heure ?"
+    },
+    {
+     "who": 1,
+     "en": "It depends. I finish work at six.",
+     "fr": "Ça dépend. Je finis le travail à six heures."
+    },
+    {
+     "who": 0,
+     "en": "No problem. Let's meet at seven.",
+     "fr": "Pas de souci. Retrouvons-nous à sept heures."
+    },
+    {
+     "who": 1,
+     "en": "Perfect. Sorry, I have to go now.",
+     "fr": "Parfait. Désolé, je dois y aller."
+    },
+    {
+     "who": 0,
+     "en": "No worries. Take care!",
+     "fr": "Pas de souci. Prends soin de toi !"
+    },
+    {
+     "who": 1,
+     "en": "You too. Keep in touch!",
+     "fr": "Toi aussi. Restons en contact !"
+    },
+    {
+     "who": 0,
+     "en": "Cheers! See you tonight.",
+     "fr": "À ta santé ! À ce soir."
+    },
+    {
+     "who": 1,
+     "en": "See you!",
+     "fr": "À ce soir !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Pas de souci » :",
+     "opts": [
+      "No worries.",
+      "No money.",
+      "No time."
+     ],
+     "ans": 0,
+     "why": "No worries / no problem."
+    },
+    {
+     "q": "« Ça fait longtemps ! » :",
+     "opts": [
+      "Long time no see!",
+      "Long day today!",
+      "See you later!"
+     ],
+     "ans": 0,
+     "why": "Long time no see!"
+    },
+    {
+     "q": "« Ça dépend » :",
+     "opts": [
+      "It depends.",
+      "It deposits.",
+      "It depends on not."
+     ],
+     "ans": 0,
+     "why": "It depends."
+    },
+    {
+     "q": "« Sers-toi » :",
+     "opts": [
+      "Help yourself.",
+      "Help me.",
+      "Self help."
+     ],
+     "ans": 0,
+     "why": "Help yourself."
+    },
+    {
+     "q": "« Laisse tomber » :",
+     "opts": [
+      "Never mind.",
+      "Never mine.",
+      "No mind."
+     ],
+     "ans": 0,
+     "why": "Never mind."
+    },
+    {
+     "q": "« Bonne chance ! » :",
+     "opts": [
+      "Good luck!",
+      "Good lack!",
+      "Fine luck!"
+     ],
+     "ans": 0,
+     "why": "Good luck!"
+    },
+    {
+     "q": "« Je n'ai plus d'argent » (familier) :",
+     "opts": [
+      "I'm broke.",
+      "I'm break.",
+      "I'm bank."
+     ],
+     "ans": 0,
+     "why": "I'm broke."
+    },
+    {
+     "q": "« Fais comme chez toi » :",
+     "opts": [
+      "Make yourself at home.",
+      "Make your home.",
+      "Do home."
+     ],
+     "ans": 0,
+     "why": "Make yourself at home."
+    }
+   ]
+  },
+  {
+   "emoji": "💼",
+   "title": "L'entretien d'embauche en anglais",
+   "titleBm": "Baara ɲini kuma angilɛkan na",
+   "explFr": "Un grand chapitre pour réussir un entretien d'embauche en anglais : te présenter, parler de ton expérience et de tes qualités, répondre aux questions fréquentes, poser tes propres questions et conclure poliment.",
+   "explBm": "Kuma caman baara ɲini kuma kan angilɛkan na : i yɛrɛ jira, i ka baara kɔrɔ fɔ, jaabi ɲininkaliw ma ani ka kuncɛ ni politesse ye.",
+   "rules": [
+    {
+     "fr": "Se présenter : Thank you for having me. · My name is… and I am from… · I have X years of experience in… · I am looking for a job as… · I am motivated and hard-working.",
+     "bm": "Se présenter : Thank you for having me. · My name is… and I am from… · I have X years of experience in… · I am looking for a job as… · I am motivated and hard-working."
+    },
+    {
+     "fr": "Questions fréquentes : Tell me about yourself. · Why do you want this job? · What are your strengths / weaknesses? · Where do you see yourself in five years? · Why should we hire you? · When can you start?",
+     "bm": "Questions fréquentes : Tell me about yourself. · Why do you want this job? · What are your strengths / weaknesses? · Where do you see yourself in five years? · Why should we hire you? · When can you start?"
+    },
+    {
+     "fr": "Parler de son expérience (passé simple + present perfect) : I worked in a shop for three years. · I have sold books and magazines. · I learned to talk to customers. · I have managed a small team.",
+     "bm": "Parler de son expérience (passé simple + present perfect) : I worked in a shop for three years. · I have sold books and magazines. · I learned to talk to customers. · I have managed a small team."
+    },
+    {
+     "fr": "Qualités : reliable (fiable), punctual (ponctuel), organised, honest, hard-working, team player, quick learner (apprend vite), good with customers. Faiblesses (sans mentir) : I am sometimes too perfectionist. I am improving my English.",
+     "bm": "Qualités : reliable (fiable), punctual (ponctuel), organised, honest, hard-working, team player, quick learner (apprend vite), good with customers. Faiblesses (sans mentir) : I am sometimes too perfectionist. I am improving my English."
+    },
+    {
+     "fr": "Conclure : Thank you for your time. · I look forward to hearing from you. · Do you have any questions for me? → What are the working hours? · What would my tasks be? · Is there training?",
+     "bm": "Conclure : Thank you for your time. · I look forward to hearing from you. · Do you have any questions for me? → What are the working hours? · What would my tasks be? · Is there training?"
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« J'ai trois ans d'expérience » = I have three years of experience (✗ I have three years of experiences ; experience est indénombrable). « Je suis motivé » = I am motivated.",
+     "bm": "« J'ai trois ans d'expérience » = I have three years of experience (✗ I have three years of experiences ; experience est indénombrable). « Je suis motivé » = I am motivated."
+    },
+    {
+     "fr": "« Postuler à un emploi » = apply for a job. « Un CV » = a CV / a résumé. « Un entretien » = an interview (✗ an entertainment). « Un poste » = a position / a job.",
+     "bm": "« Postuler à un emploi » = apply for a job. « Un CV » = a CV / a résumé. « Un entretien » = an interview (✗ an entertainment). « Un poste » = a position / a job."
+    },
+    {
+     "fr": "Reste honnête et simple : phrases courtes, sourire, regard, voix claire. Si tu ne comprends pas : « Could you repeat that, please? » ou « Could you speak more slowly, please? »",
+     "bm": "Reste honnête et simple : phrases courtes, sourire, regard, voix claire. Si tu ne comprends pas : « Could you repeat that, please? » ou « Could you speak more slowly, please? »"
+    }
+   ],
+   "words": [
+    {
+     "en": "interview",
+     "fr": "entretien"
+    },
+    {
+     "en": "candidate",
+     "fr": "candidat"
+    },
+    {
+     "en": "employer",
+     "fr": "employeur"
+    },
+    {
+     "en": "position",
+     "fr": "poste"
+    },
+    {
+     "en": "experience",
+     "fr": "expérience"
+    },
+    {
+     "en": "skills",
+     "fr": "compétences"
+    },
+    {
+     "en": "strength",
+     "fr": "point fort"
+    },
+    {
+     "en": "weakness",
+     "fr": "point faible"
+    },
+    {
+     "en": "reliable",
+     "fr": "fiable"
+    },
+    {
+     "en": "punctual",
+     "fr": "ponctuel"
+    },
+    {
+     "en": "team player",
+     "fr": "qui travaille bien en équipe"
+    },
+    {
+     "en": "quick learner",
+     "fr": "qui apprend vite"
+    },
+    {
+     "en": "salary",
+     "fr": "salaire"
+    },
+    {
+     "en": "working hours",
+     "fr": "horaires"
+    },
+    {
+     "en": "contract",
+     "fr": "contrat"
+    },
+    {
+     "en": "training",
+     "fr": "formation"
+    },
+    {
+     "en": "apply for",
+     "fr": "postuler à"
+    },
+    {
+     "en": "hire",
+     "fr": "embaucher"
+    },
+    {
+     "en": "manage",
+     "fr": "diriger / gérer"
+    },
+    {
+     "en": "improve",
+     "fr": "s'améliorer"
+    },
+    {
+     "en": "customer",
+     "fr": "client"
+    },
+    {
+     "en": "motivated",
+     "fr": "motivé"
+    },
+    {
+     "en": "available",
+     "fr": "disponible"
+    },
+    {
+     "en": "reference",
+     "fr": "référence / recommandation"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Thank you for having me.",
+     "fr": "Merci de me recevoir."
+    },
+    {
+     "en": "I have three years of experience in sales.",
+     "fr": "J'ai trois ans d'expérience dans la vente."
+    },
+    {
+     "en": "I am looking for a job as a sales assistant.",
+     "fr": "Je cherche un emploi d'assistant de vente."
+    },
+    {
+     "en": "My strengths are honesty and hard work.",
+     "fr": "Mes points forts sont l'honnêteté et le travail."
+    },
+    {
+     "en": "I am a quick learner and a team player.",
+     "fr": "J'apprends vite et je travaille bien en équipe."
+    },
+    {
+     "en": "I am improving my English every day.",
+     "fr": "J'améliore mon anglais chaque jour."
+    },
+    {
+     "en": "I can start next Monday.",
+     "fr": "Je peux commencer lundi prochain."
+    },
+    {
+     "en": "What are the working hours?",
+     "fr": "Quels sont les horaires de travail ?"
+    },
+    {
+     "en": "Could you repeat that, please?",
+     "fr": "Pouvez-vous répéter, s'il vous plaît ?"
+    },
+    {
+     "en": "Thank you for your time. I look forward to hearing from you.",
+     "fr": "Merci pour votre temps. J'attends votre réponse avec impatience."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Good morning. Please have a seat.",
+     "fr": "Bonjour. Asseyez-vous, je vous prie."
+    },
+    {
+     "who": 1,
+     "en": "Good morning. Thank you for having me.",
+     "fr": "Bonjour. Merci de me recevoir."
+    },
+    {
+     "who": 0,
+     "en": "Tell me about yourself.",
+     "fr": "Parlez-moi de vous."
+    },
+    {
+     "who": 1,
+     "en": "My name is Moussa. I have three years of experience in a shop.",
+     "fr": "Je m'appelle Moussa. J'ai trois ans d'expérience dans une boutique."
+    },
+    {
+     "who": 0,
+     "en": "What are your strengths?",
+     "fr": "Quels sont vos points forts ?"
+    },
+    {
+     "who": 1,
+     "en": "I am honest, punctual and a quick learner.",
+     "fr": "Je suis honnête, ponctuel et j'apprends vite."
+    },
+    {
+     "who": 0,
+     "en": "Why do you want this job?",
+     "fr": "Pourquoi voulez-vous ce poste ?"
+    },
+    {
+     "who": 1,
+     "en": "Because I like working with customers and I want to grow.",
+     "fr": "Parce que j'aime travailler avec les clients et je veux progresser."
+    },
+    {
+     "who": 0,
+     "en": "When can you start?",
+     "fr": "Quand pouvez-vous commencer ?"
+    },
+    {
+     "who": 1,
+     "en": "I can start next Monday. Do you have training?",
+     "fr": "Je peux commencer lundi prochain. Y a-t-il une formation ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, we do. Thank you for coming.",
+     "fr": "Oui. Merci d'être venu."
+    },
+    {
+     "who": 1,
+     "en": "Thank you for your time. I look forward to hearing from you.",
+     "fr": "Merci pour votre temps. J'attends votre réponse."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Postuler à un emploi » :",
+     "opts": [
+      "apply for a job",
+      "apply a job",
+      "ask a job to"
+     ],
+     "ans": 0,
+     "why": "Apply for."
+    },
+    {
+     "q": "« J'ai trois ans d'expérience » :",
+     "opts": [
+      "I have three years of experience.",
+      "I have three years of experiences.",
+      "I am three years experienced."
+     ],
+     "ans": 0,
+     "why": "Experience : pas de s."
+    },
+    {
+     "q": "« Entretien d'embauche » :",
+     "opts": [
+      "job interview",
+      "job entertainment",
+      "job meeting only"
+     ],
+     "ans": 0,
+     "why": "Job interview."
+    },
+    {
+     "q": "« Je peux commencer lundi » :",
+     "opts": [
+      "I can start on Monday.",
+      "I can begin at Monday.",
+      "I start can Monday."
+     ],
+     "ans": 0,
+     "why": "On Monday."
+    },
+    {
+     "q": "« Un point fort » :",
+     "opts": [
+      "a strength",
+      "a strong point only",
+      "a force"
+     ],
+     "ans": 0,
+     "why": "Strength."
+    },
+    {
+     "q": "Si tu ne comprends pas :",
+     "opts": [
+      "Could you repeat that, please?",
+      "What?",
+      "Repeat!"
+     ],
+     "ans": 0,
+     "why": "Poli."
+    },
+    {
+     "q": "« Je suis ponctuel » :",
+     "opts": [
+      "I am punctual.",
+      "I am punctually.",
+      "I am punctuality."
+     ],
+     "ans": 0,
+     "why": "Punctual (adjectif)."
+    },
+    {
+     "q": "« Horaires de travail » :",
+     "opts": [
+      "working hours",
+      "work clocks",
+      "job times"
+     ],
+     "ans": 0,
+     "why": "Working hours."
+    }
+   ]
+  },
+  {
+   "emoji": "✈️",
+   "title": "Voyage, aéroport et transports en anglais",
+   "titleBm": "Taama, avion yɔrɔ ani taama kɔnɔ",
+   "explFr": "Un grand chapitre pour voyager avec confiance : acheter un billet, s'enregistrer à l'aéroport, passer la police et la douane, récupérer ses bagages, prendre un taxi ou un bus et demander de l'aide.",
+   "explBm": "Kuma caman taama kan : biyɛ san, avion yɔrɔ la, polisi ni douane ɲɛ ani ka dɛmɛ ɲini.",
+   "rules": [
+    {
+     "fr": "Au guichet : I would like a ticket to…, please. · One way or return? (Aller simple ou aller-retour ?) · What time does the bus / train / flight leave? · Which platform / gate? · How much is the fare?",
+     "bm": "Au guichet : I would like a ticket to…, please. · One way or return? (Aller simple ou aller-retour ?) · What time does the bus / train / flight leave? · Which platform / gate? · How much is the fare?"
+    },
+    {
+     "fr": "À l'aéroport : check in (s'enregistrer), boarding pass (carte d'embarquement), passport control, security, gate, departures (départs), arrivals (arrivées), baggage claim (retrait des bagages), delayed (retardé), cancelled.",
+     "bm": "À l'aéroport : check in (s'enregistrer), boarding pass (carte d'embarquement), passport control, security, gate, departures (départs), arrivals (arrivées), baggage claim (retrait des bagages), delayed (retardé), cancelled."
+    },
+    {
+     "fr": "Phrases utiles : Here is my passport. · I am here for tourism / business / study. · I will stay for two weeks. · I have nothing to declare. · I have lost my luggage. · Where can I find a taxi?",
+     "bm": "Phrases utiles : Here is my passport. · I am here for tourism / business / study. · I will stay for two weeks. · I have nothing to declare. · I have lost my luggage. · Where can I find a taxi?"
+    },
+    {
+     "fr": "Dans le taxi ou le bus : To the airport, please. · How long does it take? · Please stop here. · Could you open the trunk? · Keep the change.",
+     "bm": "Dans le taxi ou le bus : To the airport, please. · How long does it take? · Please stop here. · Could you open the trunk? · Keep the change."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Un billet » = a ticket ; « un billet d'avion » = a flight ticket ; « un passeport » = a passport ; « les bagages » = luggage / baggage (sans s) : ✗ luggages.",
+     "bm": "« Un billet » = a ticket ; « un billet d'avion » = a flight ticket ; « un passeport » = a passport ; « les bagages » = luggage / baggage (sans s) : ✗ luggages."
+    },
+    {
+     "fr": "« Aller simple » = one-way ticket ; « aller-retour » = return ticket (UK) / round-trip ticket (US). « Un vol » = a flight ; « un voyage » = a trip / a journey ; « un voyageur » = a traveller.",
+     "bm": "« Aller simple » = one-way ticket ; « aller-retour » = return ticket (UK) / round-trip ticket (US). « Un vol » = a flight ; « un voyage » = a trip / a journey ; « un voyageur » = a traveller."
+    },
+    {
+     "fr": "« Je voudrais » = I would like (poli). « Où est la porte 12 ? » = Where is gate 12? « Mon vol est retardé » = My flight is delayed.",
+     "bm": "« Je voudrais » = I would like (poli). « Où est la porte 12 ? » = Where is gate 12? « Mon vol est retardé » = My flight is delayed."
+    }
+   ],
+   "words": [
+    {
+     "en": "ticket",
+     "fr": "billet"
+    },
+    {
+     "en": "passport",
+     "fr": "passeport"
+    },
+    {
+     "en": "boarding pass",
+     "fr": "carte d'embarquement"
+    },
+    {
+     "en": "flight",
+     "fr": "vol"
+    },
+    {
+     "en": "gate",
+     "fr": "porte d'embarquement"
+    },
+    {
+     "en": "departures",
+     "fr": "départs"
+    },
+    {
+     "en": "arrivals",
+     "fr": "arrivées"
+    },
+    {
+     "en": "luggage",
+     "fr": "bagages"
+    },
+    {
+     "en": "baggage claim",
+     "fr": "retrait des bagages"
+    },
+    {
+     "en": "customs",
+     "fr": "douane"
+    },
+    {
+     "en": "security",
+     "fr": "contrôle de sécurité"
+    },
+    {
+     "en": "delayed",
+     "fr": "retardé"
+    },
+    {
+     "en": "cancelled",
+     "fr": "annulé"
+    },
+    {
+     "en": "one-way",
+     "fr": "aller simple"
+    },
+    {
+     "en": "return",
+     "fr": "aller-retour"
+    },
+    {
+     "en": "platform",
+     "fr": "quai"
+    },
+    {
+     "en": "fare",
+     "fr": "tarif"
+    },
+    {
+     "en": "taxi",
+     "fr": "taxi"
+    },
+    {
+     "en": "traveller",
+     "fr": "voyageur"
+    },
+    {
+     "en": "tourist",
+     "fr": "touriste"
+    },
+    {
+     "en": "visa",
+     "fr": "visa"
+    },
+    {
+     "en": "check in",
+     "fr": "s'enregistrer"
+    },
+    {
+     "en": "board",
+     "fr": "embarquer"
+    },
+    {
+     "en": "land",
+     "fr": "atterrir"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "I would like a ticket to Dakar, please.",
+     "fr": "Je voudrais un billet pour Dakar, s'il vous plaît."
+    },
+    {
+     "en": "One way or return? Return, please.",
+     "fr": "Aller simple ou aller-retour ? Aller-retour, s'il vous plaît."
+    },
+    {
+     "en": "What time does the flight leave?",
+     "fr": "À quelle heure part le vol ?"
+    },
+    {
+     "en": "Which gate is it? Gate twelve.",
+     "fr": "Quelle porte ? La porte douze."
+    },
+    {
+     "en": "Here is my passport and my boarding pass.",
+     "fr": "Voici mon passeport et ma carte d'embarquement."
+    },
+    {
+     "en": "I am here for tourism. I will stay for two weeks.",
+     "fr": "Je suis ici pour le tourisme. Je resterai deux semaines."
+    },
+    {
+     "en": "I have nothing to declare.",
+     "fr": "Je n'ai rien à déclarer."
+    },
+    {
+     "en": "My flight is delayed. What is the new time?",
+     "fr": "Mon vol est retardé. Quelle est la nouvelle heure ?"
+    },
+    {
+     "en": "I have lost my luggage. Can you help me?",
+     "fr": "J'ai perdu mes bagages. Pouvez-vous m'aider ?"
+    },
+    {
+     "en": "To the airport, please. How long does it take?",
+     "fr": "À l'aéroport, s'il vous plaît. Combien de temps ça prend ?"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Next, please. Passport and ticket?",
+     "fr": "Suivant, s'il vous plaît. Passeport et billet ?"
+    },
+    {
+     "who": 1,
+     "en": "Here you are.",
+     "fr": "Voilà."
+    },
+    {
+     "who": 0,
+     "en": "Where are you flying to?",
+     "fr": "Où allez-vous ?"
+    },
+    {
+     "who": 1,
+     "en": "To Paris, for two weeks.",
+     "fr": "À Paris, pour deux semaines."
+    },
+    {
+     "who": 0,
+     "en": "Do you have any luggage to check in?",
+     "fr": "Avez-vous des bagages à enregistrer ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, one suitcase.",
+     "fr": "Oui, une valise."
+    },
+    {
+     "who": 0,
+     "en": "Here is your boarding pass. Gate twelve, boarding at ten thirty.",
+     "fr": "Voici votre carte d'embarquement. Porte douze, embarquement à dix heures trente."
+    },
+    {
+     "who": 1,
+     "en": "Is my flight on time?",
+     "fr": "Mon vol est-il à l'heure ?"
+    },
+    {
+     "who": 0,
+     "en": "It is delayed by thirty minutes.",
+     "fr": "Il a trente minutes de retard."
+    },
+    {
+     "who": 1,
+     "en": "Thank you. Where is the security check?",
+     "fr": "Merci. Où est le contrôle de sécurité ?"
+    },
+    {
+     "who": 0,
+     "en": "Straight ahead, then turn left.",
+     "fr": "Tout droit, puis à gauche."
+    },
+    {
+     "who": 1,
+     "en": "Thank you very much. Have a nice flight!",
+     "fr": "Merci beaucoup. Bon vol !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Aller simple » :",
+     "opts": [
+      "one-way ticket",
+      "one-go ticket",
+      "single go"
+     ],
+     "ans": 0,
+     "why": "One-way."
+    },
+    {
+     "q": "« Les bagages » :",
+     "opts": [
+      "luggage",
+      "luggages",
+      "a luggage"
+     ],
+     "ans": 0,
+     "why": "Luggage, sans s."
+    },
+    {
+     "q": "« Carte d'embarquement » :",
+     "opts": [
+      "boarding pass",
+      "boarding card only",
+      "board ticket"
+     ],
+     "ans": 0,
+     "why": "Boarding pass."
+    },
+    {
+     "q": "« Mon vol est retardé » :",
+     "opts": [
+      "My flight is delayed.",
+      "My flight is late-ed.",
+      "My flight delays."
+     ],
+     "ans": 0,
+     "why": "Delayed."
+    },
+    {
+     "q": "« Je n'ai rien à déclarer » :",
+     "opts": [
+      "I have nothing to declare.",
+      "I have not declare.",
+      "Nothing I declare."
+     ],
+     "ans": 0,
+     "why": "Nothing to declare."
+    },
+    {
+     "q": "« La porte d'embarquement » :",
+     "opts": [
+      "the gate",
+      "the door only",
+      "the port"
+     ],
+     "ans": 0,
+     "why": "Gate."
+    },
+    {
+     "q": "« Je voudrais un billet » :",
+     "opts": [
+      "I would like a ticket.",
+      "I want ticket.",
+      "Give ticket."
+     ],
+     "ans": 0,
+     "why": "I would like…"
+    },
+    {
+     "q": "« S'enregistrer » :",
+     "opts": [
+      "check in",
+      "check on",
+      "write in"
+     ],
+     "ans": 0,
+     "why": "Check in."
+    }
+   ]
+  }
+ ]
+}

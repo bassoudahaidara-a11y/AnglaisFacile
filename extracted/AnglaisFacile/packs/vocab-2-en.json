@@ -1,0 +1,1312 @@
+{
+ "id": "vocab-2-en",
+ "version": 1,
+ "course": "en",
+ "title": "Vocabulaire 2 : argent, technologie, école, météo (anglais)",
+ "chapters": [
+  {
+   "emoji": "💰",
+   "title": "L'argent, la banque et les prix",
+   "titleBm": "Wari, banki ani sɔngɔ",
+   "explFr": "Un grand chapitre pour parler d'argent : payer, épargner, dépenser, emprunter, aller à la banque et utiliser le mobile money. Tu apprends aussi à dire les prix et à comprendre un reçu.",
+   "explBm": "Kuma caman wari kan : ka sara, ka mara, ka wari bɔ, ka juru ta, ka taa banki la ani mobile money.",
+   "rules": [
+    {
+     "fr": "Dire un prix : It costs two thousand francs. / It is two thousand francs. / How much does it cost? / How much is it?",
+     "bm": "Dire un prix : It costs two thousand francs. / It is two thousand francs. / How much does it cost? / How much is it?"
+    },
+    {
+     "fr": "pay : pay for something (pay for the food), pay someone (pay the seller), pay by cash / by card / by mobile money. spend (dépenser) : I spend a lot on food. save (épargner) : I save money every month.",
+     "bm": "pay : pay for something (pay for the food), pay someone (pay the seller), pay by cash / by card / by mobile money. spend (dépenser) : I spend a lot on food. save (épargner) : I save money every month."
+    },
+    {
+     "fr": "borrow = emprunter (je prends) ; lend = prêter (je donne) : Can I borrow your pen? Can you lend me some money? Ne confonds jamais les deux.",
+     "bm": "borrow = emprunter (je prends) ; lend = prêter (je donne) : Can I borrow your pen? Can you lend me some money? Ne confonds jamais les deux."
+    },
+    {
+     "fr": "À la banque : open an account, make a deposit, withdraw money, check my balance, take out a loan, send money, receive money. À la caisse : Here is your receipt. Keep the change.",
+     "bm": "À la banque : open an account, make a deposit, withdraw money, check my balance, take out a loan, send money, receive money. À la caisse : Here is your receipt. Keep the change."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Payer l'addition » = pay the bill (✗ pay for the bill). « Payer en liquide » = pay in cash. « Retirer de l'argent » = withdraw money (✗ remove money).",
+     "bm": "« Payer l'addition » = pay the bill (✗ pay for the bill). « Payer en liquide » = pay in cash. « Retirer de l'argent » = withdraw money (✗ remove money)."
+    },
+    {
+     "fr": "« Emprunter » = borrow (✗ lend). « Prêter » = lend (✗ borrow). « Je te dois mille francs » = I owe you a thousand francs.",
+     "bm": "« Emprunter » = borrow (✗ lend). « Prêter » = lend (✗ borrow). « Je te dois mille francs » = I owe you a thousand francs."
+    },
+    {
+     "fr": "« L'argent » = money (indénombrable, pas de s : ✗ moneys). « Une pièce » = a coin ; « un billet » = a banknote / a note. « La monnaie » = change.",
+     "bm": "« L'argent » = money (indénombrable, pas de s : ✗ moneys). « Une pièce » = a coin ; « un billet » = a banknote / a note. « La monnaie » = change."
+    }
+   ],
+   "words": [
+    {
+     "en": "money",
+     "fr": "argent",
+     "bm": "wari"
+    },
+    {
+     "en": "coin",
+     "fr": "pièce"
+    },
+    {
+     "en": "note",
+     "fr": "billet"
+    },
+    {
+     "en": "bank",
+     "fr": "banque",
+     "bm": "banki"
+    },
+    {
+     "en": "account",
+     "fr": "compte"
+    },
+    {
+     "en": "deposit",
+     "fr": "dépôt / déposer"
+    },
+    {
+     "en": "withdraw",
+     "fr": "retirer"
+    },
+    {
+     "en": "loan",
+     "fr": "prêt / crédit",
+     "bm": "juru"
+    },
+    {
+     "en": "save",
+     "fr": "épargner"
+    },
+    {
+     "en": "spend",
+     "fr": "dépenser"
+    },
+    {
+     "en": "pay",
+     "fr": "payer",
+     "bm": "sara"
+    },
+    {
+     "en": "borrow",
+     "fr": "emprunter"
+    },
+    {
+     "en": "lend",
+     "fr": "prêter"
+    },
+    {
+     "en": "owe",
+     "fr": "devoir (de l'argent)"
+    },
+    {
+     "en": "change",
+     "fr": "monnaie"
+    },
+    {
+     "en": "price",
+     "fr": "prix",
+     "bm": "sɔngɔ"
+    },
+    {
+     "en": "cheap",
+     "fr": "pas cher"
+    },
+    {
+     "en": "expensive",
+     "fr": "cher"
+    },
+    {
+     "en": "discount",
+     "fr": "réduction"
+    },
+    {
+     "en": "receipt",
+     "fr": "reçu"
+    },
+    {
+     "en": "cash",
+     "fr": "argent liquide"
+    },
+    {
+     "en": "card",
+     "fr": "carte"
+    },
+    {
+     "en": "mobile money",
+     "fr": "argent mobile"
+    },
+    {
+     "en": "balance",
+     "fr": "solde"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "How much does it cost? It costs two thousand francs.",
+     "fr": "Combien ça coûte ? Ça coûte deux mille francs."
+    },
+    {
+     "en": "I pay by mobile money.",
+     "fr": "Je paie par mobile money."
+    },
+    {
+     "en": "Can I borrow your pen? Can you lend me some money?",
+     "fr": "Puis-je emprunter ton stylo ? Peux-tu me prêter de l'argent ?"
+    },
+    {
+     "en": "I save a little money every month.",
+     "fr": "J'économise un peu d'argent chaque mois."
+    },
+    {
+     "en": "I need to withdraw some money.",
+     "fr": "Je dois retirer de l'argent."
+    },
+    {
+     "en": "I would like to open an account.",
+     "fr": "Je voudrais ouvrir un compte."
+    },
+    {
+     "en": "Here is your receipt. Keep the change.",
+     "fr": "Voici votre reçu. Gardez la monnaie."
+    },
+    {
+     "en": "It is too expensive. Is there a discount?",
+     "fr": "C'est trop cher. Y a-t-il une réduction ?"
+    },
+    {
+     "en": "I owe you a thousand francs.",
+     "fr": "Je te dois mille francs."
+    },
+    {
+     "en": "My balance is low.",
+     "fr": "Mon solde est bas."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Good morning. How can I help you?",
+     "fr": "Bonjour. Comment puis-je vous aider ?"
+    },
+    {
+     "who": 1,
+     "en": "I would like to open an account, please.",
+     "fr": "Je voudrais ouvrir un compte, s'il vous plaît."
+    },
+    {
+     "who": 0,
+     "en": "Of course. Do you have your ID card?",
+     "fr": "Bien sûr. Avez-vous votre carte d'identité ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, here it is.",
+     "fr": "Oui, la voici."
+    },
+    {
+     "who": 0,
+     "en": "Thank you. How much money do you want to deposit?",
+     "fr": "Merci. Combien d'argent voulez-vous déposer ?"
+    },
+    {
+     "who": 1,
+     "en": "Fifty thousand francs.",
+     "fr": "Cinquante mille francs."
+    },
+    {
+     "who": 0,
+     "en": "Do you want a card for your account?",
+     "fr": "Voulez-vous une carte pour votre compte ?"
+    },
+    {
+     "who": 1,
+     "en": "Yes, and I would like to use mobile money too.",
+     "fr": "Oui, et je voudrais aussi utiliser le mobile money."
+    },
+    {
+     "who": 0,
+     "en": "No problem. Here is your receipt.",
+     "fr": "Pas de problème. Voici votre reçu."
+    },
+    {
+     "who": 1,
+     "en": "Thank you. Can I withdraw money tomorrow?",
+     "fr": "Merci. Puis-je retirer de l'argent demain ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, at any time.",
+     "fr": "Oui, à tout moment."
+    },
+    {
+     "who": 1,
+     "en": "Thank you very much!",
+     "fr": "Merci beaucoup !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Emprunter » :",
+     "opts": [
+      "borrow",
+      "lend",
+      "owe"
+     ],
+     "ans": 0,
+     "why": "Borrow = emprunter."
+    },
+    {
+     "q": "« Prêter » :",
+     "opts": [
+      "borrow",
+      "lend",
+      "save"
+     ],
+     "ans": 1,
+     "why": "Lend = prêter."
+    },
+    {
+     "q": "« Retirer de l'argent » :",
+     "opts": [
+      "remove money",
+      "withdraw money",
+      "take off money"
+     ],
+     "ans": 1,
+     "why": "Withdraw."
+    },
+    {
+     "q": "Money est :",
+     "opts": [
+      "indénombrable",
+      "dénombrable"
+     ],
+     "ans": 0,
+     "why": "Pas de s."
+    },
+    {
+     "q": "« La monnaie » :",
+     "opts": [
+      "change",
+      "coin",
+      "money"
+     ],
+     "ans": 0,
+     "why": "Change."
+    },
+    {
+     "q": "How ___ does it cost?",
+     "opts": [
+      "much",
+      "many",
+      "long"
+     ],
+     "ans": 0,
+     "why": "How much."
+    },
+    {
+     "q": "« Épargner » :",
+     "opts": [
+      "save",
+      "spend",
+      "pay"
+     ],
+     "ans": 0,
+     "why": "Save."
+    },
+    {
+     "q": "« un reçu » :",
+     "opts": [
+      "a receipt",
+      "a recipe",
+      "a note"
+     ],
+     "ans": 0,
+     "why": "Receipt."
+    }
+   ]
+  },
+  {
+   "emoji": "📱",
+   "title": "Le téléphone, internet et la technologie",
+   "titleBm": "Telefɔni, internɛti ani tɛknolozi",
+   "explFr": "Un grand chapitre pour parler de ton téléphone, d'internet et des applications : appeler, envoyer un message, se connecter au Wi-Fi, télécharger, partager une photo et résoudre un petit problème.",
+   "explBm": "Kuma caman telefɔni, internɛti ani applikasiyɔn kan.",
+   "rules": [
+    {
+     "fr": "Phone : make a call, answer the phone, hang up, send a text / message, leave a voice message. My battery is low. I need to charge my phone.",
+     "bm": "Phone : make a call, answer the phone, hang up, send a text / message, leave a voice message. My battery is low. I need to charge my phone."
+    },
+    {
+     "fr": "Internet : connect to Wi-Fi, use mobile data, open a website, search for something, download / upload a file, share a photo, log in / log out, sign up for an account.",
+     "bm": "Internet : connect to Wi-Fi, use mobile data, open a website, search for something, download / upload a file, share a photo, log in / log out, sign up for an account."
+    },
+    {
+     "fr": "Phrasal verbs de la technologie : turn on / turn off, log in / log out, sign up, scroll down / up, click on, plug in, switch off, back up.",
+     "bm": "Phrasal verbs de la technologie : turn on / turn off, log in / log out, sign up, scroll down / up, click on, plug in, switch off, back up."
+    },
+    {
+     "fr": "Problèmes : I can't connect. The internet is slow. My phone is frozen. I forgot my password. The screen is broken. Could you help me, please?",
+     "bm": "Problèmes : I can't connect. The internet is slow. My phone is frozen. I forgot my password. The screen is broken. Could you help me, please?"
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Faire un appel » = make a call (✗ do a call). « Répondre au téléphone » = answer the phone. « Un portable » = a mobile phone / a cell phone.",
+     "bm": "« Faire un appel » = make a call (✗ do a call). « Répondre au téléphone » = answer the phone. « Un portable » = a mobile phone / a cell phone."
+    },
+    {
+     "fr": "« Un mail » = an email ; « envoyer un mail » = send an email. « Télécharger » = download (✗ charge). « Se connecter » = log in (ou connect).",
+     "bm": "« Un mail » = an email ; « envoyer un mail » = send an email. « Télécharger » = download (✗ charge). « Se connecter » = log in (ou connect)."
+    },
+    {
+     "fr": "« Mon téléphone n'a plus de batterie » = My phone has no battery left / My battery is dead. « Il me reste 10 % » = I have ten percent left.",
+     "bm": "« Mon téléphone n'a plus de batterie » = My phone has no battery left / My battery is dead. « Il me reste 10 % » = I have ten percent left."
+    }
+   ],
+   "words": [
+    {
+     "en": "phone",
+     "fr": "téléphone",
+     "bm": "telefɔni"
+    },
+    {
+     "en": "call",
+     "fr": "appeler / appel"
+    },
+    {
+     "en": "message",
+     "fr": "message",
+     "bm": "cakɛda"
+    },
+    {
+     "en": "text",
+     "fr": "SMS"
+    },
+    {
+     "en": "app",
+     "fr": "application"
+    },
+    {
+     "en": "internet",
+     "fr": "internet"
+    },
+    {
+     "en": "Wi-Fi",
+     "fr": "Wi-Fi"
+    },
+    {
+     "en": "data",
+     "fr": "données mobiles"
+    },
+    {
+     "en": "battery",
+     "fr": "batterie"
+    },
+    {
+     "en": "charger",
+     "fr": "chargeur"
+    },
+    {
+     "en": "screen",
+     "fr": "écran"
+    },
+    {
+     "en": "password",
+     "fr": "mot de passe"
+    },
+    {
+     "en": "email",
+     "fr": "e-mail"
+    },
+    {
+     "en": "download",
+     "fr": "télécharger"
+    },
+    {
+     "en": "upload",
+     "fr": "envoyer (un fichier)"
+    },
+    {
+     "en": "share",
+     "fr": "partager"
+    },
+    {
+     "en": "video",
+     "fr": "vidéo"
+    },
+    {
+     "en": "photo",
+     "fr": "photo"
+    },
+    {
+     "en": "website",
+     "fr": "site web"
+    },
+    {
+     "en": "search",
+     "fr": "chercher"
+    },
+    {
+     "en": "log in",
+     "fr": "se connecter"
+    },
+    {
+     "en": "sign up",
+     "fr": "s'inscrire"
+    },
+    {
+     "en": "scroll",
+     "fr": "faire défiler"
+    },
+    {
+     "en": "click",
+     "fr": "cliquer"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Can you call me tomorrow?",
+     "fr": "Peux-tu m'appeler demain ?"
+    },
+    {
+     "en": "I will send you a message.",
+     "fr": "Je t'enverrai un message."
+    },
+    {
+     "en": "My battery is low. I need my charger.",
+     "fr": "Ma batterie est faible. J'ai besoin de mon chargeur."
+    },
+    {
+     "en": "Can you share the photo with me?",
+     "fr": "Peux-tu partager la photo avec moi ?"
+    },
+    {
+     "en": "I can't connect to the Wi-Fi.",
+     "fr": "Je n'arrive pas à me connecter au Wi-Fi."
+    },
+    {
+     "en": "What is the password?",
+     "fr": "Quel est le mot de passe ?"
+    },
+    {
+     "en": "I forgot my password. How do I log in?",
+     "fr": "J'ai oublié mon mot de passe. Comment me connecter ?"
+    },
+    {
+     "en": "Download the app and sign up.",
+     "fr": "Télécharge l'application et inscris-toi."
+    },
+    {
+     "en": "Scroll down and click on the video.",
+     "fr": "Fais défiler vers le bas et clique sur la vidéo."
+    },
+    {
+     "en": "The internet is very slow today.",
+     "fr": "Internet est très lent aujourd'hui."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Hello! Can you help me with my phone?",
+     "fr": "Bonjour ! Peux-tu m'aider avec mon téléphone ?"
+    },
+    {
+     "who": 1,
+     "en": "Of course. What is the problem?",
+     "fr": "Bien sûr. Quel est le problème ?"
+    },
+    {
+     "who": 0,
+     "en": "I can't connect to the Wi-Fi.",
+     "fr": "Je n'arrive pas à me connecter au Wi-Fi."
+    },
+    {
+     "who": 1,
+     "en": "Is the Wi-Fi turned on?",
+     "fr": "Le Wi-Fi est-il activé ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, but it asks for a password.",
+     "fr": "Oui, mais il demande un mot de passe."
+    },
+    {
+     "who": 1,
+     "en": "The password is on the router. Look at the back.",
+     "fr": "Le mot de passe est sur le routeur. Regarde derrière."
+    },
+    {
+     "who": 0,
+     "en": "Found it! Now it is connected.",
+     "fr": "Trouvé ! Maintenant c'est connecté."
+    },
+    {
+     "who": 1,
+     "en": "Great. Do you want to download an app?",
+     "fr": "Super. Veux-tu télécharger une application ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, an English learning app.",
+     "fr": "Oui, une application pour apprendre l'anglais."
+    },
+    {
+     "who": 1,
+     "en": "Open the store, search for it and click on download.",
+     "fr": "Ouvre la boutique, cherche-la et clique sur télécharger."
+    },
+    {
+     "who": 0,
+     "en": "Done! My battery is low, though.",
+     "fr": "Fait ! Mais ma batterie est faible."
+    },
+    {
+     "who": 1,
+     "en": "Here is a charger. Plug it in.",
+     "fr": "Voici un chargeur. Branche-le."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Faire un appel » :",
+     "opts": [
+      "make a call",
+      "do a call",
+      "take a call"
+     ],
+     "ans": 0,
+     "why": "Make a call."
+    },
+    {
+     "q": "« Se connecter » :",
+     "opts": [
+      "log in",
+      "log on out",
+      "come in"
+     ],
+     "ans": 0,
+     "why": "Log in."
+    },
+    {
+     "q": "« Télécharger » :",
+     "opts": [
+      "download",
+      "upload",
+      "charge"
+     ],
+     "ans": 0,
+     "why": "Download."
+    },
+    {
+     "q": "« Mot de passe » :",
+     "opts": [
+      "password",
+      "passport",
+      "pass word"
+     ],
+     "ans": 0,
+     "why": "Password."
+    },
+    {
+     "q": "My ___ is low. (batterie)",
+     "opts": [
+      "battery",
+      "bottery",
+      "batteries"
+     ],
+     "ans": 0,
+     "why": "Battery."
+    },
+    {
+     "q": "« S'inscrire » :",
+     "opts": [
+      "sign up",
+      "sign in",
+      "sign out"
+     ],
+     "ans": 0,
+     "why": "Sign up."
+    },
+    {
+     "q": "« Éteindre » :",
+     "opts": [
+      "turn off",
+      "turn on",
+      "turn up"
+     ],
+     "ans": 0,
+     "why": "Turn off."
+    },
+    {
+     "q": "« Portable » :",
+     "opts": [
+      "mobile phone",
+      "moving phone",
+      "portable phone only"
+     ],
+     "ans": 0,
+     "why": "Mobile phone."
+    }
+   ]
+  },
+  {
+   "emoji": "🎓",
+   "title": "L'école et les études",
+   "titleBm": "Kalanso ni kalan",
+   "explFr": "Un grand chapitre pour parler de l'école, des matières, des examens et des études. Tu apprends aussi les faux amis (pass un examen = réussir, pas passer), à dire ta classe et à parler de tes projets d'études.",
+   "explBm": "Kuma caman kalanso, kalan ani examen kan.",
+   "rules": [
+    {
+     "fr": "L'école : school, class, teacher, student, pupil, headmaster, lesson, homework, exam, test, grade, notebook, desk, library, university, degree. Matières : maths, science, history, geography, English, French, art, sport.",
+     "bm": "L'école : school, class, teacher, student, pupil, headmaster, lesson, homework, exam, test, grade, notebook, desk, library, university, degree. Matières : maths, science, history, geography, English, French, art, sport."
+    },
+    {
+     "fr": "Verbes : study (étudier), learn (apprendre), teach (enseigner), read, write, listen, practise, revise (réviser), take an exam (passer un examen), pass an exam (réussir), fail an exam (échouer), do homework (faire ses devoirs).",
+     "bm": "Verbes : study (étudier), learn (apprendre), teach (enseigner), read, write, listen, practise, revise (réviser), take an exam (passer un examen), pass an exam (réussir), fail an exam (échouer), do homework (faire ses devoirs)."
+    },
+    {
+     "fr": "Dire sa classe : I am in grade six / in the sixth grade. I am in my second year at university. I study medicine / law / English.",
+     "bm": "Dire sa classe : I am in grade six / in the sixth grade. I am in my second year at university. I study medicine / law / English."
+    },
+    {
+     "fr": "Parler de ses projets : I want to become a doctor / a teacher / an engineer. I am studying to get my degree. I will go to university next year.",
+     "bm": "Parler de ses projets : I want to become a doctor / a teacher / an engineer. I am studying to get my degree. I will go to university next year."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "Faux ami : « passer un examen » = take an exam (to pass an exam = réussir). « Réussir » = pass, « échouer » = fail. « Étudier » = study ; « apprendre » = learn.",
+     "bm": "Faux ami : « passer un examen » = take an exam (to pass an exam = réussir). « Réussir » = pass, « échouer » = fail. « Étudier » = study ; « apprendre » = learn."
+    },
+    {
+     "fr": "« Faire ses devoirs » = do homework (✗ make homework). « Faire des études » = study / go to university. « Un élève » = a pupil / a student ; « un étudiant » = a (university) student.",
+     "bm": "« Faire ses devoirs » = do homework (✗ make homework). « Faire des études » = study / go to university. « Un élève » = a pupil / a student ; « un étudiant » = a (university) student."
+    },
+    {
+     "fr": "« Un professeur » = a teacher (école) ou a professor (université). « La classe » = the class (le groupe) ou the classroom (la salle).",
+     "bm": "« Un professeur » = a teacher (école) ou a professor (université). « La classe » = the class (le groupe) ou the classroom (la salle)."
+    }
+   ],
+   "words": [
+    {
+     "en": "school",
+     "fr": "école",
+     "bm": "kalanso"
+    },
+    {
+     "en": "class",
+     "fr": "classe"
+    },
+    {
+     "en": "teacher",
+     "fr": "enseignant",
+     "bm": "karamɔgɔ"
+    },
+    {
+     "en": "student",
+     "fr": "élève / étudiant",
+     "bm": "kalanden"
+    },
+    {
+     "en": "lesson",
+     "fr": "leçon"
+    },
+    {
+     "en": "homework",
+     "fr": "devoirs"
+    },
+    {
+     "en": "exam",
+     "fr": "examen"
+    },
+    {
+     "en": "test",
+     "fr": "contrôle / test"
+    },
+    {
+     "en": "grade",
+     "fr": "note / classe"
+    },
+    {
+     "en": "subject",
+     "fr": "matière"
+    },
+    {
+     "en": "notebook",
+     "fr": "cahier"
+    },
+    {
+     "en": "desk",
+     "fr": "bureau / pupitre"
+    },
+    {
+     "en": "library",
+     "fr": "bibliothèque"
+    },
+    {
+     "en": "university",
+     "fr": "université"
+    },
+    {
+     "en": "degree",
+     "fr": "diplôme"
+    },
+    {
+     "en": "headmaster",
+     "fr": "directeur d'école"
+    },
+    {
+     "en": "study",
+     "fr": "étudier"
+    },
+    {
+     "en": "learn",
+     "fr": "apprendre"
+    },
+    {
+     "en": "teach",
+     "fr": "enseigner"
+    },
+    {
+     "en": "revise",
+     "fr": "réviser"
+    },
+    {
+     "en": "take an exam",
+     "fr": "passer un examen"
+    },
+    {
+     "en": "pass",
+     "fr": "réussir"
+    },
+    {
+     "en": "fail",
+     "fr": "échouer"
+    },
+    {
+     "en": "maths",
+     "fr": "mathématiques"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "I go to school every morning.",
+     "fr": "Je vais à l'école chaque matin."
+    },
+    {
+     "en": "My favourite subject is English.",
+     "fr": "Ma matière préférée est l'anglais."
+    },
+    {
+     "en": "I do my homework in the evening.",
+     "fr": "Je fais mes devoirs le soir."
+    },
+    {
+     "en": "I have an exam on Monday.",
+     "fr": "J'ai un examen lundi."
+    },
+    {
+     "en": "I want to pass the exam.",
+     "fr": "Je veux réussir l'examen."
+    },
+    {
+     "en": "She failed the test but she will try again.",
+     "fr": "Elle a échoué au test mais elle va réessayer."
+    },
+    {
+     "en": "I am in my second year at university.",
+     "fr": "Je suis en deuxième année à l'université."
+    },
+    {
+     "en": "I study medicine because I want to become a doctor.",
+     "fr": "J'étudie la médecine parce que je veux devenir médecin."
+    },
+    {
+     "en": "The teacher gives us a lot of homework.",
+     "fr": "Le professeur nous donne beaucoup de devoirs."
+    },
+    {
+     "en": "Let's revise together in the library.",
+     "fr": "Révisons ensemble à la bibliothèque."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Hello! What do you study?",
+     "fr": "Bonjour ! Qu'étudies-tu ?"
+    },
+    {
+     "who": 1,
+     "en": "I study English and maths. And you?",
+     "fr": "J'étudie l'anglais et les maths. Et toi ?"
+    },
+    {
+     "who": 0,
+     "en": "I am in my second year at university. I study law.",
+     "fr": "Je suis en deuxième année à l'université. J'étudie le droit."
+    },
+    {
+     "who": 1,
+     "en": "Do you have an exam soon?",
+     "fr": "As-tu bientôt un examen ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, I take an exam on Monday. I must revise a lot.",
+     "fr": "Oui, je passe un examen lundi. Je dois beaucoup réviser."
+    },
+    {
+     "who": 1,
+     "en": "Do you want to revise together?",
+     "fr": "Veux-tu réviser ensemble ?"
+    },
+    {
+     "who": 0,
+     "en": "Good idea! Let's meet at the library.",
+     "fr": "Bonne idée ! Retrouvons-nous à la bibliothèque."
+    },
+    {
+     "who": 1,
+     "en": "What time? After school?",
+     "fr": "À quelle heure ? Après l'école ?"
+    },
+    {
+     "who": 0,
+     "en": "Yes, at four o'clock. I will bring my notebook.",
+     "fr": "Oui, à seize heures. J'apporterai mon cahier."
+    },
+    {
+     "who": 1,
+     "en": "Great. I hope we will both pass!",
+     "fr": "Super. J'espère que nous réussirons tous les deux !"
+    },
+    {
+     "who": 0,
+     "en": "Don't worry. If we study, we will pass.",
+     "fr": "Ne t'inquiète pas. Si nous étudions, nous réussirons."
+    },
+    {
+     "who": 1,
+     "en": "See you at four!",
+     "fr": "À seize heures !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Passer un examen » :",
+     "opts": [
+      "take an exam",
+      "pass an exam (passer)",
+      "spend an exam"
+     ],
+     "ans": 0,
+     "why": "Take an exam."
+    },
+    {
+     "q": "« Réussir » un examen :",
+     "opts": [
+      "pass",
+      "fail",
+      "take"
+     ],
+     "ans": 0,
+     "why": "Pass = réussir."
+    },
+    {
+     "q": "« Faire ses devoirs » :",
+     "opts": [
+      "do homework",
+      "make homework",
+      "take homework"
+     ],
+     "ans": 0,
+     "why": "Do homework."
+    },
+    {
+     "q": "« Échouer » :",
+     "opts": [
+      "fail",
+      "pass",
+      "miss"
+     ],
+     "ans": 0,
+     "why": "Fail."
+    },
+    {
+     "q": "« Un élève » (école) :",
+     "opts": [
+      "a pupil",
+      "a professor",
+      "a teacher"
+     ],
+     "ans": 0,
+     "why": "Pupil."
+    },
+    {
+     "q": "« Réviser » :",
+     "opts": [
+      "revise",
+      "review only",
+      "revive"
+     ],
+     "ans": 0,
+     "why": "Revise."
+    },
+    {
+     "q": "I want to ___ a doctor.",
+     "opts": [
+      "become",
+      "be becoming",
+      "became"
+     ],
+     "ans": 0,
+     "why": "Want to become."
+    },
+    {
+     "q": "« Matière » (cours) :",
+     "opts": [
+      "subject",
+      "matter",
+      "material"
+     ],
+     "ans": 0,
+     "why": "Subject."
+    }
+   ]
+  },
+  {
+   "emoji": "⛅",
+   "title": "Le temps, la météo et les saisons",
+   "titleBm": "Waati, sanji ani saniw",
+   "explFr": "Un grand chapitre pour parler de la météo, des saisons du Mali (saison sèche, saison des pluies, harmattan), de la température et de tes projets selon le temps. Utile pour toutes les conversations !",
+   "explBm": "Kuma caman waati kan : sanji, tilebin, nɛnɛ ani Mali saniw.",
+   "rules": [
+    {
+     "fr": "Décrire le temps : It is sunny / cloudy / rainy / windy / hot / cold / warm / cool. It is raining. It is a beautiful day. What is the weather like? Quel temps fait-il ?",
+     "bm": "Décrire le temps : It is sunny / cloudy / rainy / windy / hot / cold / warm / cool. It is raining. It is a beautiful day. What is the weather like? Quel temps fait-il ?"
+    },
+    {
+     "fr": "Température : It is thirty-five degrees. It is very hot. It is cooler in the evening. The temperature is going down.",
+     "bm": "Température : It is thirty-five degrees. It is very hot. It is cooler in the evening. The temperature is going down."
+    },
+    {
+     "fr": "Saisons : au Mali on parle souvent de the dry season (saison sèche), the rainy season (saison des pluies), the harmattan (vent sec et poussiéreux), the hot season. En Europe : spring, summer, autumn (fall en américain), winter.",
+     "bm": "Saisons : au Mali on parle souvent de the dry season (saison sèche), the rainy season (saison des pluies), the harmattan (vent sec et poussiéreux), the hot season. En Europe : spring, summer, autumn (fall en américain), winter."
+    },
+    {
+     "fr": "Parler du futur et des projets : It will rain tomorrow. The weather forecast says it will be sunny. If it rains, I will stay at home. I am going to travel during the dry season.",
+     "bm": "Parler du futur et des projets : It will rain tomorrow. The weather forecast says it will be sunny. If it rains, I will stay at home. I am going to travel during the dry season."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Il fait chaud » = It is hot (✗ it makes hot). « Il pleut » = It is raining. « Il y a du vent » = It is windy. Le sujet « it » est obligatoire.",
+     "bm": "« Il fait chaud » = It is hot (✗ it makes hot). « Il pleut » = It is raining. « Il y a du vent » = It is windy. Le sujet « it » est obligatoire."
+    },
+    {
+     "fr": "« Il fait trente-cinq degrés » = It is thirty-five degrees. « Quel temps fait-il ? » = What is the weather like? (✗ What weather does it make?)",
+     "bm": "« Il fait trente-cinq degrés » = It is thirty-five degrees. « Quel temps fait-il ? » = What is the weather like? (✗ What weather does it make?)"
+    },
+    {
+     "fr": "« La météo » = the weather forecast (prévision) ; « le temps » (qu'il fait) = the weather ; « le temps » (durée) = time. Ne confonds pas weather et whether (si).",
+     "bm": "« La météo » = the weather forecast (prévision) ; « le temps » (qu'il fait) = the weather ; « le temps » (durée) = time. Ne confonds pas weather et whether (si)."
+    }
+   ],
+   "words": [
+    {
+     "en": "weather",
+     "fr": "temps (météo)"
+    },
+    {
+     "en": "sunny",
+     "fr": "ensoleillé"
+    },
+    {
+     "en": "cloudy",
+     "fr": "nuageux"
+    },
+    {
+     "en": "rainy",
+     "fr": "pluvieux",
+     "bm": "sanji"
+    },
+    {
+     "en": "windy",
+     "fr": "venteux"
+    },
+    {
+     "en": "hot",
+     "fr": "chaud",
+     "bm": "funteni"
+    },
+    {
+     "en": "cold",
+     "fr": "froid",
+     "bm": "nɛnɛ"
+    },
+    {
+     "en": "warm",
+     "fr": "tiède"
+    },
+    {
+     "en": "cool",
+     "fr": "frais"
+    },
+    {
+     "en": "storm",
+     "fr": "orage"
+    },
+    {
+     "en": "thunder",
+     "fr": "tonnerre"
+    },
+    {
+     "en": "flood",
+     "fr": "inondation"
+    },
+    {
+     "en": "drought",
+     "fr": "sécheresse"
+    },
+    {
+     "en": "dry season",
+     "fr": "saison sèche"
+    },
+    {
+     "en": "rainy season",
+     "fr": "saison des pluies"
+    },
+    {
+     "en": "harmattan",
+     "fr": "harmattan"
+    },
+    {
+     "en": "temperature",
+     "fr": "température"
+    },
+    {
+     "en": "degrees",
+     "fr": "degrés"
+    },
+    {
+     "en": "forecast",
+     "fr": "prévisions"
+    },
+    {
+     "en": "sky",
+     "fr": "ciel"
+    },
+    {
+     "en": "cloud",
+     "fr": "nuage"
+    },
+    {
+     "en": "lightning",
+     "fr": "éclair"
+    },
+    {
+     "en": "dust",
+     "fr": "poussière"
+    },
+    {
+     "en": "humid",
+     "fr": "humide"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "What is the weather like today?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "en": "It is hot and sunny.",
+     "fr": "Il fait chaud et il y a du soleil."
+    },
+    {
+     "en": "It is raining. Take an umbrella.",
+     "fr": "Il pleut. Prends un parapluie."
+    },
+    {
+     "en": "It is thirty-five degrees in Bamako.",
+     "fr": "Il fait trente-cinq degrés à Bamako."
+    },
+    {
+     "en": "The rainy season starts in June.",
+     "fr": "La saison des pluies commence en juin."
+    },
+    {
+     "en": "The harmattan wind is dry and dusty.",
+     "fr": "Le vent de l'harmattan est sec et poussiéreux."
+    },
+    {
+     "en": "The forecast says it will rain tomorrow.",
+     "fr": "La météo annonce de la pluie demain."
+    },
+    {
+     "en": "If it rains, I will stay at home.",
+     "fr": "S'il pleut, je resterai à la maison."
+    },
+    {
+     "en": "There was a big storm last night.",
+     "fr": "Il y a eu un gros orage hier soir."
+    },
+    {
+     "en": "I like the cool evenings.",
+     "fr": "J'aime les soirées fraîches."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "What is the weather like today?",
+     "fr": "Quel temps fait-il aujourd'hui ?"
+    },
+    {
+     "who": 1,
+     "en": "It is hot and sunny. It is thirty-eight degrees!",
+     "fr": "Il fait chaud et ensoleillé. Il fait trente-huit degrés !"
+    },
+    {
+     "who": 0,
+     "en": "That is very hot. Drink a lot of water.",
+     "fr": "Il fait très chaud. Bois beaucoup d'eau."
+    },
+    {
+     "who": 1,
+     "en": "Yes. When does the rainy season start?",
+     "fr": "Oui. Quand commence la saison des pluies ?"
+    },
+    {
+     "who": 0,
+     "en": "It usually starts in June.",
+     "fr": "Elle commence d'habitude en juin."
+    },
+    {
+     "who": 1,
+     "en": "And what about the harmattan?",
+     "fr": "Et l'harmattan ?"
+    },
+    {
+     "who": 0,
+     "en": "It comes in the dry season, in December and January. It is dry and dusty.",
+     "fr": "Il arrive en saison sèche, en décembre et janvier. Il est sec et poussiéreux."
+    },
+    {
+     "who": 1,
+     "en": "What will the weather be like tomorrow?",
+     "fr": "Quel temps fera-t-il demain ?"
+    },
+    {
+     "who": 0,
+     "en": "The forecast says it will be cloudy, and maybe rainy in the evening.",
+     "fr": "La météo dit qu'il y aura des nuages, et peut-être de la pluie le soir."
+    },
+    {
+     "who": 1,
+     "en": "If it rains, I will stay at home.",
+     "fr": "S'il pleut, je resterai à la maison."
+    },
+    {
+     "who": 0,
+     "en": "Me too. I will study English!",
+     "fr": "Moi aussi. J'étudierai l'anglais !"
+    },
+    {
+     "who": 1,
+     "en": "Good idea!",
+     "fr": "Bonne idée !"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "« Il pleut » :",
+     "opts": [
+      "It is raining.",
+      "It rains making.",
+      "He is raining."
+     ],
+     "ans": 0,
+     "why": "It is raining."
+    },
+    {
+     "q": "« Il fait chaud » :",
+     "opts": [
+      "It is hot.",
+      "It makes hot.",
+      "He is hot weather."
+     ],
+     "ans": 0,
+     "why": "It is hot."
+    },
+    {
+     "q": "« Saison des pluies » :",
+     "opts": [
+      "rainy season",
+      "water season",
+      "wet time only"
+     ],
+     "ans": 0,
+     "why": "Rainy season."
+    },
+    {
+     "q": "« Météo (prévisions) » :",
+     "opts": [
+      "weather forecast",
+      "time forecast",
+      "weather news only"
+     ],
+     "ans": 0,
+     "why": "Weather forecast."
+    },
+    {
+     "q": "Quel est le contraire de « hot » ?",
+     "opts": [
+      "cold",
+      "warm",
+      "sunny"
+     ],
+     "ans": 0,
+     "why": "Cold."
+    },
+    {
+     "q": "« Inondation » :",
+     "opts": [
+      "flood",
+      "fluid",
+      "float"
+     ],
+     "ans": 0,
+     "why": "Flood."
+    },
+    {
+     "q": "The harmattan is…",
+     "opts": [
+      "dry and dusty",
+      "cold and wet",
+      "hot and humid only"
+     ],
+     "ans": 0,
+     "why": "Dry and dusty."
+    },
+    {
+     "q": "What is the ___ like?",
+     "opts": [
+      "weather",
+      "whether",
+      "wether"
+     ],
+     "ans": 0,
+     "why": "Weather."
+    }
+   ]
+  }
+ ]
+}

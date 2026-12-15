@@ -1,0 +1,50 @@
+{
+  "id": "vocab-fruits-en",
+  "version": 1,
+  "course": "en",
+  "title": "Vocabulaire : fruits et légumes (anglais)",
+  "chapters": [
+    {
+      "emoji": "🍎",
+      "title": "Les fruits et les légumes",
+      "titleBm": "Yiriden ni nakɔw",
+      "explFr": "Un chapitre de vocabulaire pour parler des fruits et des légumes, acheter au marché et dire ce que tu aimes manger. Touche chaque mot pour l'écouter.",
+      "explBm": "Kuma caman yiriden ni nakɔw kan, ka san sugu la ani ka fɔ i b'a fɛ min dun.",
+      "rules": [
+        {"fr": "Les fruits et légumes se mettent au pluriel avec -s ou -es : apple → apples, mango → mangoes, tomato → tomatoes.", "bm": "apple → apples ; mango → mangoes."},
+        {"fr": "Pour demander la quantité : How many apples? (on compte) / How much rice? (on ne compte pas).", "bm": "How many apples? How much rice?"}
+      ],
+      "diff": [
+        {"fr": "« J'aime les mangues » = « I like mangoes » (sans « the » quand on parle en général).", "bm": "I like mangoes : the tɛ."}
+      ],
+      "words": [
+        {"en": "apple", "fr": "pomme"}, {"en": "banana", "fr": "banane"}, {"en": "mango", "fr": "mangue", "bm": "mangoro"},
+        {"en": "orange", "fr": "orange"}, {"en": "lemon", "fr": "citron"}, {"en": "tomato", "fr": "tomate", "bm": "tomati"},
+        {"en": "onion", "fr": "oignon", "bm": "jaba"}, {"en": "potato", "fr": "pomme de terre"}, {"en": "carrot", "fr": "carotte"},
+        {"en": "cabbage", "fr": "chou"}, {"en": "pepper", "fr": "piment / poivron"}, {"en": "peanut", "fr": "arachide", "bm": "tiga"}
+      ],
+      "phrases": [
+        {"en": "I like mangoes and bananas.", "fr": "J'aime les mangues et les bananes."},
+        {"en": "How much are the tomatoes?", "fr": "Combien coûtent les tomates ?"},
+        {"en": "I would like two kilos of onions, please.", "fr": "Je voudrais deux kilos d'oignons, s'il vous plaît."},
+        {"en": "These oranges are very sweet.", "fr": "Ces oranges sont très sucrées."},
+        {"en": "Do you have any carrots?", "fr": "Avez-vous des carottes ?"}
+      ],
+      "dialogue": [
+        {"who": 0, "en": "Good morning! Fresh fruits and vegetables!", "fr": "Bonjour ! Fruits et légumes frais !"},
+        {"who": 1, "en": "Good morning. How much are the mangoes?", "fr": "Bonjour. Combien coûtent les mangues ?"},
+        {"who": 0, "en": "Five hundred francs a kilo.", "fr": "Cinq cents francs le kilo."},
+        {"who": 1, "en": "I would like two kilos, please. And some tomatoes.", "fr": "Je voudrais deux kilos, s'il vous plaît. Et des tomates."},
+        {"who": 0, "en": "Of course. Anything else?", "fr": "Bien sûr. Autre chose ?"},
+        {"who": 1, "en": "No, thank you. That is all.", "fr": "Non merci, c'est tout."}
+      ],
+      "quiz": [
+        {"q": "Plural of tomato:", "opts": ["tomatos", "tomatoes", "tomatoies"], "ans": 1, "why": "tomato → tomatoes."},
+        {"q": "How ___ are the mangoes? (prix)", "opts": ["much", "many", "long"], "ans": 0, "why": "How much = quel prix."},
+        {"q": "« onion » =", "opts": ["oignon", "orange", "citron"], "ans": 0, "why": "Onion = oignon."},
+        {"q": "« peanut » =", "opts": ["noix", "arachide", "pomme"], "ans": 1, "why": "Peanut = arachide."},
+        {"q": "Polite request:", "opts": ["I want mangoes.", "I would like some mangoes, please.", "Give mangoes."], "ans": 1, "why": "I would like… please."}
+      ]
+    }
+  ]
+}

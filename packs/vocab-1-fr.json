@@ -1,0 +1,1018 @@
+{
+ "id": "vocab-1-fr",
+ "version": 1,
+ "course": "fr",
+ "title": "Vocabulaire 1 : cuisine, routine, famille (français)",
+ "chapters": [
+  {
+   "emoji": "🍲",
+   "title": "La nourriture et la cuisine",
+   "titleBm": "Dumuni ni dumuni dilanni",
+   "explFr": "Un grand chapitre pour parler de ce que tu manges, des repas, des quantités et de la cuisine. Tu apprends aussi les articles partitifs (du, de la, de l', des) et la négation avec « de ».",
+   "explBm": "Kuma caman dumuni ni dumuni dilanni kan. I bɛna article partitif (du, de la, de l', des) kalan fana.",
+   "rules": [
+    {
+     "fr": "Les repas : le petit-déjeuner, le déjeuner, le dîner. On dit « prendre le petit-déjeuner », « manger », « boire ».",
+     "bm": "Les repas : le petit-déjeuner, le déjeuner, le dîner. On dit « prendre le petit-déjeuner », « manger », « boire »."
+    },
+    {
+     "fr": "Articles partitifs (une partie de…) : du (masculin) : du riz, du pain ; de la (féminin) : de la viande, de la soupe ; de l' (voyelle) : de l'eau, de l'huile ; des (pluriel) : des haricots. J'aime LE riz (en général) mais je mange DU riz.",
+     "bm": "Articles partitifs (une partie de…) : du (masculin) : du riz, du pain ; de la (féminin) : de la viande, de la soupe ; de l' (voyelle) : de l'eau, de l'huile ; des (pluriel) : des haricots. J'aime LE riz (en général) mais je mange DU riz."
+    },
+    {
+     "fr": "Négation : après « pas », du / de la / des deviennent « de » : Je mange du riz → Je ne mange pas de riz. Il y a de l'eau → Il n'y a pas d'eau.",
+     "bm": "Négation : après « pas », du / de la / des deviennent « de » : Je mange du riz → Je ne mange pas de riz. Il y a de l'eau → Il n'y a pas d'eau."
+    },
+    {
+     "fr": "Quantités : un kilo de riz, une bouteille d'eau, un verre de lait, une assiette de riz, un bol de soupe, un morceau de pain, beaucoup de, peu de, assez de, trop de (toujours « de » ensuite).",
+     "bm": "Quantités : un kilo de riz, une bouteille d'eau, un verre de lait, une assiette de riz, un bol de soupe, un morceau de pain, beaucoup de, peu de, assez de, trop de (toujours « de » ensuite)."
+    },
+    {
+     "fr": "Verbes de cuisine : cuire, bouillir, frire, griller, couper, mélanger, ajouter, remuer, goûter, cuisiner, préparer.",
+     "bm": "Verbes de cuisine : cuire, bouillir, frire, griller, couper, mélanger, ajouter, remuer, goûter, cuisiner, préparer."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Je mange le riz » ✗ (en général) → « Je mange du riz » ✓ ; mais « J'aime le riz » ✓. Après aimer / adorer / détester, on met le, la, les.",
+     "bm": "« Je mange le riz » ✗ (en général) → « Je mange du riz » ✓ ; mais « J'aime le riz » ✓. Après aimer / adorer / détester, on met le, la, les."
+    },
+    {
+     "fr": "« Je ne mange pas du riz » ✗ → « Je ne mange pas de riz » ✓. « Beaucoup du riz » ✗ → « Beaucoup de riz » ✓.",
+     "bm": "« Je ne mange pas du riz » ✗ → « Je ne mange pas de riz » ✓. « Beaucoup du riz » ✗ → « Beaucoup de riz » ✓."
+    },
+    {
+     "fr": "« J'ai faim » / « J'ai soif » (avoir) ✗ « Je suis faim ». « Je suis plein » = j'ai trop mangé.",
+     "bm": "« J'ai faim » / « J'ai soif » (avoir) ✗ « Je suis faim ». « Je suis plein » = j'ai trop mangé."
+    }
+   ],
+   "words": [
+    {
+     "en": "le riz",
+     "fr": "céréale de base",
+     "bm": "malo"
+    },
+    {
+     "en": "le pain",
+     "fr": "aliment fait avec de la farine",
+     "bm": "buru"
+    },
+    {
+     "en": "la viande",
+     "fr": "chair des animaux",
+     "bm": "sogo"
+    },
+    {
+     "en": "le poisson",
+     "fr": "animal de l'eau",
+     "bm": "jɛgɛ"
+    },
+    {
+     "en": "le poulet",
+     "fr": "volaille",
+     "bm": "sisɛ"
+    },
+    {
+     "en": "l'œuf",
+     "fr": "produit de la poule"
+    },
+    {
+     "en": "le lait",
+     "fr": "boisson blanche",
+     "bm": "nɔnɔ"
+    },
+    {
+     "en": "l'eau",
+     "fr": "boisson claire",
+     "bm": "ji"
+    },
+    {
+     "en": "le thé",
+     "fr": "boisson chaude",
+     "bm": "ti"
+    },
+    {
+     "en": "le café",
+     "fr": "boisson chaude",
+     "bm": "kafe"
+    },
+    {
+     "en": "le jus",
+     "fr": "boisson de fruits"
+    },
+    {
+     "en": "le sucre",
+     "fr": "pour sucrer",
+     "bm": "sukaro"
+    },
+    {
+     "en": "le sel",
+     "fr": "pour saler",
+     "bm": "kɔgɔ"
+    },
+    {
+     "en": "l'huile",
+     "fr": "pour frire",
+     "bm": "tulu"
+    },
+    {
+     "en": "le beurre",
+     "fr": "matière grasse"
+    },
+    {
+     "en": "le fromage",
+     "fr": "produit du lait"
+    },
+    {
+     "en": "la soupe",
+     "fr": "plat liquide"
+    },
+    {
+     "en": "la sauce",
+     "fr": "accompagne le riz"
+    },
+    {
+     "en": "les haricots",
+     "fr": "légumineuses"
+    },
+    {
+     "en": "la bouillie",
+     "fr": "plat de mil ou de riz"
+    },
+    {
+     "en": "le bol",
+     "fr": "petit récipient"
+    },
+    {
+     "en": "l'assiette",
+     "fr": "plat plat pour manger"
+    },
+    {
+     "en": "la cuillère",
+     "fr": "couvert"
+    },
+    {
+     "en": "la fourchette",
+     "fr": "couvert"
+    },
+    {
+     "en": "cuire",
+     "fr": "faire cuire"
+    },
+    {
+     "en": "bouillir",
+     "fr": "chauffer l'eau"
+    },
+    {
+     "en": "frire",
+     "fr": "cuire dans l'huile"
+    },
+    {
+     "en": "goûter",
+     "fr": "essayer le goût"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Je prends le petit-déjeuner à sept heures.",
+     "fr": "repas du matin"
+    },
+    {
+     "en": "Nous mangeons du riz et du poisson.",
+     "fr": "partitifs : du"
+    },
+    {
+     "en": "Elle boit de l'eau et du lait.",
+     "fr": "de l' / du"
+    },
+    {
+     "en": "Je ne mange pas de viande.",
+     "fr": "négation : pas de"
+    },
+    {
+     "en": "Il y a beaucoup de riz et peu d'huile.",
+     "fr": "quantité : de"
+    },
+    {
+     "en": "Je voudrais un verre d'eau, s'il vous plaît.",
+     "fr": "demande polie"
+    },
+    {
+     "en": "Ma mère fait bouillir l'eau et ajoute du sel.",
+     "fr": "cuisine"
+    },
+    {
+     "en": "J'aime le poisson, mais je préfère le poulet.",
+     "fr": "aimer : le / la / les"
+    },
+    {
+     "en": "Voulez-vous des haricots ?",
+     "fr": "des"
+    },
+    {
+     "en": "Le repas est délicieux, merci !",
+     "fr": "remercier"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Qu'est-ce que tu manges le matin ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Je mange du pain et je bois du thé. Et toi ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Moi, je prends de la bouillie avec du lait.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu aimes la viande ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, mais je ne mange pas de viande tous les jours.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu cuisines toi-même ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, je fais cuire du riz avec du poisson et de l'huile.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Ça a l'air délicieux !",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Tu viens manger chez nous ce soir ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Avec plaisir ! Je peux apporter du pain ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, merci. Apporte aussi de l'eau.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "D'accord, à ce soir !",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Je mange ___ riz.",
+     "opts": [
+      "le",
+      "du",
+      "de"
+     ],
+     "ans": 1,
+     "why": "Partitif masculin : du."
+    },
+    {
+     "q": "Je ne mange pas ___ viande.",
+     "opts": [
+      "de",
+      "de la",
+      "la"
+     ],
+     "ans": 0,
+     "why": "Après pas : de."
+    },
+    {
+     "q": "Il y a ___ eau.",
+     "opts": [
+      "de l'",
+      "du",
+      "de le"
+     ],
+     "ans": 0,
+     "why": "Devant voyelle : de l'."
+    },
+    {
+     "q": "Un verre ___ lait.",
+     "opts": [
+      "de",
+      "du",
+      "des"
+     ],
+     "ans": 0,
+     "why": "Après une quantité : de."
+    },
+    {
+     "q": "J'aime ___ poisson.",
+     "opts": [
+      "le",
+      "du",
+      "de"
+     ],
+     "ans": 0,
+     "why": "Aimer + article défini."
+    },
+    {
+     "q": "Beaucoup ___ riz.",
+     "opts": [
+      "du",
+      "de",
+      "des"
+     ],
+     "ans": 1,
+     "why": "Beaucoup de."
+    },
+    {
+     "q": "Pour cuire dans l'huile :",
+     "opts": [
+      "frire",
+      "bouillir",
+      "goûter"
+     ],
+     "ans": 0,
+     "why": "Frire."
+    },
+    {
+     "q": "« J'ai faim » :",
+     "opts": [
+      "avoir faim",
+      "être faim",
+      "faire faim"
+     ],
+     "ans": 0,
+     "why": "Avoir faim."
+    }
+   ]
+  },
+  {
+   "emoji": "🌅",
+   "title": "Les verbes pronominaux et la routine",
+   "titleBm": "Verbe pronominal ni don o don ko",
+   "explFr": "Se lever, se laver, s'habiller, se coucher… ces verbes sont indispensables pour raconter ta journée. Ce grand chapitre t'apprend leur conjugaison, le passé composé avec « être », la négation et l'impératif.",
+   "explBm": "A lɔ, a ko, a don, a da… nin verbew nafa ka bon ka i ka don ko fɔ. I bɛna u conjugaison kalan.",
+   "rules": [
+    {
+     "fr": "Verbe pronominal = verbe + pronom (me, te, se, nous, vous, se) : je me lève, tu te laves, il / elle se lave, nous nous levons, vous vous levez, ils / elles se lèvent. Devant une voyelle : je m'appelle, tu t'habilles, il s'habille.",
+     "bm": "Verbe pronominal = verbe + pronom (me, te, se, nous, vous, se) : je me lève, tu te laves, il / elle se lave, nous nous levons, vous vous levez, ils / elles se lèvent. Devant une voyelle : je m'appelle, tu t'habilles, il s'habille."
+    },
+    {
+     "fr": "Passé composé : toujours avec ÊTRE et accord avec le sujet : je me suis levé(e), tu t'es lavé(e), elle s'est réveillée, nous nous sommes couchés, ils se sont habillés.",
+     "bm": "Passé composé : toujours avec ÊTRE et accord avec le sujet : je me suis levé(e), tu t'es lavé(e), elle s'est réveillée, nous nous sommes couchés, ils se sont habillés."
+    },
+    {
+     "fr": "Négation : ne … pas autour du pronom + verbe : je ne me lève pas, tu ne te laves pas, il ne s'habille pas. Au passé composé : je ne me suis pas levé.",
+     "bm": "Négation : ne … pas autour du pronom + verbe : je ne me lève pas, tu ne te laves pas, il ne s'habille pas. Au passé composé : je ne me suis pas levé."
+    },
+    {
+     "fr": "Impératif : lève-toi ! levons-nous ! levez-vous ! Négatif : ne te lève pas ! Question : Tu te lèves à quelle heure ? / À quelle heure te lèves-tu ?",
+     "bm": "Impératif : lève-toi ! levons-nous ! levez-vous ! Négatif : ne te lève pas ! Question : Tu te lèves à quelle heure ? / À quelle heure te lèves-tu ?"
+    },
+    {
+     "fr": "Raconter sa routine dans l'ordre : d'abord, ensuite, puis, après, enfin, le matin, à midi, le soir. Verbes : se réveiller, se lever, se laver, se brosser les dents, s'habiller, se promener, se reposer, se dépêcher, se coucher, s'endormir.",
+     "bm": "Raconter sa routine dans l'ordre : d'abord, ensuite, puis, après, enfin, le matin, à midi, le soir. Verbes : se réveiller, se lever, se laver, se brosser les dents, s'habiller, se promener, se reposer, se dépêcher, se coucher, s'endormir."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Je lève » ✗ → « Je me lève » ✓ (sans « me », ça veut dire que je lève quelque chose). « Je me appelle » ✗ → « Je m'appelle » ✓.",
+     "bm": "« Je lève » ✗ → « Je me lève » ✓ (sans « me », ça veut dire que je lève quelque chose). « Je me appelle » ✗ → « Je m'appelle » ✓."
+    },
+    {
+     "fr": "« J'ai levé » ✗ pour « I got up » → « Je me suis levé » ✓. Les pronominaux prennent TOUJOURS être au passé composé.",
+     "bm": "« J'ai levé » ✗ pour « I got up » → « Je me suis levé » ✓. Les pronominaux prennent TOUJOURS être au passé composé."
+    },
+    {
+     "fr": "Attention aux accents : se lever → je me lève (è) ; s'appeler → je m'appelle (ll) ; se promener → je me promène.",
+     "bm": "Attention aux accents : se lever → je me lève (è) ; s'appeler → je m'appelle (ll) ; se promener → je me promène."
+    }
+   ],
+   "words": [
+    {
+     "en": "se réveiller",
+     "fr": "ouvrir les yeux le matin"
+    },
+    {
+     "en": "se lever",
+     "fr": "quitter le lit"
+    },
+    {
+     "en": "se laver",
+     "fr": "faire sa toilette",
+     "bm": "ko"
+    },
+    {
+     "en": "se brosser les dents",
+     "fr": "nettoyer ses dents"
+    },
+    {
+     "en": "s'habiller",
+     "fr": "mettre ses vêtements"
+    },
+    {
+     "en": "se promener",
+     "fr": "marcher pour le plaisir"
+    },
+    {
+     "en": "se reposer",
+     "fr": "faire une pause",
+     "bm": "lafiya"
+    },
+    {
+     "en": "se dépêcher",
+     "fr": "aller vite"
+    },
+    {
+     "en": "se coucher",
+     "fr": "aller au lit"
+    },
+    {
+     "en": "s'endormir",
+     "fr": "commencer à dormir"
+    },
+    {
+     "en": "s'appeler",
+     "fr": "avoir pour nom"
+    },
+    {
+     "en": "se souvenir de",
+     "fr": "garder en mémoire"
+    },
+    {
+     "en": "d'abord",
+     "fr": "en premier"
+    },
+    {
+     "en": "ensuite",
+     "fr": "après"
+    },
+    {
+     "en": "puis",
+     "fr": "après cela"
+    },
+    {
+     "en": "enfin",
+     "fr": "en dernier"
+    },
+    {
+     "en": "le matin",
+     "fr": "début du jour",
+     "bm": "sɔgɔma"
+    },
+    {
+     "en": "le soir",
+     "fr": "fin du jour",
+     "bm": "su"
+    },
+    {
+     "en": "tôt",
+     "fr": "de bonne heure"
+    },
+    {
+     "en": "tard",
+     "fr": "après l'heure habituelle"
+    },
+    {
+     "en": "la routine",
+     "fr": "les habitudes de chaque jour"
+    },
+    {
+     "en": "la journée",
+     "fr": "du matin au soir",
+     "bm": "don"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Je me lève à six heures et je me lave.",
+     "fr": "présent"
+    },
+    {
+     "en": "Tu t'habilles et tu te dépêches.",
+     "fr": "présent"
+    },
+    {
+     "en": "Elle se brosse les dents et se couche tôt.",
+     "fr": "présent"
+    },
+    {
+     "en": "Nous nous promenons le soir.",
+     "fr": "présent nous"
+    },
+    {
+     "en": "Ils s'endorment vite.",
+     "fr": "présent ils"
+    },
+    {
+     "en": "Hier, je me suis levé à cinq heures.",
+     "fr": "passé composé"
+    },
+    {
+     "en": "Elle s'est réveillée tard ce matin.",
+     "fr": "passé composé accord"
+    },
+    {
+     "en": "Je ne me lève pas tôt le dimanche.",
+     "fr": "négation"
+    },
+    {
+     "en": "Lève-toi, il est tard !",
+     "fr": "impératif"
+    },
+    {
+     "en": "Tu te lèves à quelle heure ?",
+     "fr": "question"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Tu te lèves à quelle heure d'habitude ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Je me lève à six heures. Et toi ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Moi, je me réveille à cinq heures, puis je me lave.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Et ensuite ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ensuite, je m'habille et je prends le petit-déjeuner.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu te dépêches pour aller au travail ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, je me dépêche parce que je n'aime pas être en retard.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Et le soir, tu te couches tôt ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Oui, je me couche vers dix heures et je m'endors vite.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Hier, tu t'es levé à quelle heure ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Hier, je me suis levé à sept heures car c'était dimanche.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Tu as bien fait de te reposer !",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Je ___ lève à six heures.",
+     "opts": [
+      "me",
+      "te",
+      "se"
+     ],
+     "ans": 0,
+     "why": "Je → me."
+    },
+    {
+     "q": "Nous ___ couchons tôt.",
+     "opts": [
+      "nous",
+      "vous",
+      "se"
+     ],
+     "ans": 0,
+     "why": "Nous → nous."
+    },
+    {
+     "q": "Passé composé : je me suis ___ . (lever)",
+     "opts": [
+      "levé",
+      "levée",
+      "lever"
+     ],
+     "ans": 0,
+     "why": "Participe accordé : levé (levée si féminin)."
+    },
+    {
+     "q": "Elle s'est ___ . (réveiller)",
+     "opts": [
+      "réveillé",
+      "réveillée",
+      "réveiller"
+     ],
+     "ans": 1,
+     "why": "Féminin : réveillée."
+    },
+    {
+     "q": "« Je me appelle » est…",
+     "opts": [
+      "correct",
+      "faux : je m'appelle",
+      "faux : j'appelle"
+     ],
+     "ans": 1,
+     "why": "Élision : m'appelle."
+    },
+    {
+     "q": "Impératif de se lever (tu) :",
+     "opts": [
+      "lève-toi",
+      "tu te lèves",
+      "se lever"
+     ],
+     "ans": 0,
+     "why": "Lève-toi !"
+    },
+    {
+     "q": "Négation :",
+     "opts": [
+      "je ne me lève pas",
+      "je me ne lève pas",
+      "je ne lève me pas"
+     ],
+     "ans": 0,
+     "why": "ne + pronom + verbe + pas."
+    },
+    {
+     "q": "Auxiliaire des pronominaux au passé composé :",
+     "opts": [
+      "être",
+      "avoir",
+      "aller"
+     ],
+     "ans": 0,
+     "why": "Toujours être."
+    }
+   ]
+  },
+  {
+   "emoji": "👨‍👩‍👧‍👦",
+   "title": "La famille et les relations",
+   "titleBm": "Denbaya ni jɛɲɔgɔnya",
+   "explFr": "Un grand chapitre pour parler de ta famille, de tes amis et de tes relations. Tu apprends le vocabulaire, les adjectifs possessifs (mon, ma, mes…), l'état civil et à décrire quelqu'un.",
+   "explBm": "Kuma caman i ka denbaya, i ka teriw ani i ka jɛɲɔgɔnya kan.",
+   "rules": [
+    {
+     "fr": "La famille : la mère, le père, les parents, le frère, la sœur, le grand-père, la grand-mère, les grands-parents, l'oncle, la tante, le cousin, la cousine, le neveu, la nièce, le mari, la femme, le fils, la fille, les enfants.",
+     "bm": "La famille : la mère, le père, les parents, le frère, la sœur, le grand-père, la grand-mère, les grands-parents, l'oncle, la tante, le cousin, la cousine, le neveu, la nièce, le mari, la femme, le fils, la fille, les enfants."
+    },
+    {
+     "fr": "Relations : un ami / une amie, un voisin / une voisine, un collègue / une collègue, un camarade, un patron. État civil : marié(e), célibataire, divorcé(e), veuf / veuve.",
+     "bm": "Relations : un ami / une amie, un voisin / une voisine, un collègue / une collègue, un camarade, un patron. État civil : marié(e), célibataire, divorcé(e), veuf / veuve."
+    },
+    {
+     "fr": "Possessifs : mon, ma, mes · ton, ta, tes · son, sa, ses · notre, nos · votre, vos · leur, leurs. Devant une voyelle, « ma / ta / sa » deviennent « mon / ton / son » : mon amie, ton école.",
+     "bm": "Possessifs : mon, ma, mes · ton, ta, tes · son, sa, ses · notre, nos · votre, vos · leur, leurs. Devant une voyelle, « ma / ta / sa » deviennent « mon / ton / son » : mon amie, ton école."
+    },
+    {
+     "fr": "Parler de sa famille : J'ai deux frères et trois sœurs. Mon père s'appelle Ali. Ma mère a quarante ans. Nous sommes six dans la famille. Il est marié et il a trois enfants.",
+     "bm": "Parler de sa famille : J'ai deux frères et trois sœurs. Mon père s'appelle Ali. Ma mère a quarante ans. Nous sommes six dans la famille. Il est marié et il a trois enfants."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Ma amie » ✗ → « Mon amie » ✓. « Mon mère » ✗ → « Ma mère » ✓ (l'adjectif s'accorde avec le nom qui suit).",
+     "bm": "« Ma amie » ✗ → « Mon amie » ✓. « Mon mère » ✗ → « Ma mère » ✓ (l'adjectif s'accorde avec le nom qui suit)."
+    },
+    {
+     "fr": "Contrairement à l'anglais (his / her), « son / sa » dépend du nom qui suit, pas du possesseur : « son père » peut être le père de lui ou d'elle. En cas de doute : « le père de Moussa », « son père à elle ».",
+     "bm": "Contrairement à l'anglais (his / her), « son / sa » dépend du nom qui suit, pas du possesseur : « son père » peut être le père de lui ou d'elle. En cas de doute : « le père de Moussa », « son père à elle »."
+    },
+    {
+     "fr": "« Mes parents » = my parents (père et mère) ; « mes parents » peut aussi vouloir dire toute la famille élargie au Mali. Précise si besoin : « mes grands-parents », « mes oncles ».",
+     "bm": "« Mes parents » = my parents (père et mère) ; « mes parents » peut aussi vouloir dire toute la famille élargie au Mali. Précise si besoin : « mes grands-parents », « mes oncles »."
+    }
+   ],
+   "words": [
+    {
+     "en": "la mère",
+     "fr": "femme qui a des enfants",
+     "bm": "ba"
+    },
+    {
+     "en": "le père",
+     "fr": "homme qui a des enfants",
+     "bm": "fa"
+    },
+    {
+     "en": "les parents",
+     "fr": "père et mère"
+    },
+    {
+     "en": "le frère",
+     "fr": "fils des mêmes parents",
+     "bm": "balimakɛ"
+    },
+    {
+     "en": "la sœur",
+     "fr": "fille des mêmes parents",
+     "bm": "balimamuso"
+    },
+    {
+     "en": "le grand-père",
+     "fr": "père du père ou de la mère"
+    },
+    {
+     "en": "la grand-mère",
+     "fr": "mère du père ou de la mère"
+    },
+    {
+     "en": "l'oncle",
+     "fr": "frère du père ou de la mère"
+    },
+    {
+     "en": "la tante",
+     "fr": "sœur du père ou de la mère"
+    },
+    {
+     "en": "le cousin",
+     "fr": "fils de l'oncle ou de la tante"
+    },
+    {
+     "en": "la cousine",
+     "fr": "fille de l'oncle ou de la tante"
+    },
+    {
+     "en": "le neveu",
+     "fr": "fils du frère ou de la sœur"
+    },
+    {
+     "en": "la nièce",
+     "fr": "fille du frère ou de la sœur"
+    },
+    {
+     "en": "le mari",
+     "fr": "époux",
+     "bm": "cɛ"
+    },
+    {
+     "en": "la femme",
+     "fr": "épouse",
+     "bm": "muso"
+    },
+    {
+     "en": "le fils",
+     "fr": "garçon d'un parent",
+     "bm": "denkɛ"
+    },
+    {
+     "en": "la fille",
+     "fr": "fille d'un parent",
+     "bm": "denmuso"
+    },
+    {
+     "en": "l'ami / l'amie",
+     "fr": "personne qu'on aime bien",
+     "bm": "teri"
+    },
+    {
+     "en": "le voisin / la voisine",
+     "fr": "personne qui habite à côté"
+    },
+    {
+     "en": "le collègue",
+     "fr": "personne qui travaille avec toi"
+    },
+    {
+     "en": "marié(e)",
+     "fr": "qui a un mari ou une femme"
+    },
+    {
+     "en": "célibataire",
+     "fr": "qui n'est pas marié"
+    },
+    {
+     "en": "veuf / veuve",
+     "fr": "dont le mari ou la femme est mort(e)"
+    },
+    {
+     "en": "l'aîné(e)",
+     "fr": "le plus âgé des enfants"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "J'ai deux frères et trois sœurs.",
+     "fr": "parler de sa famille"
+    },
+    {
+     "en": "Mon père s'appelle Ali et ma mère s'appelle Fanta.",
+     "fr": "mon / ma"
+    },
+    {
+     "en": "Mes parents habitent à Ségou.",
+     "fr": "mes"
+    },
+    {
+     "en": "Notre maison est grande et nos voisins sont gentils.",
+     "fr": "notre / nos"
+    },
+    {
+     "en": "Leur fils est étudiant et leur fille travaille.",
+     "fr": "leur"
+    },
+    {
+     "en": "Mon amie Awa est célibataire.",
+     "fr": "mon devant voyelle"
+    },
+    {
+     "en": "Il est marié et il a trois enfants.",
+     "fr": "état civil"
+    },
+    {
+     "en": "Ma tante et mon oncle vivent à Bamako.",
+     "fr": "ma / mon"
+    },
+    {
+     "en": "Son cousin est plus grand que lui.",
+     "fr": "son"
+    },
+    {
+     "en": "Nous sommes six dans la famille.",
+     "fr": "taille de la famille"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Tu as une grande famille ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, nous sommes sept : mes parents, mes quatre frères et moi.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Et tes grands-parents ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Ma grand-mère habite avec nous, mon grand-père est décédé.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Tu as des oncles et des tantes ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, j'ai deux oncles et trois tantes, et beaucoup de cousins.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ton frère aîné est marié ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, il est marié et il a deux enfants.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Comment s'appellent ses enfants ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Son fils s'appelle Ali et sa fille s'appelle Awa.",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ils sont gentils ?",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Oui, très. Ce sont mes neveux préférés !",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "___ amie s'appelle Awa. (mon / ma)",
+     "opts": [
+      "Mon",
+      "Ma"
+     ],
+     "ans": 0,
+     "why": "Devant voyelle : mon amie."
+    },
+    {
+     "q": "Le fils de mon oncle est mon…",
+     "opts": [
+      "cousin",
+      "neveu",
+      "frère"
+     ],
+     "ans": 0,
+     "why": "Cousin."
+    },
+    {
+     "q": "Le frère de ma mère est mon…",
+     "opts": [
+      "oncle",
+      "cousin",
+      "grand-père"
+     ],
+     "ans": 0,
+     "why": "Oncle."
+    },
+    {
+     "q": "___ parents habitent à Ségou. (leurs / mes)",
+     "opts": [
+      "Mes",
+      "Ma",
+      "Mon"
+     ],
+     "ans": 0,
+     "why": "Mes + pluriel."
+    },
+    {
+     "q": "Une femme dont le mari est mort :",
+     "opts": [
+      "veuve",
+      "célibataire",
+      "mariée"
+     ],
+     "ans": 0,
+     "why": "Veuve."
+    },
+    {
+     "q": "« Notre maison » = la maison de…",
+     "opts": [
+      "nous",
+      "vous",
+      "eux"
+     ],
+     "ans": 0,
+     "why": "Notre = nous."
+    },
+    {
+     "q": "« Leur » est utilisé pour :",
+     "opts": [
+      "eux / elles",
+      "moi",
+      "toi"
+     ],
+     "ans": 0,
+     "why": "Leur = eux."
+    },
+    {
+     "q": "La fille de ma sœur est ma…",
+     "opts": [
+      "nièce",
+      "cousine",
+      "tante"
+     ],
+     "ans": 0,
+     "why": "Nièce."
+    }
+   ]
+  }
+ ]
+}

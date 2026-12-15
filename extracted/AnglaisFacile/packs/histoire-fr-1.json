@@ -1,0 +1,475 @@
+{
+ "id": "histoire-fr-1",
+ "version": 1,
+ "course": "fr",
+ "title": "Grande histoire (français) : La petite fourmi et le fleuve",
+ "chapters": [
+  {
+   "emoji": "🐜",
+   "title": "Histoire : La petite fourmi et le fleuve",
+   "titleBm": "Ɲɛrɛnin fitinin ni baji",
+   "explFr": "Une grande histoire en français (42 phrases) : une petite fourmi et sa famille doivent fuir le fleuve qui monte. Un éléphant refuse d'abord d'aider, puis comprend sa faute. Écoute chaque phrase (touche-la), lis à voix haute, puis relis. Les mots difficiles sont expliqués à droite. À la fin, fais le quiz.",
+   "explBm": "Faransikan na tulon ba (kuma 42) : ɲɛrɛnin fitinin ani a ka denbaya ka kan ka bin baji ɲɛ. Sama ma sɔn ka dɛmɛ fɔlɔ, a kɔ a ye a ka fili faamu.",
+   "rules": [
+    {
+     "fr": "Comment lire cette histoire : 1) lis la phrase ; 2) touche-la pour l'écouter ; 3) lis l'explication du mot difficile ; 4) relis à voix haute en faisant des pauses aux virgules et aux points.",
+     "bm": "Comment lire cette histoire : 1) lis la phrase ; 2) touche-la pour l'écouter ; 3) lis l'explication du mot difficile ; 4) relis à voix haute en faisant des pauses aux virgules et aux points."
+    },
+    {
+     "fr": "Dans un récit au passé, on utilise l'imparfait pour le décor et les habitudes (elle vivait, il pleuvait, le courant était fort) et le passé composé pour les actions (elle a vu, les fourmis ont couru, l'éléphant a ri).",
+     "bm": "Dans un récit au passé, on utilise l'imparfait pour le décor et les habitudes (elle vivait, il pleuvait, le courant était fort) et le passé composé pour les actions (elle a vu, les fourmis ont couru, l'éléphant a ri)."
+    },
+    {
+     "fr": "Les dialogues : on met des guillemets « … » et un verbe pour dire (a-t-elle crié, a-t-il dit, a répondu). Après la parole, le sujet est inversé : a-t-elle demandé, a-t-il dit.",
+     "bm": "Les dialogues : on met des guillemets « … » et un verbe pour dire (a-t-elle crié, a-t-il dit, a répondu). Après la parole, le sujet est inversé : a-t-elle demandé, a-t-il dit."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Avec le fleuve qui monte » ≠ « le fleuve monte ». « Grâce à » (bon résultat) ≠ « à cause de » (mauvais résultat) : grâce à l'éléphant, le bateau a traversé.",
+     "bm": "« Avec le fleuve qui monte » ≠ « le fleuve monte ». « Grâce à » (bon résultat) ≠ « à cause de » (mauvais résultat) : grâce à l'éléphant, le bateau a traversé."
+    },
+    {
+     "fr": "« Seule, je n'aurais jamais traversé » = conditionnel passé : si j'avais été seule, je n'aurais pas pu traverser. Les fourmis ont réussi parce qu'elles étaient unies.",
+     "bm": "« Seule, je n'aurais jamais traversé » = conditionnel passé : si j'avais été seule, je n'aurais pas pu traverser. Les fourmis ont réussi parce qu'elles étaient unies."
+    }
+   ],
+   "words": [
+    {
+     "en": "la fourmi",
+     "fr": "petit insecte qui travaille beaucoup"
+    },
+    {
+     "en": "le fleuve",
+     "fr": "grande rivière",
+     "bm": "baji"
+    },
+    {
+     "en": "la colline",
+     "fr": "petite montagne",
+     "bm": "kulu"
+    },
+    {
+     "en": "le ruisseau",
+     "fr": "petite rivière"
+    },
+    {
+     "en": "la feuille",
+     "fr": "partie de l'arbre",
+     "bm": "fura"
+    },
+    {
+     "en": "le bateau",
+     "fr": "pour aller sur l'eau",
+     "bm": "kunnafoni"
+    },
+    {
+     "en": "la rive",
+     "fr": "le bord de l'eau"
+    },
+    {
+     "en": "la vague",
+     "fr": "mouvement de l'eau"
+    },
+    {
+     "en": "la boue",
+     "fr": "terre mouillée"
+    },
+    {
+     "en": "la paille",
+     "fr": "herbe sèche"
+    },
+    {
+     "en": "la trompe",
+     "fr": "le long nez de l'éléphant"
+    },
+    {
+     "en": "ramer",
+     "fr": "avancer avec des rames"
+    },
+    {
+     "en": "traverser",
+     "fr": "aller de l'autre côté"
+    },
+    {
+     "en": "réfléchir",
+     "fr": "penser avec attention"
+    },
+    {
+     "en": "réparer",
+     "fr": "remettre en état"
+    },
+    {
+     "en": "féliciter",
+     "fr": "dire bravo"
+    },
+    {
+     "en": "fier",
+     "fr": "qui se croit plus important"
+    },
+    {
+     "en": "la honte",
+     "fr": "sentiment quand on a mal agi"
+    },
+    {
+     "en": "le courage",
+     "fr": "force de ne pas avoir peur"
+    },
+    {
+     "en": "uni / unie",
+     "fr": "ensemble"
+    },
+    {
+     "en": "sain et sauf",
+     "fr": "sans aucun mal"
+    },
+    {
+     "en": "mépriser",
+     "fr": "penser qu'on est meilleur"
+    },
+    {
+     "en": "la moralité",
+     "fr": "la leçon de l'histoire"
+    },
+    {
+     "en": "le courant",
+     "fr": "mouvement de l'eau"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Il était une fois une petite fourmi qui vivait au bord d'un grand fleuve.",
+     "fr": "Une petite fourmi habitait près d'un grand fleuve."
+    },
+    {
+     "en": "Elle s'appelait Awa et elle travaillait du matin au soir.",
+     "fr": "Awa travaillait toute la journée."
+    },
+    {
+     "en": "Sa famille habitait dans un petit village de terre, sous un grand arbre.",
+     "fr": ""
+    },
+    {
+     "en": "Cette année-là, la saison des pluies est arrivée très tôt.",
+     "fr": "Les pluies ont commencé plus tôt que d'habitude."
+    },
+    {
+     "en": "Chaque jour, la pluie tombait sans arrêt et le fleuve montait.",
+     "fr": "Il pleuvait tout le temps, donc l'eau du fleuve montait."
+    },
+    {
+     "en": "Un matin, Awa s'est réveillée et elle a vu de l'eau devant sa maison.",
+     "fr": ""
+    },
+    {
+     "en": "« Vite ! Le fleuve arrive ! » a-t-elle crié à sa famille.",
+     "fr": ""
+    },
+    {
+     "en": "Toutes les fourmis ont pris leurs graines et ont couru vers la colline.",
+     "fr": "une colline : petite montagne"
+    },
+    {
+     "en": "Mais le chemin était coupé par un grand ruisseau.",
+     "fr": "un ruisseau : petite rivière ; coupé : on ne pouvait plus passer"
+    },
+    {
+     "en": "Les fourmis étaient trop petites pour traverser.",
+     "fr": "traverser : aller de l'autre côté"
+    },
+    {
+     "en": "Awa a regardé autour d'elle et elle a vu un éléphant sur la rive.",
+     "fr": "la rive : le bord de l'eau"
+    },
+    {
+     "en": "« Éléphant, s'il te plaît, peux-tu nous aider ? » a-t-elle demandé.",
+     "fr": ""
+    },
+    {
+     "en": "L'éléphant a ri : « Une fourmi qui me demande de l'aide ? Je suis trop occupé ! »",
+     "fr": ""
+    },
+    {
+     "en": "Awa n'a pas pleuré. Elle a réfléchi.",
+     "fr": "réfléchir : penser avec attention"
+    },
+    {
+     "en": "Elle a vu une grande feuille qui flottait sur l'eau.",
+     "fr": "flotter : rester sur l'eau"
+    },
+    {
+     "en": "« Mes amies, a-t-elle dit, nous allons construire un bateau avec cette feuille ! »",
+     "fr": ""
+    },
+    {
+     "en": "Les fourmis ont tiré la feuille ensemble, chacune avec ses petites forces.",
+     "fr": ""
+    },
+    {
+     "en": "Puis elles se sont assises dessus avec leurs graines.",
+     "fr": ""
+    },
+    {
+     "en": "Le courant était fort, et le petit bateau tournait dans tous les sens.",
+     "fr": "le courant : le mouvement de l'eau"
+    },
+    {
+     "en": "Awa a pris une branche : « Ramez ! Toutes ensemble ! Un, deux, un, deux ! »",
+     "fr": "ramer : avancer avec des rames"
+    },
+    {
+     "en": "Les fourmis ont ramé avec courage.",
+     "fr": "le courage : la force de ne pas avoir peur"
+    },
+    {
+     "en": "Petit à petit, le bateau a avancé vers l'autre côté.",
+     "fr": "petit à petit : doucement, un peu à la fois"
+    },
+    {
+     "en": "Sur la rive, l'éléphant les regardait, surpris.",
+     "fr": ""
+    },
+    {
+     "en": "Tout à coup, une grosse vague a poussé le bateau contre un rocher.",
+     "fr": "une vague : mouvement de l'eau"
+    },
+    {
+     "en": "Une partie de la feuille s'est déchirée, et l'eau est entrée.",
+     "fr": "déchirer : couper en abîmant"
+    },
+    {
+     "en": "Les fourmis avaient peur. Awa a crié : « Ne vous inquiétez pas ! Gardons notre calme ! »",
+     "fr": ""
+    },
+    {
+     "en": "Elles ont réparé le trou avec de la boue et de la paille.",
+     "fr": "réparer : remettre en état ; la boue : terre mouillée"
+    },
+    {
+     "en": "L'éléphant, qui avait tout vu, a eu honte.",
+     "fr": "avoir honte : se sentir mal d'avoir mal agi"
+    },
+    {
+     "en": "Il est entré dans l'eau et a poussé doucement le bateau avec sa trompe.",
+     "fr": "la trompe : le long nez de l'éléphant"
+    },
+    {
+     "en": "« Pardon, petite Awa, a-t-il dit. J'étais trop fier pour t'aider. »",
+     "fr": "fier : qui se croit plus important"
+    },
+    {
+     "en": "« Ce n'est pas grave, a répondu Awa. Merci d'être venu. »",
+     "fr": ""
+    },
+    {
+     "en": "Grâce à l'éléphant, la feuille a traversé le ruisseau rapidement.",
+     "fr": "grâce à : à cause de (quelque chose de bien)"
+    },
+    {
+     "en": "Les fourmis sont arrivées sur la colline, saines et sauves.",
+     "fr": "sain et sauf : sans aucun mal"
+    },
+    {
+     "en": "Elles ont construit un nouveau village loin du fleuve.",
+     "fr": ""
+    },
+    {
+     "en": "Le soir, tous les animaux de la forêt sont venus les féliciter.",
+     "fr": "féliciter : dire bravo"
+    },
+    {
+     "en": "L'éléphant a apporté des fruits et les enfants fourmis ont dansé.",
+     "fr": ""
+    },
+    {
+     "en": "Awa a dit : « Seule, je n'aurais jamais traversé. »",
+     "fr": "je n'aurais jamais traversé : ce n'était pas possible seule"
+    },
+    {
+     "en": "« Nous avons réussi parce que nous étions unies. »",
+     "fr": "unies : ensemble, solidaires"
+    },
+    {
+     "en": "Depuis ce jour, l'éléphant aide toujours les petits.",
+     "fr": ""
+    },
+    {
+     "en": "Quand le fleuve monte, les fourmis construisent encore un bateau avec une feuille.",
+     "fr": ""
+    },
+    {
+     "en": "Les anciens racontent encore cette histoire aux enfants du village.",
+     "fr": "les anciens : les personnes âgées"
+    },
+    {
+     "en": "Moralité : les petits, quand ils sont unis, peuvent faire de grandes choses, et les grands ne doivent jamais mépriser les petits.",
+     "fr": "mépriser : penser qu'on est meilleur que les autres"
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Vite ! Le fleuve arrive !",
+     "fr": "Awa prévient sa famille."
+    },
+    {
+     "who": 1,
+     "en": "Où allons-nous ?",
+     "fr": "Les fourmis demandent où fuir."
+    },
+    {
+     "who": 0,
+     "en": "Vers la colline, mais le ruisseau coupe le chemin.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Éléphant, s'il te plaît, peux-tu nous aider ?",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Une fourmi qui me demande de l'aide ? Je suis trop occupé !",
+     "fr": "L'éléphant refuse d'abord."
+    },
+    {
+     "who": 1,
+     "en": "Mes amies, nous allons construire un bateau avec cette feuille !",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ramez ! Toutes ensemble ! Un, deux, un, deux !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Attention ! Une grosse vague !",
+     "fr": ""
+    },
+    {
+     "who": 0,
+     "en": "Ne vous inquiétez pas ! Gardons notre calme !",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Pardon, petite Awa. J'étais trop fier pour t'aider.",
+     "fr": "L'éléphant reconnaît sa faute."
+    },
+    {
+     "who": 0,
+     "en": "Ce n'est pas grave. Merci d'être venu.",
+     "fr": ""
+    },
+    {
+     "who": 1,
+     "en": "Seule, je n'aurais jamais traversé. Nous étions unies.",
+     "fr": ""
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Où vivait la petite fourmi ?",
+     "opts": [
+      "Au bord d'un grand fleuve",
+      "Dans le désert",
+      "Au sommet d'une montagne"
+     ],
+     "ans": 0,
+     "why": "Elle vivait au bord d'un grand fleuve."
+    },
+    {
+     "q": "Comment s'appelait la fourmi ?",
+     "opts": [
+      "Awa",
+      "Fanta",
+      "Ali"
+     ],
+     "ans": 0,
+     "why": "Elle s'appelait Awa."
+    },
+    {
+     "q": "Pourquoi les fourmis ont-elles quitté leur village ?",
+     "opts": [
+      "Le fleuve montait",
+      "Elles avaient faim",
+      "Elles voulaient voyager"
+     ],
+     "ans": 0,
+     "why": "La saison des pluies a fait monter le fleuve."
+    },
+    {
+     "q": "Qu'est-ce qui coupait le chemin vers la colline ?",
+     "opts": [
+      "Un grand ruisseau",
+      "Un lion",
+      "Un arbre"
+     ],
+     "ans": 0,
+     "why": "Un grand ruisseau."
+    },
+    {
+     "q": "Qui a refusé d'aider au début ?",
+     "opts": [
+      "L'éléphant",
+      "Le lièvre",
+      "La tortue"
+     ],
+     "ans": 0,
+     "why": "L'éléphant a ri."
+    },
+    {
+     "q": "Qu'ont construit les fourmis ?",
+     "opts": [
+      "Un bateau avec une feuille",
+      "Un pont",
+      "Une maison"
+     ],
+     "ans": 0,
+     "why": "Un bateau avec une grande feuille."
+    },
+    {
+     "q": "Que s'est-il passé contre le rocher ?",
+     "opts": [
+      "La feuille s'est déchirée",
+      "Le bateau a coulé",
+      "Le fleuve a séché"
+     ],
+     "ans": 0,
+     "why": "Une partie de la feuille s'est déchirée."
+    },
+    {
+     "q": "Avec quoi ont-elles réparé le trou ?",
+     "opts": [
+      "De la boue et de la paille",
+      "Des graines",
+      "Des pierres"
+     ],
+     "ans": 0,
+     "why": "Avec de la boue et de la paille."
+    },
+    {
+     "q": "Pourquoi l'éléphant a-t-il eu honte ?",
+     "opts": [
+      "Il avait été trop fier pour aider",
+      "Il avait peur",
+      "Il était fatigué"
+     ],
+     "ans": 0,
+     "why": "Il avait refusé d'aider."
+    },
+    {
+     "q": "Quelle est la moralité ?",
+     "opts": [
+      "Les petits unis peuvent faire de grandes choses",
+      "Les grands sont toujours les plus forts",
+      "Il ne faut jamais voyager"
+     ],
+     "ans": 0,
+     "why": "Les petits, unis, peuvent faire de grandes choses."
+    }
+   ]
+  }
+ ]
+}

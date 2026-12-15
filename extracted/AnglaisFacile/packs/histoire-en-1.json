@@ -1,0 +1,474 @@
+{
+ "id": "histoire-en-1",
+ "version": 1,
+ "course": "en",
+ "title": "Grande histoire (anglais) : The Tortoise and the Hyena's Well",
+ "chapters": [
+  {
+   "emoji": "🐢",
+   "title": "Histoire : The Tortoise and the Hyena's Well",
+   "titleBm": "Sɔnsɔn ni suruku ka kɔlɔn",
+   "explFr": "Une grande histoire en anglais (42 phrases) : pendant la sécheresse, une hyène égoïste garde un puits. Une petite tortue sage trouve une solution pour que tout le monde puisse boire. Écoute chaque phrase (touche-la), lis à voix haute, puis relis en cachant la traduction. À la fin, fais le quiz de compréhension.",
+   "explBm": "Angilɛkan na tulon ba (kuma 42) : tilebin na, suruku ye kɔlɔn mara a kelen na. Sɔnsɔn fitinin hakilitigi ye sira sɔrɔ walasa bɛɛ ka se ka ji min.",
+   "rules": [
+    {
+     "fr": "Comment lire cette histoire : 1) lis la phrase en anglais ; 2) touche-la pour l'écouter ; 3) cherche le sens ; 4) relis à voix haute. Répète l'histoire en entier chaque jour pendant une semaine.",
+     "bm": "Comment lire cette histoire : 1) lis la phrase en anglais ; 2) touche-la pour l'écouter ; 3) cherche le sens ; 4) relis à voix haute. Répète l'histoire en entier chaque jour pendant une semaine."
+    },
+    {
+     "fr": "Le récit est au passé simple : went, saw, said, came, thought, found, felt, made, sat, was / were. Les verbes réguliers prennent -ed : asked, answered, laughed, cleaned, called.",
+     "bm": "Le récit est au passé simple : went, saw, said, came, thought, found, felt, made, sat, was / were. Les verbes réguliers prennent -ed : asked, answered, laughed, cleaned, called."
+    },
+    {
+     "fr": "Structure d'un conte : début (Long ago…), problème (the rain did not come), personnages (hare, elephant, tortoise, hyena), solution (the tortoise's plan), fin heureuse, morale (Moral: …). Tu peux raconter une autre histoire avec la même structure.",
+     "bm": "Structure d'un conte : début (Long ago…), problème (the rain did not come), personnages (hare, elephant, tortoise, hyena), solution (the tortoise's plan), fin heureuse, morale (Moral: …). Tu peux raconter une autre histoire avec la même structure."
+    }
+   ],
+   "diff": [
+    {
+     "fr": "« Il y a longtemps » = Long ago ; « Il était une fois » = Once upon a time. « Le lendemain » = the next day ; « cette nuit-là » = that night ; « à partir de ce jour » = from that day.",
+     "bm": "« Il y a longtemps » = Long ago ; « Il était une fois » = Once upon a time. « Le lendemain » = the next day ; « cette nuit-là » = that night ; « à partir de ce jour » = from that day."
+    },
+    {
+     "fr": "Dans un dialogue, le verbe qui introduit la parole se place souvent après : \"No!\" said the hyena. = « Non ! » dit la hyène. On peut aussi dire : The hyena said, \"No!\".",
+     "bm": "Dans un dialogue, le verbe qui introduit la parole se place souvent après : \"No!\" said the hyena. = « Non ! » dit la hyène. On peut aussi dire : The hyena said, \"No!\"."
+    }
+   ],
+   "words": [
+    {
+     "en": "drought",
+     "fr": "sécheresse"
+    },
+    {
+     "en": "thirsty",
+     "fr": "qui a soif"
+    },
+    {
+     "en": "greedy",
+     "fr": "gourmand, égoïste"
+    },
+    {
+     "en": "well",
+     "fr": "puits"
+    },
+    {
+     "en": "jar",
+     "fr": "jarre"
+    },
+    {
+     "en": "bowl",
+     "fr": "bol"
+    },
+    {
+     "en": "share",
+     "fr": "partager"
+    },
+    {
+     "en": "wise",
+     "fr": "sage"
+    },
+    {
+     "en": "plan",
+     "fr": "plan, idée"
+    },
+    {
+     "en": "solution",
+     "fr": "solution"
+    },
+    {
+     "en": "leaves",
+     "fr": "feuilles"
+    },
+    {
+     "en": "sand",
+     "fr": "sable"
+    },
+    {
+     "en": "dirty",
+     "fr": "sale"
+    },
+    {
+     "en": "clean",
+     "fr": "propre / nettoyer"
+    },
+    {
+     "en": "strong",
+     "fr": "fort"
+    },
+    {
+     "en": "feast",
+     "fr": "festin"
+    },
+    {
+     "en": "selfish",
+     "fr": "égoïste"
+    },
+    {
+     "en": "fear",
+     "fr": "peur"
+    },
+    {
+     "en": "hare",
+     "fr": "lièvre"
+    },
+    {
+     "en": "hyena",
+     "fr": "hyène"
+    },
+    {
+     "en": "tortoise",
+     "fr": "tortue",
+     "bm": "sɔnsɔn"
+    },
+    {
+     "en": "elephant",
+     "fr": "éléphant",
+     "bm": "sama"
+    },
+    {
+     "en": "village",
+     "fr": "village",
+     "bm": "dugu"
+    },
+    {
+     "en": "moral",
+     "fr": "morale"
+    }
+   ],
+   "phrases": [
+    {
+     "en": "Long ago, there was a small village near a big river.",
+     "fr": "Il y a longtemps, il y avait un petit village près d'un grand fleuve."
+    },
+    {
+     "en": "In that village lived many animals: a hare, an elephant, a tortoise and a hyena.",
+     "fr": "Dans ce village vivaient beaucoup d'animaux : un lièvre, un éléphant, une tortue et une hyène."
+    },
+    {
+     "en": "One year, the rain did not come.",
+     "fr": "Une année, la pluie n'est pas venue."
+    },
+    {
+     "en": "The sun was hot and the river became very small.",
+     "fr": "Le soleil était brûlant et le fleuve est devenu tout petit."
+    },
+    {
+     "en": "The animals were thirsty and tired.",
+     "fr": "Les animaux avaient soif et étaient fatigués."
+    },
+    {
+     "en": "The hyena was greedy.",
+     "fr": "La hyène était gourmande et égoïste."
+    },
+    {
+     "en": "He found a deep well in the forest and said, \"This water is mine!\"",
+     "fr": "Il a trouvé un puits profond dans la forêt et a dit : « Cette eau est à moi ! »"
+    },
+    {
+     "en": "Every day he sat next to the well and watched it.",
+     "fr": "Chaque jour il s'asseyait à côté du puits et le surveillait."
+    },
+    {
+     "en": "The hare went to the hyena and asked, \"Please, can we drink a little water?\"",
+     "fr": "Le lièvre est allé voir la hyène et a demandé : « S'il te plaît, pouvons-nous boire un peu d'eau ? »"
+    },
+    {
+     "en": "The hyena laughed and said, \"No! Go away!\"",
+     "fr": "La hyène a ri et a dit : « Non ! Va-t'en ! »"
+    },
+    {
+     "en": "The elephant came too, and the hyena shouted, \"I do not share my water!\"",
+     "fr": "L'éléphant est venu aussi, et la hyène a crié : « Je ne partage pas mon eau ! »"
+    },
+    {
+     "en": "The animals went home sad.",
+     "fr": "Les animaux sont rentrés chez eux, tristes."
+    },
+    {
+     "en": "The tortoise was small and slow, but she was very wise.",
+     "fr": "La tortue était petite et lente, mais elle était très sage."
+    },
+    {
+     "en": "That night she thought about a plan.",
+     "fr": "Cette nuit-là, elle a réfléchi à un plan."
+    },
+    {
+     "en": "The next morning, she walked to the well.",
+     "fr": "Le lendemain matin, elle a marché jusqu'au puits."
+    },
+    {
+     "en": "The hyena said, \"Who are you? Go away, tortoise!\"",
+     "fr": "La hyène a dit : « Qui es-tu ? Va-t'en, tortue ! »"
+    },
+    {
+     "en": "She answered quietly, \"Hyena, I only want to tell you something important.\"",
+     "fr": "Elle a répondu doucement : « Hyène, je veux seulement te dire quelque chose d'important. »"
+    },
+    {
+     "en": "\"What is it?\" asked the hyena.",
+     "fr": "« Quoi ? » a demandé la hyène."
+    },
+    {
+     "en": "\"I know why your well is getting low,\" said the tortoise.",
+     "fr": "« Je sais pourquoi ton puits se vide », a dit la tortue."
+    },
+    {
+     "en": "\"Leaves and sand fall into it every day, and the water is getting dirty.\"",
+     "fr": "« Des feuilles et du sable tombent dedans chaque jour, et l'eau devient sale. »"
+    },
+    {
+     "en": "\"If you drink alone, you will have to clean it alone.\"",
+     "fr": "« Si tu bois seul, tu devras le nettoyer seul. »"
+    },
+    {
+     "en": "The hyena looked into the well. It was true: the water was dirty.",
+     "fr": "La hyène a regardé dans le puits. C'était vrai : l'eau était sale."
+    },
+    {
+     "en": "\"But I am tired,\" said the hyena. \"It is too much work.\"",
+     "fr": "« Mais je suis fatigué, a dit la hyène. C'est trop de travail. »"
+    },
+    {
+     "en": "\"I have a solution,\" said the tortoise. \"All the animals will clean the well with you.\"",
+     "fr": "« J'ai une solution, a dit la tortue. Tous les animaux nettoieront le puits avec toi. »"
+    },
+    {
+     "en": "\"In return, they will drink the clean water, and everyone will be strong.\"",
+     "fr": "« En échange, ils boiront l'eau propre et tout le monde sera fort. »"
+    },
+    {
+     "en": "The hyena thought for a long time.",
+     "fr": "La hyène a réfléchi longtemps."
+    },
+    {
+     "en": "He did not like to share, but he did not like dirty water either.",
+     "fr": "Il n'aimait pas partager, mais il n'aimait pas non plus l'eau sale."
+    },
+    {
+     "en": "Finally, he said, \"All right. Let us work together.\"",
+     "fr": "Finalement, il a dit : « D'accord. Travaillons ensemble. »"
+    },
+    {
+     "en": "The tortoise smiled and called all the animals.",
+     "fr": "La tortue a souri et a appelé tous les animaux."
+    },
+    {
+     "en": "They came with jars and bowls, cleaned the well and drank the cool water.",
+     "fr": "Ils sont venus avec des jarres et des bols, ont nettoyé le puits et ont bu l'eau fraîche."
+    },
+    {
+     "en": "The hare was happy, the elephant was happy, and the children laughed.",
+     "fr": "Le lièvre était content, l'éléphant était content et les enfants riaient."
+    },
+    {
+     "en": "The hyena watched them and felt something strange in his heart.",
+     "fr": "La hyène les a regardés et a ressenti quelque chose d'étrange dans son cœur."
+    },
+    {
+     "en": "For the first time, he saw happy faces around him.",
+     "fr": "Pour la première fois, il voyait des visages heureux autour de lui."
+    },
+    {
+     "en": "After a few days, the rain finally came.",
+     "fr": "Après quelques jours, la pluie est enfin venue."
+    },
+    {
+     "en": "The river was big again and the well was full.",
+     "fr": "Le fleuve était grand de nouveau et le puits était plein."
+    },
+    {
+     "en": "The hyena went to the tortoise and said, \"Thank you. I understand now.\"",
+     "fr": "La hyène est allée voir la tortue et a dit : « Merci. Je comprends maintenant. »"
+    },
+    {
+     "en": "\"I was greedy, and I was wrong.\"",
+     "fr": "« J'étais égoïste, et j'avais tort. »"
+    },
+    {
+     "en": "\"You were afraid,\" said the tortoise, \"and fear makes us selfish.\"",
+     "fr": "« Tu avais peur, a dit la tortue, et la peur nous rend égoïstes. »"
+    },
+    {
+     "en": "From that day, the hyena shared his well with everybody.",
+     "fr": "À partir de ce jour, la hyène a partagé son puits avec tout le monde."
+    },
+    {
+     "en": "The animals made a big feast, and the hyena sat at the table with them.",
+     "fr": "Les animaux ont fait un grand festin et la hyène s'est assise à table avec eux."
+    },
+    {
+     "en": "They say that the water in that village never ran out again.",
+     "fr": "On dit que l'eau de ce village n'a plus jamais manqué."
+    },
+    {
+     "en": "Moral: when we share, we are never poor; a clever mind and a kind heart can change anyone.",
+     "fr": "Morale : quand on partage, on n'est jamais pauvre ; un esprit sage et un cœur bon peuvent changer n'importe qui."
+    }
+   ],
+   "dialogue": [
+    {
+     "who": 0,
+     "en": "Please, can we drink a little water?",
+     "fr": "S'il te plaît, pouvons-nous boire un peu d'eau ?"
+    },
+    {
+     "who": 1,
+     "en": "No! Go away! This water is mine!",
+     "fr": "Non ! Va-t'en ! Cette eau est à moi !"
+    },
+    {
+     "who": 0,
+     "en": "I only want to tell you something important.",
+     "fr": "Je veux seulement te dire quelque chose d'important."
+    },
+    {
+     "who": 1,
+     "en": "What is it?",
+     "fr": "Quoi ?"
+    },
+    {
+     "who": 0,
+     "en": "Your well is getting dirty. Leaves and sand fall into it every day.",
+     "fr": "Ton puits devient sale. Des feuilles et du sable tombent dedans chaque jour."
+    },
+    {
+     "who": 1,
+     "en": "Is that true? But I am tired. It is too much work.",
+     "fr": "C'est vrai ? Mais je suis fatigué. C'est trop de travail."
+    },
+    {
+     "who": 0,
+     "en": "All the animals will clean it with you.",
+     "fr": "Tous les animaux le nettoieront avec toi."
+    },
+    {
+     "who": 1,
+     "en": "And in return?",
+     "fr": "Et en échange ?"
+    },
+    {
+     "who": 0,
+     "en": "They will drink the clean water, and everyone will be strong.",
+     "fr": "Ils boiront l'eau propre et tout le monde sera fort."
+    },
+    {
+     "who": 1,
+     "en": "All right. Let us work together.",
+     "fr": "D'accord. Travaillons ensemble."
+    },
+    {
+     "who": 0,
+     "en": "Thank you, hyena. You are kind.",
+     "fr": "Merci, hyène. Tu es gentille."
+    },
+    {
+     "who": 1,
+     "en": "No, you were wise. Thank you, tortoise.",
+     "fr": "Non, tu étais sage. Merci, tortue."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Where did the story begin?",
+     "opts": [
+      "In a small village near a big river",
+      "In a big city",
+      "In the desert"
+     ],
+     "ans": 0,
+     "why": "Long ago, there was a small village near a big river."
+    },
+    {
+     "q": "Why were the animals thirsty?",
+     "opts": [
+      "The rain did not come",
+      "They were lazy",
+      "The hare drank all the water"
+     ],
+     "ans": 0,
+     "why": "The rain did not come."
+    },
+    {
+     "q": "Who found the well?",
+     "opts": [
+      "The hyena",
+      "The hare",
+      "The elephant"
+     ],
+     "ans": 0,
+     "why": "The hyena found a deep well."
+    },
+    {
+     "q": "What did the hyena say at the well?",
+     "opts": [
+      "This water is mine!",
+      "Come and drink!",
+      "I am sorry."
+     ],
+     "ans": 0,
+     "why": "« This water is mine! »"
+    },
+    {
+     "q": "Who was small, slow and wise?",
+     "opts": [
+      "The tortoise",
+      "The elephant",
+      "The hyena"
+     ],
+     "ans": 0,
+     "why": "The tortoise."
+    },
+    {
+     "q": "What was wrong with the well?",
+     "opts": [
+      "The water was getting dirty",
+      "It was empty",
+      "It was broken"
+     ],
+     "ans": 0,
+     "why": "Leaves and sand fell into it."
+    },
+    {
+     "q": "What was the tortoise's solution?",
+     "opts": [
+      "All the animals clean the well together",
+      "The hyena cleans it alone",
+      "They dig a new well"
+     ],
+     "ans": 0,
+     "why": "All the animals will clean the well with you."
+    },
+    {
+     "q": "How did the hyena change at the end?",
+     "opts": [
+      "He shared his well with everybody",
+      "He ran away",
+      "He became angry"
+     ],
+     "ans": 0,
+     "why": "From that day, the hyena shared his well."
+    },
+    {
+     "q": "Past tense of « find » :",
+     "opts": [
+      "found",
+      "finded",
+      "fund"
+     ],
+     "ans": 0,
+     "why": "find – found – found."
+    },
+    {
+     "q": "What is the moral?",
+     "opts": [
+      "When we share, we are never poor",
+      "Strong animals always win",
+      "Never help others"
+     ],
+     "ans": 0,
+     "why": "Moral: when we share, we are never poor."
+    }
+   ]
+  }
+ ]
+}

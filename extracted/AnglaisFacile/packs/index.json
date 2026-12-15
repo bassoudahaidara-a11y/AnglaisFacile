@@ -1,0 +1,76 @@
+{
+ "packs": [
+  {
+   "id": "vocab-fruits-en",
+   "version": 1,
+   "url": "vocab-fruits-en.json",
+   "title": "Fruits et légumes (anglais)"
+  },
+  {
+   "id": "vocab-marche-fr",
+   "version": 1,
+   "url": "vocab-marche-fr.json",
+   "title": "Au marché (français)"
+  },
+  {
+   "id": "vocab-1-en",
+   "version": 1,
+   "url": "vocab-1-en.json",
+   "title": "Vocabulaire 1 (anglais) : nourriture, animaux, pays, émotions"
+  },
+  {
+   "id": "vocab-1-fr",
+   "version": 1,
+   "url": "vocab-1-fr.json",
+   "title": "Vocabulaire 1 (français) : cuisine, routine, famille"
+  },
+  {
+   "id": "vocab-2-en",
+   "version": 1,
+   "url": "vocab-2-en.json",
+   "title": "Vocabulaire 2 (anglais) : argent, technologie, école, météo"
+  },
+  {
+   "id": "vocab-2-fr",
+   "version": 1,
+   "url": "vocab-2-fr.json",
+   "title": "Vocabulaire 2 (français) : argent, téléphone, école"
+  },
+  {
+   "id": "histoire-en-1",
+   "version": 1,
+   "url": "histoire-en-1.json",
+   "title": "Grande histoire (anglais) : The Tortoise and the Hyena's Well"
+  },
+  {
+   "id": "histoire-fr-1",
+   "version": 1,
+   "url": "histoire-fr-1.json",
+   "title": "Grande histoire (français) : La petite fourmi et le fleuve"
+  },
+  {
+   "id": "livre-contes-en",
+   "version": 1,
+   "url": "livre-contes-en.json",
+   "title": "Livre : Village Tales (anglais)"
+  },
+  {
+   "id": "livre-contes-fr",
+   "version": 1,
+   "url": "livre-contes-fr.json",
+   "title": "Livre : Contes du village (français)"
+  },
+  {
+   "id": "vocab-3-en",
+   "version": 1,
+   "url": "vocab-3-en.json",
+   "title": "Pack 3 (anglais) : expressions, entretien, voyage"
+  },
+  {
+   "id": "vocab-3-fr",
+   "version": 1,
+   "url": "vocab-3-fr.json",
+   "title": "Pack 3 (français) : expressions, entretien, voyage"
+  }
+ ]
+}

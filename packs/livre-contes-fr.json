@@ -1,0 +1,205 @@
+{
+ "id": "livre-contes-fr",
+ "version": 1,
+ "course": "fr",
+ "title": "Contes du village (français)",
+ "books": [
+  {
+   "title": "Contes du village (français)",
+   "emoji": "🐜",
+   "author": "Langues Facile",
+   "level": "A2",
+   "chapters": [
+    {
+     "title": "1. Le fleuve qui monte",
+     "emoji": "🌊",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "Il était une fois une petite fourmi qui vivait au bord d'un grand fleuve.",
+       "fr": "Une petite fourmi habitait près d'un grand fleuve."
+      },
+      {
+       "en": "Elle s'appelait Awa et elle travaillait du matin au soir.",
+       "fr": "Awa travaillait toute la journée."
+      },
+      {
+       "en": "Sa famille habitait dans un petit village de terre, sous un grand arbre.",
+       "fr": ""
+      },
+      {
+       "en": "Cette année-là, la saison des pluies est arrivée très tôt.",
+       "fr": "Les pluies ont commencé plus tôt que d'habitude."
+      },
+      {
+       "en": "Chaque jour, la pluie tombait sans arrêt et le fleuve montait.",
+       "fr": "Il pleuvait tout le temps, donc l'eau du fleuve montait."
+      },
+      {
+       "en": "Un matin, Awa s'est réveillée et elle a vu de l'eau devant sa maison.",
+       "fr": ""
+      },
+      {
+       "en": "« Vite ! Le fleuve arrive ! » a-t-elle crié à sa famille.",
+       "fr": ""
+      },
+      {
+       "en": "Toutes les fourmis ont pris leurs graines et ont couru vers la colline.",
+       "fr": "une colline : petite montagne"
+      },
+      {
+       "en": "Mais le chemin était coupé par un grand ruisseau.",
+       "fr": "un ruisseau : petite rivière ; coupé : on ne pouvait plus passer"
+      },
+      {
+       "en": "Les fourmis étaient trop petites pour traverser.",
+       "fr": "traverser : aller de l'autre côté"
+      },
+      {
+       "en": "Awa a regardé autour d'elle et elle a vu un éléphant sur la rive.",
+       "fr": "la rive : le bord de l'eau"
+      },
+      {
+       "en": "« Éléphant, s'il te plaît, peux-tu nous aider ? » a-t-elle demandé.",
+       "fr": ""
+      },
+      {
+       "en": "L'éléphant a ri : « Une fourmi qui me demande de l'aide ? Je suis trop occupé ! »",
+       "fr": ""
+      },
+      {
+       "en": "Awa n'a pas pleuré. Elle a réfléchi.",
+       "fr": "réfléchir : penser avec attention"
+      },
+      {
+       "en": "Elle a vu une grande feuille qui flottait sur l'eau.",
+       "fr": "flotter : rester sur l'eau"
+      }
+     ]
+    },
+    {
+     "title": "2. Le bateau de feuille",
+     "emoji": "🍃",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "« Mes amies, a-t-elle dit, nous allons construire un bateau avec cette feuille ! »",
+       "fr": ""
+      },
+      {
+       "en": "Les fourmis ont tiré la feuille ensemble, chacune avec ses petites forces.",
+       "fr": ""
+      },
+      {
+       "en": "Puis elles se sont assises dessus avec leurs graines.",
+       "fr": ""
+      },
+      {
+       "en": "Le courant était fort, et le petit bateau tournait dans tous les sens.",
+       "fr": "le courant : le mouvement de l'eau"
+      },
+      {
+       "en": "Awa a pris une branche : « Ramez ! Toutes ensemble ! Un, deux, un, deux ! »",
+       "fr": "ramer : avancer avec des rames"
+      },
+      {
+       "en": "Les fourmis ont ramé avec courage.",
+       "fr": "le courage : la force de ne pas avoir peur"
+      },
+      {
+       "en": "Petit à petit, le bateau a avancé vers l'autre côté.",
+       "fr": "petit à petit : doucement, un peu à la fois"
+      },
+      {
+       "en": "Sur la rive, l'éléphant les regardait, surpris.",
+       "fr": ""
+      },
+      {
+       "en": "Tout à coup, une grosse vague a poussé le bateau contre un rocher.",
+       "fr": "une vague : mouvement de l'eau"
+      },
+      {
+       "en": "Une partie de la feuille s'est déchirée, et l'eau est entrée.",
+       "fr": "déchirer : couper en abîmant"
+      },
+      {
+       "en": "Les fourmis avaient peur. Awa a crié : « Ne vous inquiétez pas ! Gardons notre calme ! »",
+       "fr": ""
+      },
+      {
+       "en": "Elles ont réparé le trou avec de la boue et de la paille.",
+       "fr": "réparer : remettre en état ; la boue : terre mouillée"
+      },
+      {
+       "en": "L'éléphant, qui avait tout vu, a eu honte.",
+       "fr": "avoir honte : se sentir mal d'avoir mal agi"
+      },
+      {
+       "en": "Il est entré dans l'eau et a poussé doucement le bateau avec sa trompe.",
+       "fr": "la trompe : le long nez de l'éléphant"
+      },
+      {
+       "en": "« Pardon, petite Awa, a-t-il dit. J'étais trop fier pour t'aider. »",
+       "fr": "fier : qui se croit plus important"
+      }
+     ]
+    },
+    {
+     "title": "3. L'éléphant et la colline",
+     "emoji": "🐘",
+     "level": "A2",
+     "sentences": [
+      {
+       "en": "« Ce n'est pas grave, a répondu Awa. Merci d'être venu. »",
+       "fr": ""
+      },
+      {
+       "en": "Grâce à l'éléphant, la feuille a traversé le ruisseau rapidement.",
+       "fr": "grâce à : à cause de (quelque chose de bien)"
+      },
+      {
+       "en": "Les fourmis sont arrivées sur la colline, saines et sauves.",
+       "fr": "sain et sauf : sans aucun mal"
+      },
+      {
+       "en": "Elles ont construit un nouveau village loin du fleuve.",
+       "fr": ""
+      },
+      {
+       "en": "Le soir, tous les animaux de la forêt sont venus les féliciter.",
+       "fr": "féliciter : dire bravo"
+      },
+      {
+       "en": "L'éléphant a apporté des fruits et les enfants fourmis ont dansé.",
+       "fr": ""
+      },
+      {
+       "en": "Awa a dit : « Seule, je n'aurais jamais traversé. »",
+       "fr": "je n'aurais jamais traversé : ce n'était pas possible seule"
+      },
+      {
+       "en": "« Nous avons réussi parce que nous étions unies. »",
+       "fr": "unies : ensemble, solidaires"
+      },
+      {
+       "en": "Depuis ce jour, l'éléphant aide toujours les petits.",
+       "fr": ""
+      },
+      {
+       "en": "Quand le fleuve monte, les fourmis construisent encore un bateau avec une feuille.",
+       "fr": ""
+      },
+      {
+       "en": "Les anciens racontent encore cette histoire aux enfants du village.",
+       "fr": "les anciens : les personnes âgées"
+      },
+      {
+       "en": "Moralité : les petits, quand ils sont unis, peuvent faire de grandes choses, et les grands ne doivent jamais mépriser les petits.",
+       "fr": "mépriser : penser qu'on est meilleur que les autres"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
