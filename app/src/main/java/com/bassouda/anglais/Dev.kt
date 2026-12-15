@@ -45,6 +45,10 @@ fun DevGate(onBack: () -> Unit, onOk: () -> Unit) {
     var err by remember { mutableStateOf("") }
     var fails by remember { mutableStateOf(0) }
     var lockUntil by remember { mutableStateOf(0L) }
+    val tooManyAttempts = "⏳ " + T("Trop d'essais. Attends quelques secondes.", "Nɔɔni caman. I ka kɔrɔ dɔɔnin.")
+    val minimumPassword = "❌ " + T("4 caractères minimum.", "4 bɛɛ ka dɔgɔ.")
+    val passwordMismatch = "❌ " + T("Les deux mots de passe sont différents.", "Gundo fila tɛ kelen ye.")
+    val wrongPassword = "❌ " + T("Mot de passe incorrect.", "Gundo tɛ ɲuman.")
     Page(T("🔐 Espace développeur", "🔐 Dɛmɛbaga yɔrɔ"), onBack) {
         Box1(Color(0xFFFFF8E1)) {
             Text(
@@ -71,16 +75,16 @@ fun DevGate(onBack: () -> Unit, onOk: () -> Unit) {
             onClick = {
                 val now = System.currentTimeMillis()
                 if (now < lockUntil) {
-                    err = "⏳ " + T("Trop d'essais. Attends quelques secondes.", "Nɔɔni caman. I ka kɔrɔ dɔɔnin.")
+                    err = tooManyAttempts
                 } else if (!hasPw) {
-                    if (pw.length < 4) err = "❌ " + T("4 caractères minimum.", "4 bɛɛ ka dɔgɔ.")
-                    else if (pw != pw2) err = "❌ " + T("Les deux mots de passe sont différents.", "Gundo fila tɛ kelen ye.")
+                    if (pw.length < 4) err = minimumPassword
+                    else if (pw != pw2) err = passwordMismatch
                     else { st.setDevPassword(pw); onOk() }
                 } else if (st.checkDevPassword(pw)) {
                     onOk()
                 } else {
                     fails++
-                    err = "❌ " + T("Mot de passe incorrect.", "Gundo tɛ ɲuman.")
+                    err = wrongPassword
                     if (fails >= 5) { lockUntil = now + 30000L; fails = 0 }
                     pw = ""
                 }
@@ -193,6 +197,7 @@ fun DevPanel(sp: Speaker, onBack: () -> Unit) {
                     }
                 }
             }
+            val packsReloadedMessage = "🔄 " + T("Packs rechargés.", "Pack segira.")
             Row {
                 OutlinedButton(onClick = {
                     val id = "mon-pack-" + System.currentTimeMillis()
@@ -201,7 +206,7 @@ fun DevPanel(sp: Speaker, onBack: () -> Unit) {
                     tick++
                 }) { Text("➕ " + T("Nouveau pack (modèle)", "Pack kura")) }
                 Spacer(Modifier.width(8.dp))
-                OutlinedButton(onClick = { Packs.load(ctx, st); tick++; msg = "🔄 " + T("Packs rechargés.", "Pack segira.") }) { Text("🔄 " + T("Recharger", "Segin")) }
+                OutlinedButton(onClick = { Packs.load(ctx, st); tick++; msg = packsReloadedMessage }) { Text("🔄 " + T("Recharger", "Segin")) }
             }
 
             Sec(T("📂 Dossier partagé (Termux et autres applications)", "📂 Dosiye (Termux ni tɔw)"))
@@ -319,6 +324,8 @@ fun DevPanel(sp: Speaker, onBack: () -> Unit) {
 
             Sec(T("🔑 Changer le mot de passe", "🔑 Gundo yɛlɛma"))
             Box1 {
+                val passwordChangedMessage = "✅ " + T("Mot de passe changé.", "Gundo yɛlɛmana.")
+                val passwordChangeError = "❌ " + T("Ancien mot de passe incorrect ou nouveau trop court.", "Gundo kɔrɔ tɛ ɲuman walima kura dɔgɔ.")
                 OutlinedTextField(
                     value = oldPw, onValueChange = { oldPw = it }, singleLine = true, label = { Text(T("Ancien mot de passe", "Gundo kɔrɔ")) },
                     visualTransformation = PasswordVisualTransformation(), keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password), modifier = Modifier.fillMaxWidth()
@@ -333,9 +340,9 @@ fun DevPanel(sp: Speaker, onBack: () -> Unit) {
                             st.setDevPassword(newPw)
                             oldPw = ""
                             newPw = ""
-                            msg = "✅ " + T("Mot de passe changé.", "Gundo yɛlɛmana.")
+                            msg = passwordChangedMessage
                         } else {
-                            msg = "❌ " + T("Ancien mot de passe incorrect ou nouveau trop court.", "Gundo kɔrɔ tɛ ɲuman walima kura dɔgɔ.")
+                            msg = passwordChangeError
                         }
                     },
                     modifier = Modifier.padding(top = 8.dp)
@@ -366,6 +373,7 @@ fun FileEditor(f: File, onClose: () -> Unit) {
     val big = f.length() > 200_000
     var text by remember(f) { mutableStateOf(if (big) "" else f.readText()) }
     var msg by remember { mutableStateOf("") }
+    val invalidPackMessage = "❌ " + T("JSON invalide ou format de pack incorrect (id, course « en » ou « fr », chapters ou books).", "JSON tɛ ɲuman.")
     Page("📝 " + f.name, onClose) {
         if (big) {
             Text(T("Fichier trop gros pour l'éditeur intégré (${f.length() / 1024} Ko). Utilise « Ouvrir avec… » ou Termux.", "Fichier bon kosɛbɛ. Termux baara."), color = SubText)
@@ -380,7 +388,7 @@ fun FileEditor(f: File, onClose: () -> Unit) {
                 Button(onClick = {
                     val p = Packs.parse(text)
                     if (p == null) {
-                        msg = "❌ " + T("JSON invalide ou format de pack incorrect (id, course « en » ou « fr », chapters ou books).", "JSON tɛ ɲuman.")
+                        msg = invalidPackMessage
                     } else {
                         val oldId = f.nameWithoutExtension
                         msg = Packs.install(ctx, st, text)
